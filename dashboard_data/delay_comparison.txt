@@ -1,0 +1,4 @@
+Delayed Departure,Delayed Arrival,803663
+On-Time/Early Departure,Delayed Arrival,219835
+Delayed Departure,On-Time/Early Arrival,207924
+On-Time/Early Departure,On-Time/Early Arrival,4482586

@@ -1,0 +1,14 @@
+Alaska Airlines Inc.,171852,17904,153948,10.42
+American Airlines Inc.,715065,119162,595903,16.66
+American Eagle Airlines Inc.,279607,54169,225438,19.37
+Atlantic Southeast Airlines,556746,93702,463044,16.83
+Delta Air Lines Inc.,872057,118074,753983,13.54
+Frontier Airlines Inc.,90248,20127,70121,22.30
+Hawaiian Airlines Inc.,76101,5230,70871,6.87
+JetBlue Airways,262772,55741,207031,21.21
+Skywest Airlines Inc.,578393,93380,485013,16.14
+Southwest Airlines Co.,1245812,253959,991853,20.39
+Spirit Air Lines,115375,30594,84781,26.52
+US Airways Inc.,194648,27972,166676,14.37
+United Air Lines Inc.,509150,115902,393248,22.76
+Virgin America,61369,10620,50749,17.31
