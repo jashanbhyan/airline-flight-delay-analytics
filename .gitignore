@@ -2,7 +2,6 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
 
 # Virtual environments
 ml_env/
@@ -13,27 +12,42 @@ venv/
 .ipynb_checkpoints/
 
 # Large datasets
-dataset/raw/
+# Keep airport reference data; exclude large raw datasets
+dataset/raw/*
+!dataset/raw/
+!dataset/raw/airports.csv
 dataset/processed/
-dataset/ml/
-*.csv
-*.parquet
+dataset/ml/*.csv
 
-# Hadoop and temporary files
+# Keep prediction lookup files
+!dataset/ml/lookups/
+!dataset/ml/lookups/*.csv
+
+# Exclude Hadoop intermediate exports
+dashboard_data/*.txt
+dashboard_data/.*.crc
+
+# Keep dashboard-ready CSV files
+!dashboard_data/ready/
+!dashboard_data/ready/*.csv
+
+# Hadoop temporary files
 *.log
 tmp/
 temp/
 
-# OS files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Secrets and local environment
+# Secrets
 .env
 .env.*
 !.env.example
 
-# Local IDE settings
+# IDE and OS files
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+dataset/ml/flight_ml_features/
+dataset/ml/feature_importance.png
+dataset/ml/final_model_comparison.png
+dataset/ml/threshold_performance.png

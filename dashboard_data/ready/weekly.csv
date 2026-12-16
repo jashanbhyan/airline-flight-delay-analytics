@@ -1,0 +1,8 @@
+day_number,day_name,total_flights,delayed_flights,delay_percentage
+1,Monday,844470,159518,18.89
+2,Tuesday,829528,144267,17.39
+3,Wednesday,845168,145228,17.18
+4,Thursday,860230,160138,18.62
+5,Friday,853404,155117,18.18
+6,Saturday,691796,109134,15.78
+7,Sunday,804599,143134,17.79

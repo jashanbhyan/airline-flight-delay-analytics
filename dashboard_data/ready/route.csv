@@ -1,0 +1,2835 @@
+origin_code,origin_city,destination_code,destination_city,total_flights,delayed_flights,on_time_flights,delay_percentage
+ABE,Allentown,ATL,Atlanta,890,106,784,11.91
+ABE,Allentown,DTW,Detroit,697,109,588,15.64
+ABE,Allentown,ORD,Chicago,648,103,545,15.9
+ABI,Abilene,DFW,Dallas-Fort Worth,2232,303,1929,13.58
+ABQ,Albuquerque,ATL,Atlanta,800,73,727,9.13
+ABQ,Albuquerque,BWI,Baltimore,506,111,395,21.94
+ABQ,Albuquerque,DAL,Dallas,1568,362,1206,23.09
+ABQ,Albuquerque,DEN,Denver,1571,327,1244,20.81
+ABQ,Albuquerque,DFW,Dallas-Fort Worth,1754,215,1539,12.26
+ABQ,Albuquerque,HOU,Houston,931,175,756,18.8
+ABQ,Albuquerque,IAH,Houston,844,137,707,16.23
+ABQ,Albuquerque,LAS,Las Vegas,1257,224,1033,17.82
+ABQ,Albuquerque,LAX,Los Angeles,1804,317,1487,17.57
+ABQ,Albuquerque,MDW,Chicago,647,135,512,20.87
+ABQ,Albuquerque,OAK,Oakland,793,150,643,18.92
+ABQ,Albuquerque,ORD,Chicago,533,115,418,21.58
+ABQ,Albuquerque,PHX,Phoenix,2453,495,1958,20.18
+ABQ,Albuquerque,SAN,San Diego,611,113,498,18.49
+ABQ,Albuquerque,SLC,Salt Lake City,947,57,890,6.02
+ABR,Aberdeen,MSP,Minneapolis,663,75,588,11.31
+ABY,Albany,ATL,Atlanta,867,137,730,15.8
+ACT,Waco,DFW,Dallas-Fort Worth,1539,237,1302,15.4
+ACV,Arcata/Eureka,SFO,San Francisco,1269,281,988,22.14
+ACY,Atlantic City,FLL,Ft. Lauderdale,811,106,705,13.07
+ACY,Atlantic City,MCO,Orlando,787,152,635,19.31
+AEX,Alexandria,ATL,Atlanta,1216,204,1012,16.78
+AEX,Alexandria,DFW,Dallas-Fort Worth,942,162,780,17.2
+AEX,Alexandria,IAH,Houston,902,109,793,12.08
+AGS,Augusta,ATL,Atlanta,2345,360,1985,15.35
+ALB,Albany,ATL,Atlanta,932,137,795,14.7
+ALB,Albany,BWI,Baltimore,1663,235,1428,14.13
+ALB,Albany,CLT,Charlotte,697,74,623,10.62
+ALB,Albany,MCO,Orlando,682,85,597,12.46
+ALB,Albany,MDW,Chicago,654,105,549,16.06
+ALB,Albany,ORD,Chicago,852,139,713,16.31
+ALO,Waterloo,ORD,Chicago,582,78,504,13.4
+AMA,Amarillo,DAL,Dallas,1193,161,1032,13.5
+AMA,Amarillo,DEN,Denver,554,76,478,13.72
+AMA,Amarillo,DFW,Dallas-Fort Worth,1118,210,908,18.78
+AMA,Amarillo,IAH,Houston,884,101,783,11.43
+ANC,Anchorage,BET,Bethel,881,89,792,10.1
+ANC,Anchorage,JNU,Juneau,1033,99,934,9.58
+ANC,Anchorage,MSP,Minneapolis,575,79,496,13.74
+ANC,Anchorage,ORD,Chicago,635,173,462,27.24
+ANC,Anchorage,OTZ,Kotzebue,605,57,548,9.42
+ANC,Anchorage,PDX,Portland,911,68,843,7.46
+ANC,Anchorage,SCC,Deadhorse,665,66,599,9.92
+ANC,Anchorage,SEA,Seattle,6353,584,5769,9.19
+APN,Alpena,DTW,Detroit,547,69,478,12.61
+ASE,Aspen,DEN,Denver,1026,226,800,22.03
+ASE,Aspen,LAX,Los Angeles,712,194,518,27.25
+ASE,Aspen,ORD,Chicago,581,166,415,28.57
+ATL,Atlanta,ABE,Allentown,897,162,735,18.06
+ATL,Atlanta,ABQ,Albuquerque,802,120,682,14.96
+ATL,Atlanta,ABY,Albany,869,167,702,19.22
+ATL,Atlanta,AEX,Alexandria,1218,236,982,19.38
+ATL,Atlanta,AGS,Augusta,2347,400,1947,17.04
+ATL,Atlanta,ALB,Albany,932,133,799,14.27
+ATL,Atlanta,AUS,Austin,3144,606,2538,19.27
+ATL,Atlanta,AVL,Asheville,1839,287,1552,15.61
+ATL,Atlanta,BDL,Windsor Locks,2318,338,1980,14.58
+ATL,Atlanta,BHM,Birmingham,3198,460,2738,14.38
+ATL,Atlanta,BMI,Bloomington,865,211,654,24.39
+ATL,Atlanta,BNA,Nashville,3209,422,2787,13.15
+ATL,Atlanta,BOS,Boston,4610,926,3684,20.09
+ATL,Atlanta,BQK,Brunswick,873,146,727,16.72
+ATL,Atlanta,BTR,Baton Rouge,2492,527,1965,21.15
+ATL,Atlanta,BUF,Buffalo,1564,195,1369,12.47
+ATL,Atlanta,BWI,Baltimore,5768,1033,4735,17.91
+ATL,Atlanta,CAE,Columbia,2676,435,2241,16.26
+ATL,Atlanta,CAK,Akron,2033,314,1719,15.45
+ATL,Atlanta,CHA,Chattanooga,2720,471,2249,17.32
+ATL,Atlanta,CHO,Charlottesville,923,140,783,15.17
+ATL,Atlanta,CHS,Charleston,3181,353,2828,11.1
+ATL,Atlanta,CID,Cedar Rapids,878,220,658,25.06
+ATL,Atlanta,CLE,Cleveland,2835,434,2401,15.31
+ATL,Atlanta,CLT,Charlotte,6269,778,5491,12.41
+ATL,Atlanta,CMH,Columbus,3267,555,2712,16.99
+ATL,Atlanta,CRW,Charleston,1298,246,1052,18.95
+ATL,Atlanta,CSG,Columbus,1063,184,879,17.31
+ATL,Atlanta,CVG,Covington,2367,342,2025,14.45
+ATL,Atlanta,DAB,Daytona Beach,1485,221,1264,14.88
+ATL,Atlanta,DAL,Dallas,2831,503,2328,17.77
+ATL,Atlanta,DAY,Dayton,1301,209,1092,16.06
+ATL,Atlanta,DCA,Arlington,6368,1156,5212,18.15
+ATL,Atlanta,DEN,Denver,4963,1035,3928,20.85
+ATL,Atlanta,DFW,Dallas-Fort Worth,6970,1151,5819,16.51
+ATL,Atlanta,DHN,Dothan,1244,211,1033,16.96
+ATL,Atlanta,DSM,Des Moines,921,122,799,13.25
+ATL,Atlanta,DTW,Detroit,4840,902,3938,18.64
+ATL,Atlanta,ECP,Panama City,2016,308,1708,15.28
+ATL,Atlanta,ELP,El Paso,699,118,581,16.88
+ATL,Atlanta,EVV,Evansville,955,171,784,17.91
+ATL,Atlanta,EWN,New Bern,569,120,449,21.09
+ATL,Atlanta,EWR,Newark,4990,1125,3865,22.55
+ATL,Atlanta,EYW,Key West,1416,193,1223,13.63
+ATL,Atlanta,FAY,Fayetteville,1620,254,1366,15.68
+ATL,Atlanta,FLL,Ft. Lauderdale,7392,1326,6066,17.94
+ATL,Atlanta,FNT,Flint,950,135,815,14.21
+ATL,Atlanta,FSM,Fort Smith,666,140,526,21.02
+ATL,Atlanta,FWA,Fort Wayne,1060,174,886,16.42
+ATL,Atlanta,GNV,Gainesville,2076,390,1686,18.79
+ATL,Atlanta,GPT,Gulfport-Biloxi,1406,205,1201,14.58
+ATL,Atlanta,GRK,Killeen,588,144,444,24.49
+ATL,Atlanta,GRR,Grand Rapids,1287,155,1132,12.04
+ATL,Atlanta,GSO,Greensboro,2655,440,2215,16.57
+ATL,Atlanta,GSP,Greer,2453,379,2074,15.45
+ATL,Atlanta,GTR,Columbus-Starkville-West Point,914,140,774,15.32
+ATL,Atlanta,HOU,Houston,4024,732,3292,18.19
+ATL,Atlanta,HPN,White Plains,1828,459,1369,25.11
+ATL,Atlanta,HSV,Huntsville,2447,379,2068,15.49
+ATL,Atlanta,IAD,Chantilly,2606,449,2157,17.23
+ATL,Atlanta,IAH,Houston,3780,746,3034,19.74
+ATL,Atlanta,ICT,Wichita,966,118,848,12.22
+ATL,Atlanta,ILM,Wilmington,1600,243,1357,15.19
+ATL,Atlanta,IND,Indianapolis,3796,697,3099,18.36
+ATL,Atlanta,JAN,Jackson,2281,305,1976,13.37
+ATL,Atlanta,JAX,Jacksonville,5091,824,4267,16.19
+ATL,Atlanta,JFK,New York,1890,487,1403,25.77
+ATL,Atlanta,LAS,Las Vegas,4087,828,3259,20.26
+ATL,Atlanta,LAX,Los Angeles,5644,1086,4558,19.24
+ATL,Atlanta,LEX,Lexington,2257,334,1923,14.8
+ATL,Atlanta,LFT,Lafayette,1189,194,995,16.32
+ATL,Atlanta,LGA,New York,8003,1835,6168,22.93
+ATL,Atlanta,LIT,Little Rock,1967,264,1703,13.42
+ATL,Atlanta,MCI,Kansas City,3462,608,2854,17.56
+ATL,Atlanta,MCO,Orlando,8165,1352,6813,16.56
+ATL,Atlanta,MDT,Harrisburg,951,142,809,14.93
+ATL,Atlanta,MDW,Chicago,4468,802,3666,17.95
+ATL,Atlanta,MEM,Memphis,3091,475,2616,15.37
+ATL,Atlanta,MGM,Montgomery,2186,401,1785,18.34
+ATL,Atlanta,MIA,Miami,5124,754,4370,14.72
+ATL,Atlanta,MKE,Milwaukee,3146,514,2632,16.34
+ATL,Atlanta,MLB,Melbourne,1328,209,1119,15.74
+ATL,Atlanta,MLI,Moline,754,215,539,28.51
+ATL,Atlanta,MLU,Monroe,1192,216,976,18.12
+ATL,Atlanta,MOB,Mobile,2239,401,1838,17.91
+ATL,Atlanta,MSN,Madison,891,123,768,13.8
+ATL,Atlanta,MSP,Minneapolis,4704,783,3921,16.65
+ATL,Atlanta,MSY,New Orleans,5550,856,4694,15.42
+ATL,Atlanta,MYR,Myrtle Beach,1411,225,1186,15.95
+ATL,Atlanta,OAJ,Jacksonville,1124,222,902,19.75
+ATL,Atlanta,OKC,Oklahoma City,1959,316,1643,16.13
+ATL,Atlanta,OMA,Omaha,1612,239,1373,14.83
+ATL,Atlanta,ORD,Chicago,6392,1284,5108,20.09
+ATL,Atlanta,ORF,Norfolk,2654,406,2248,15.3
+ATL,Atlanta,PBI,West Palm Beach,4185,740,3445,17.68
+ATL,Atlanta,PDX,Portland,1087,170,917,15.64
+ATL,Atlanta,PHF,Newport News,1243,279,964,22.45
+ATL,Atlanta,PHL,Philadelphia,6535,1371,5164,20.98
+ATL,Atlanta,PHX,Phoenix,3642,523,3119,14.36
+ATL,Atlanta,PIA,Peoria,892,130,762,14.57
+ATL,Atlanta,PIT,Pittsburgh,3245,518,2727,15.96
+ATL,Atlanta,PNS,Pensacola,2256,348,1908,15.43
+ATL,Atlanta,PVD,Providence,936,129,807,13.78
+ATL,Atlanta,PWM,Portland,607,104,503,17.13
+ATL,Atlanta,RDU,Raleigh,4681,804,3877,17.18
+ATL,Atlanta,RIC,Richmond,3545,637,2908,17.97
+ATL,Atlanta,ROA,Roanoke,1473,250,1223,16.97
+ATL,Atlanta,ROC,Rochester,969,143,826,14.76
+ATL,Atlanta,RSW,Ft. Myers,3909,622,3287,15.91
+ATL,Atlanta,SAN,San Diego,2045,283,1762,13.84
+ATL,Atlanta,SAT,San Antonio,2855,415,2440,14.54
+ATL,Atlanta,SAV,Savannah,3127,424,2703,13.56
+ATL,Atlanta,SBN,South Bend,1107,189,918,17.07
+ATL,Atlanta,SDF,Louisville,2724,367,2357,13.47
+ATL,Atlanta,SEA,Seattle,2670,409,2261,15.32
+ATL,Atlanta,SFO,San Francisco,3118,661,2457,21.2
+ATL,Atlanta,SGF,Springfield,1287,224,1063,17.4
+ATL,Atlanta,SHV,Shreveport,2009,361,1648,17.97
+ATL,Atlanta,SJU,San Juan,1418,198,1220,13.96
+ATL,Atlanta,SLC,Salt Lake City,2541,368,2173,14.48
+ATL,Atlanta,SMF,Sacramento,554,92,462,16.61
+ATL,Atlanta,SNA,Santa Ana,966,168,798,17.39
+ATL,Atlanta,SRQ,Sarasota,1928,253,1675,13.12
+ATL,Atlanta,STL,St Louis,3511,578,2933,16.46
+ATL,Atlanta,STT,Charlotte Amalie,631,70,561,11.09
+ATL,Atlanta,SYR,Syracuse,961,160,801,16.65
+ATL,Atlanta,TLH,Tallahassee,2094,353,1741,16.86
+ATL,Atlanta,TPA,Tampa,7049,1303,5746,18.48
+ATL,Atlanta,TRI,Bristol,1912,273,1639,14.28
+ATL,Atlanta,TUL,Tulsa,1512,226,1286,14.95
+ATL,Atlanta,TUS,Tucson,615,122,493,19.84
+ATL,Atlanta,TYS,Knoxville,1701,255,1446,14.99
+ATL,Atlanta,VLD,Valdosta,926,168,758,18.14
+ATL,Atlanta,VPS,Valparaiso,2194,285,1909,12.99
+ATL,Atlanta,XNA,Fayetteville/Springdale/Rogers,1563,246,1317,15.74
+ATW,Appleton,MSP,Minneapolis,516,84,432,16.28
+ATW,Appleton,ORD,Chicago,1360,212,1148,15.59
+AUS,Austin,ATL,Atlanta,3150,421,2729,13.37
+AUS,Austin,BNA,Nashville,623,77,546,12.36
+AUS,Austin,BWI,Baltimore,632,127,505,20.09
+AUS,Austin,DAL,Dallas,3823,642,3181,16.79
+AUS,Austin,DEN,Denver,2835,629,2206,22.19
+AUS,Austin,DFW,Dallas-Fort Worth,4538,659,3879,14.52
+AUS,Austin,ELP,El Paso,860,159,701,18.49
+AUS,Austin,EWR,Newark,926,211,715,22.79
+AUS,Austin,FLL,Ft. Lauderdale,787,131,656,16.65
+AUS,Austin,HOU,Houston,1301,206,1095,15.83
+AUS,Austin,IAH,Houston,2045,311,1734,15.21
+AUS,Austin,JFK,New York,1558,216,1342,13.86
+AUS,Austin,LAS,Las Vegas,1181,209,972,17.7
+AUS,Austin,LAX,Los Angeles,2567,485,2082,18.89
+AUS,Austin,MCO,Orlando,994,192,802,19.32
+AUS,Austin,MDW,Chicago,867,184,683,21.22
+AUS,Austin,ORD,Chicago,2222,397,1825,17.87
+AUS,Austin,PHX,Phoenix,1571,297,1274,18.91
+AUS,Austin,SAN,San Diego,628,119,509,18.95
+AUS,Austin,SFO,San Francisco,2038,460,1578,22.57
+AUS,Austin,SJC,San Jose,601,116,485,19.3
+AUS,Austin,SLC,Salt Lake City,584,65,519,11.13
+AVL,Asheville,ATL,Atlanta,1834,267,1567,14.56
+AVL,Asheville,ORD,Chicago,692,81,611,11.71
+AZO,Kalamazoo,ORD,Chicago,1248,151,1097,12.1
+BDL,Windsor Locks,ATL,Atlanta,2312,278,2034,12.02
+BDL,Windsor Locks,BWI,Baltimore,2162,360,1802,16.65
+BDL,Windsor Locks,CLT,Charlotte,1597,158,1439,9.89
+BDL,Windsor Locks,DCA,Arlington,650,115,535,17.69
+BDL,Windsor Locks,DFW,Dallas-Fort Worth,621,85,536,13.69
+BDL,Windsor Locks,DTW,Detroit,1351,125,1226,9.25
+BDL,Windsor Locks,FLL,Ft. Lauderdale,929,156,773,16.79
+BDL,Windsor Locks,MCO,Orlando,1638,292,1346,17.83
+BDL,Windsor Locks,MDW,Chicago,860,146,714,16.98
+BDL,Windsor Locks,MSP,Minneapolis,842,83,759,9.86
+BDL,Windsor Locks,ORD,Chicago,1434,296,1138,20.64
+BDL,Windsor Locks,TPA,Tampa,943,170,773,18.03
+BET,Bethel,ANC,Anchorage,880,106,774,12.05
+BFL,Bakersfield,DEN,Denver,604,83,521,13.74
+BFL,Bakersfield,PHX,Phoenix,868,89,779,10.25
+BFL,Bakersfield,SFO,San Francisco,642,145,497,22.59
+BHM,Birmingham,ATL,Atlanta,3197,370,2827,11.57
+BHM,Birmingham,BWI,Baltimore,581,107,474,18.42
+BHM,Birmingham,DAL,Dallas,679,76,603,11.19
+BHM,Birmingham,DFW,Dallas-Fort Worth,596,117,479,19.63
+BHM,Birmingham,DTW,Detroit,581,104,477,17.9
+BHM,Birmingham,HOU,Houston,606,97,509,16.01
+BHM,Birmingham,IAH,Houston,1561,263,1298,16.85
+BHM,Birmingham,MCO,Orlando,659,134,525,20.33
+BHM,Birmingham,MDW,Chicago,619,116,503,18.74
+BHM,Birmingham,MIA,Miami,536,64,472,11.94
+BHM,Birmingham,ORD,Chicago,981,189,792,19.27
+BHM,Birmingham,TPA,Tampa,626,79,547,12.62
+BIL,Billings,DEN,Denver,1093,149,944,13.63
+BIL,Billings,MSP,Minneapolis,643,27,616,4.2
+BIL,Billings,SLC,Salt Lake City,1057,61,996,5.77
+BIS,Bismarck,DEN,Denver,1262,173,1089,13.71
+BIS,Bismarck,MSP,Minneapolis,1487,174,1313,11.7
+BJI,Bemidji,MSP,Minneapolis,664,48,616,7.23
+BMI,Bloomington,ATL,Atlanta,861,124,737,14.4
+BMI,Bloomington,DFW,Dallas-Fort Worth,628,92,536,14.65
+BMI,Bloomington,ORD,Chicago,896,95,801,10.6
+BNA,Nashville,ATL,Atlanta,3208,394,2814,12.28
+BNA,Nashville,AUS,Austin,614,139,475,22.64
+BNA,Nashville,BOS,Boston,631,142,489,22.5
+BNA,Nashville,BWI,Baltimore,1822,423,1399,23.22
+BNA,Nashville,CLE,Cleveland,787,151,636,19.19
+BNA,Nashville,CLT,Charlotte,1273,114,1159,8.96
+BNA,Nashville,CMH,Columbus,631,137,494,21.71
+BNA,Nashville,DAL,Dallas,891,195,696,21.89
+BNA,Nashville,DCA,Arlington,961,146,815,15.19
+BNA,Nashville,DEN,Denver,1977,348,1629,17.6
+BNA,Nashville,DFW,Dallas-Fort Worth,2668,412,2256,15.44
+BNA,Nashville,DTW,Detroit,2027,293,1734,14.45
+BNA,Nashville,ECP,Panama City,590,103,487,17.46
+BNA,Nashville,EWR,Newark,1752,334,1418,19.06
+BNA,Nashville,FLL,Ft. Lauderdale,773,175,598,22.64
+BNA,Nashville,HOU,Houston,1204,227,977,18.85
+BNA,Nashville,IAH,Houston,1286,185,1101,14.39
+BNA,Nashville,JAX,Jacksonville,893,176,717,19.71
+BNA,Nashville,LAS,Las Vegas,884,110,774,12.44
+BNA,Nashville,LAX,Los Angeles,1623,277,1346,17.07
+BNA,Nashville,LGA,New York,2309,576,1733,24.95
+BNA,Nashville,MCI,Kansas City,1067,203,864,19.03
+BNA,Nashville,MCO,Orlando,1408,284,1124,20.17
+BNA,Nashville,MDW,Chicago,2012,413,1599,20.53
+BNA,Nashville,MSP,Minneapolis,980,129,851,13.16
+BNA,Nashville,MSY,New Orleans,1025,171,854,16.68
+BNA,Nashville,ORD,Chicago,3341,586,2755,17.54
+BNA,Nashville,PHL,Philadelphia,613,163,450,26.59
+BNA,Nashville,PHX,Phoenix,728,128,600,17.58
+BNA,Nashville,PNS,Pensacola,596,126,470,21.14
+BNA,Nashville,RDU,Raleigh,978,170,808,17.38
+BNA,Nashville,SAT,San Antonio,567,89,478,15.7
+BNA,Nashville,STL,St Louis,620,119,501,19.19
+BNA,Nashville,TPA,Tampa,1209,258,951,21.34
+BOI,Boise,DEN,Denver,1904,340,1564,17.86
+BOI,Boise,GEG,Spokane,587,104,483,17.72
+BOI,Boise,LAS,Las Vegas,653,134,519,20.52
+BOI,Boise,LAX,Los Angeles,676,121,555,17.9
+BOI,Boise,MSP,Minneapolis,702,54,648,7.69
+BOI,Boise,OAK,Oakland,658,106,552,16.11
+BOI,Boise,ORD,Chicago,525,91,434,17.33
+BOI,Boise,PHX,Phoenix,1084,132,952,12.18
+BOI,Boise,SEA,Seattle,1032,117,915,11.34
+BOI,Boise,SFO,San Francisco,1371,344,1027,25.09
+BOI,Boise,SLC,Salt Lake City,1575,133,1442,8.44
+BOS,Boston,ATL,Atlanta,4601,780,3821,16.95
+BOS,Boston,BNA,Nashville,621,119,502,19.16
+BOS,Boston,BUF,Buffalo,1221,154,1067,12.61
+BOS,Boston,BWI,Baltimore,4315,798,3517,18.49
+BOS,Boston,CLE,Cleveland,1798,219,1579,12.18
+BOS,Boston,CLT,Charlotte,3510,511,2999,14.56
+BOS,Boston,DCA,Arlington,7421,944,6477,12.72
+BOS,Boston,DEN,Denver,2362,558,1804,23.62
+BOS,Boston,DFW,Dallas-Fort Worth,2994,392,2602,13.09
+BOS,Boston,DTW,Detroit,3368,522,2846,15.5
+BOS,Boston,EWR,Newark,4339,899,3440,20.72
+BOS,Boston,FLL,Ft. Lauderdale,2144,543,1601,25.33
+BOS,Boston,HOU,Houston,906,167,739,18.43
+BOS,Boston,IAD,Chantilly,1984,312,1672,15.73
+BOS,Boston,IAH,Houston,1643,356,1287,21.67
+BOS,Boston,JAX,Jacksonville,672,106,566,15.77
+BOS,Boston,JFK,New York,4895,1002,3893,20.47
+BOS,Boston,LAS,Las Vegas,1008,266,742,26.39
+BOS,Boston,LAX,Los Angeles,4003,639,3364,15.96
+BOS,Boston,LGA,New York,6653,1180,5473,17.74
+BOS,Boston,MCI,Kansas City,594,99,495,16.67
+BOS,Boston,MCO,Orlando,2815,534,2281,18.97
+BOS,Boston,MDW,Chicago,1354,298,1056,22.01
+BOS,Boston,MIA,Miami,2274,332,1942,14.6
+BOS,Boston,MKE,Milwaukee,585,125,460,21.37
+BOS,Boston,MSP,Minneapolis,1794,285,1509,15.89
+BOS,Boston,ORD,Chicago,6384,1160,5224,18.17
+BOS,Boston,PBI,West Palm Beach,1573,380,1193,24.16
+BOS,Boston,PHL,Philadelphia,5141,769,4372,14.96
+BOS,Boston,PHX,Phoenix,1406,259,1147,18.42
+BOS,Boston,PIT,Pittsburgh,1137,153,984,13.46
+BOS,Boston,RDU,Raleigh,1502,228,1274,15.18
+BOS,Boston,RIC,Richmond,2229,406,1823,18.21
+BOS,Boston,RSW,Ft. Myers,1598,313,1285,19.59
+BOS,Boston,SAN,San Diego,951,143,808,15.04
+BOS,Boston,SEA,Seattle,1478,261,1217,17.66
+BOS,Boston,SFO,San Francisco,3820,949,2871,24.84
+BOS,Boston,SJU,San Juan,1012,302,710,29.84
+BOS,Boston,SLC,Salt Lake City,568,82,486,14.44
+BOS,Boston,STL,St Louis,653,162,491,24.81
+BOS,Boston,TPA,Tampa,1086,204,882,18.78
+BPT,Beaumont/Port Arthur,DFW,Dallas-Fort Worth,910,209,701,22.97
+BQK,Brunswick,ATL,Atlanta,869,116,753,13.35
+BRD,Brainerd,MSP,Minneapolis,580,34,546,5.86
+BRO,Brownsville,DFW,Dallas-Fort Worth,1004,165,839,16.43
+BRO,Brownsville,IAH,Houston,1261,108,1153,8.56
+BTM,Butte,SLC,Salt Lake City,648,35,613,5.4
+BTR,Baton Rouge,ATL,Atlanta,2487,504,1983,20.27
+BTR,Baton Rouge,DFW,Dallas-Fort Worth,2241,522,1719,23.29
+BTR,Baton Rouge,IAH,Houston,2274,267,2007,11.74
+BTV,Burlington,DTW,Detroit,516,72,444,13.95
+BTV,Burlington,EWR,Newark,504,116,388,23.02
+BTV,Burlington,JFK,New York,997,148,849,14.84
+BTV,Burlington,ORD,Chicago,522,102,420,19.54
+BUF,Buffalo,ATL,Atlanta,1566,157,1409,10.03
+BUF,Buffalo,BOS,Boston,1220,185,1035,15.16
+BUF,Buffalo,BWI,Baltimore,1770,328,1442,18.53
+BUF,Buffalo,CLT,Charlotte,1191,128,1063,10.75
+BUF,Buffalo,DTW,Detroit,825,85,740,10.3
+BUF,Buffalo,EWR,Newark,507,84,423,16.57
+BUF,Buffalo,FLL,Ft. Lauderdale,582,64,518,11.0
+BUF,Buffalo,JFK,New York,2397,416,1981,17.36
+BUF,Buffalo,LAS,Las Vegas,543,68,475,12.52
+BUF,Buffalo,MCO,Orlando,1517,210,1307,13.84
+BUF,Buffalo,MDW,Chicago,940,158,782,16.81
+BUF,Buffalo,ORD,Chicago,1924,360,1564,18.71
+BUF,Buffalo,TPA,Tampa,554,53,501,9.57
+BUR,Burbank,DEN,Denver,1233,219,1014,17.76
+BUR,Burbank,LAS,Las Vegas,3027,443,2584,14.63
+BUR,Burbank,OAK,Oakland,3628,566,3062,15.6
+BUR,Burbank,PDX,Portland,951,80,871,8.41
+BUR,Burbank,PHX,Phoenix,1879,244,1635,12.99
+BUR,Burbank,SEA,Seattle,1011,66,945,6.53
+BUR,Burbank,SFO,San Francisco,1546,338,1208,21.86
+BUR,Burbank,SJC,San Jose,2069,248,1821,11.99
+BUR,Burbank,SLC,Salt Lake City,827,57,770,6.89
+BUR,Burbank,SMF,Sacramento,2074,286,1788,13.79
+BWI,Baltimore,ABQ,Albuquerque,505,128,377,25.35
+BWI,Baltimore,ALB,Albany,1662,438,1224,26.35
+BWI,Baltimore,ATL,Atlanta,5769,1009,4760,17.49
+BWI,Baltimore,AUS,Austin,620,175,445,28.23
+BWI,Baltimore,BDL,Windsor Locks,2138,660,1478,30.87
+BWI,Baltimore,BHM,Birmingham,580,146,434,25.17
+BWI,Baltimore,BNA,Nashville,1842,457,1385,24.81
+BWI,Baltimore,BOS,Boston,4300,993,3307,23.09
+BWI,Baltimore,BUF,Buffalo,1767,529,1238,29.94
+BWI,Baltimore,CHS,Charleston,1006,234,772,23.26
+BWI,Baltimore,CLE,Cleveland,1174,297,877,25.3
+BWI,Baltimore,CLT,Charlotte,3323,466,2857,14.02
+BWI,Baltimore,CMH,Columbus,1388,324,1064,23.34
+BWI,Baltimore,DAL,Dallas,1075,331,744,30.79
+BWI,Baltimore,DAY,Dayton,677,172,505,25.41
+BWI,Baltimore,DEN,Denver,1881,510,1371,27.11
+BWI,Baltimore,DFW,Dallas-Fort Worth,1742,362,1380,20.78
+BWI,Baltimore,DTW,Detroit,2393,420,1973,17.55
+BWI,Baltimore,FLL,Ft. Lauderdale,3921,985,2936,25.12
+BWI,Baltimore,FNT,Flint,526,137,389,26.05
+BWI,Baltimore,GRR,Grand Rapids,633,166,467,26.22
+BWI,Baltimore,HOU,Houston,1046,280,766,26.77
+BWI,Baltimore,IAH,Houston,984,264,720,26.83
+BWI,Baltimore,IND,Indianapolis,1006,262,744,26.04
+BWI,Baltimore,ISP,Islip,1488,403,1085,27.08
+BWI,Baltimore,JAX,Jacksonville,1094,312,782,28.52
+BWI,Baltimore,LAS,Las Vegas,1703,432,1271,25.37
+BWI,Baltimore,LAX,Los Angeles,1105,306,799,27.69
+BWI,Baltimore,MCI,Kansas City,768,190,578,24.74
+BWI,Baltimore,MCO,Orlando,3063,797,2266,26.02
+BWI,Baltimore,MDW,Chicago,1902,460,1442,24.19
+BWI,Baltimore,MHT,Manchester,2161,553,1608,25.59
+BWI,Baltimore,MIA,Miami,1086,149,937,13.72
+BWI,Baltimore,MKE,Milwaukee,846,215,631,25.41
+BWI,Baltimore,MSP,Minneapolis,1032,160,872,15.5
+BWI,Baltimore,MSY,New Orleans,820,190,630,23.17
+BWI,Baltimore,ORD,Chicago,2377,497,1880,20.91
+BWI,Baltimore,ORF,Norfolk,1124,353,771,31.41
+BWI,Baltimore,PBI,West Palm Beach,964,270,694,28.01
+BWI,Baltimore,PHX,Phoenix,1591,310,1281,19.48
+BWI,Baltimore,PIT,Pittsburgh,947,226,721,23.86
+BWI,Baltimore,PVD,Providence,2440,595,1845,24.39
+BWI,Baltimore,PWM,Portland,974,239,735,24.54
+BWI,Baltimore,RDU,Raleigh,1916,510,1406,26.62
+BWI,Baltimore,ROC,Rochester,701,206,495,29.39
+BWI,Baltimore,RSW,Ft. Myers,1209,327,882,27.05
+BWI,Baltimore,SAN,San Diego,709,162,547,22.85
+BWI,Baltimore,SAT,San Antonio,786,198,588,25.19
+BWI,Baltimore,SDF,Louisville,1106,250,856,22.6
+BWI,Baltimore,SEA,Seattle,694,132,562,19.02
+BWI,Baltimore,SJU,San Juan,621,130,491,20.93
+BWI,Baltimore,SLC,Salt Lake City,989,192,797,19.41
+BWI,Baltimore,STL,St Louis,1192,284,908,23.83
+BWI,Baltimore,TPA,Tampa,2148,501,1647,23.32
+BZN,Bozeman,DEN,Denver,851,144,707,16.92
+BZN,Bozeman,MSP,Minneapolis,688,50,638,7.27
+BZN,Bozeman,SLC,Salt Lake City,1057,59,998,5.58
+CAE,Columbia,ATL,Atlanta,2676,320,2356,11.96
+CAE,Columbia,DFW,Dallas-Fort Worth,937,233,704,24.87
+CAE,Columbia,ORD,Chicago,576,83,493,14.41
+CAK,Akron,ATL,Atlanta,2029,234,1795,11.53
+CAK,Akron,MCO,Orlando,542,56,486,10.33
+CAK,Akron,ORD,Chicago,1199,130,1069,10.84
+CDC,Cedar City,SLC,Salt Lake City,572,54,518,9.44
+CHA,Chattanooga,ATL,Atlanta,2685,372,2313,13.85
+CHA,Chattanooga,DFW,Dallas-Fort Worth,618,120,498,19.42
+CHO,Charlottesville,ATL,Atlanta,919,115,804,12.51
+CHO,Charlottesville,ORD,Chicago,830,199,631,23.98
+CHS,Charleston,ATL,Atlanta,3180,247,2933,7.77
+CHS,Charleston,BWI,Baltimore,1005,170,835,16.92
+CHS,Charleston,DCA,Arlington,637,58,579,9.11
+CHS,Charleston,EWR,Newark,1206,228,978,18.91
+CHS,Charleston,IAH,Houston,570,100,470,17.54
+CHS,Charleston,JFK,New York,1178,335,843,28.44
+CHS,Charleston,MDW,Chicago,535,93,442,17.38
+CHS,Charleston,ORD,Chicago,931,161,770,17.29
+CID,Cedar Rapids,ATL,Atlanta,875,136,739,15.54
+CID,Cedar Rapids,DEN,Denver,797,152,645,19.07
+CID,Cedar Rapids,DFW,Dallas-Fort Worth,980,223,757,22.76
+CID,Cedar Rapids,DTW,Detroit,684,125,559,18.27
+CID,Cedar Rapids,MSP,Minneapolis,709,110,599,15.51
+CID,Cedar Rapids,ORD,Chicago,2562,395,2167,15.42
+CIU,Sault Ste. Marie,DTW,Detroit,597,86,511,14.41
+CLD,San Diego,LAX,Los Angeles,628,71,557,11.31
+CLE,Cleveland,ATL,Atlanta,2837,303,2534,10.68
+CLE,Cleveland,BNA,Nashville,790,128,662,16.2
+CLE,Cleveland,BOS,Boston,1785,271,1514,15.18
+CLE,Cleveland,BWI,Baltimore,1162,185,977,15.92
+CLE,Cleveland,CLT,Charlotte,1147,79,1068,6.89
+CLE,Cleveland,DCA,Arlington,1362,178,1184,13.07
+CLE,Cleveland,DEN,Denver,1231,218,1013,17.71
+CLE,Cleveland,DFW,Dallas-Fort Worth,1531,292,1239,19.07
+CLE,Cleveland,DTW,Detroit,617,117,500,18.96
+CLE,Cleveland,EWR,Newark,1494,309,1185,20.68
+CLE,Cleveland,FLL,Ft. Lauderdale,823,113,710,13.73
+CLE,Cleveland,IAH,Houston,1143,107,1036,9.36
+CLE,Cleveland,LAS,Las Vegas,1373,217,1156,15.8
+CLE,Cleveland,LAX,Los Angeles,799,147,652,18.4
+CLE,Cleveland,LGA,New York,2461,499,1962,20.28
+CLE,Cleveland,MCO,Orlando,1378,243,1135,17.63
+CLE,Cleveland,MDW,Chicago,1782,226,1556,12.68
+CLE,Cleveland,MKE,Milwaukee,754,78,676,10.34
+CLE,Cleveland,MSP,Minneapolis,744,139,605,18.68
+CLE,Cleveland,ORD,Chicago,3975,681,3294,17.13
+CLE,Cleveland,PHX,Phoenix,723,100,623,13.83
+CLE,Cleveland,RSW,Ft. Myers,618,137,481,22.17
+CLE,Cleveland,TPA,Tampa,534,94,440,17.6
+CLL,College Station,DFW,Dallas-Fort Worth,1517,192,1325,12.66
+CLL,College Station,IAH,Houston,685,51,634,7.45
+CLT,Charlotte,ALB,Albany,699,91,608,13.02
+CLT,Charlotte,ATL,Atlanta,6273,905,5368,14.43
+CLT,Charlotte,BDL,Windsor Locks,1600,232,1368,14.5
+CLT,Charlotte,BNA,Nashville,1277,143,1134,11.2
+CLT,Charlotte,BOS,Boston,3517,652,2865,18.54
+CLT,Charlotte,BUF,Buffalo,1195,173,1022,14.48
+CLT,Charlotte,BWI,Baltimore,3341,596,2745,17.84
+CLT,Charlotte,CLE,Cleveland,1150,127,1023,11.04
+CLT,Charlotte,DCA,Arlington,2427,378,2049,15.57
+CLT,Charlotte,DEN,Denver,1888,292,1596,15.47
+CLT,Charlotte,DFW,Dallas-Fort Worth,3977,663,3314,16.67
+CLT,Charlotte,DTW,Detroit,3073,350,2723,11.39
+CLT,Charlotte,EWR,Newark,4006,868,3138,21.67
+CLT,Charlotte,FLL,Ft. Lauderdale,2420,371,2049,15.33
+CLT,Charlotte,IAH,Houston,3556,621,2935,17.46
+CLT,Charlotte,IND,Indianapolis,533,49,484,9.19
+CLT,Charlotte,JAX,Jacksonville,2077,324,1753,15.6
+CLT,Charlotte,JFK,New York,2507,595,1912,23.73
+CLT,Charlotte,LAS,Las Vegas,1547,255,1292,16.48
+CLT,Charlotte,LAX,Los Angeles,1953,357,1596,18.28
+CLT,Charlotte,LGA,New York,3497,727,2770,20.79
+CLT,Charlotte,MCI,Kansas City,1238,173,1065,13.97
+CLT,Charlotte,MCO,Orlando,2945,522,2423,17.72
+CLT,Charlotte,MDW,Chicago,620,102,518,16.45
+CLT,Charlotte,MEM,Memphis,681,121,560,17.77
+CLT,Charlotte,MIA,Miami,2958,503,2455,17.0
+CLT,Charlotte,MSP,Minneapolis,2124,337,1787,15.87
+CLT,Charlotte,MSY,New Orleans,1512,232,1280,15.34
+CLT,Charlotte,ORD,Chicago,4552,823,3729,18.08
+CLT,Charlotte,ORF,Norfolk,599,77,522,12.85
+CLT,Charlotte,PBI,West Palm Beach,1609,237,1372,14.73
+CLT,Charlotte,PHL,Philadelphia,3351,626,2725,18.68
+CLT,Charlotte,PHX,Phoenix,2836,474,2362,16.71
+CLT,Charlotte,PIT,Pittsburgh,2449,344,2105,14.05
+CLT,Charlotte,PVD,Providence,1030,162,868,15.73
+CLT,Charlotte,RDU,Raleigh,2107,288,1819,13.67
+CLT,Charlotte,RIC,Richmond,1338,198,1140,14.8
+CLT,Charlotte,RSW,Ft. Myers,1716,251,1465,14.63
+CLT,Charlotte,SAN,San Diego,712,119,593,16.71
+CLT,Charlotte,SEA,Seattle,835,131,704,15.69
+CLT,Charlotte,SFO,San Francisco,1814,364,1450,20.07
+CLT,Charlotte,SJU,San Juan,709,116,593,16.36
+CLT,Charlotte,SLC,Salt Lake City,616,97,519,15.75
+CLT,Charlotte,STL,St Louis,940,159,781,16.91
+CLT,Charlotte,SYR,Syracuse,591,82,509,13.87
+CLT,Charlotte,TPA,Tampa,2844,402,2442,14.14
+CMH,Columbus,ATL,Atlanta,3252,421,2831,12.95
+CMH,Columbus,BNA,Nashville,617,93,524,15.07
+CMH,Columbus,BWI,Baltimore,1397,263,1134,18.83
+CMH,Columbus,DEN,Denver,881,211,670,23.95
+CMH,Columbus,DFW,Dallas-Fort Worth,1475,190,1285,12.88
+CMH,Columbus,EWR,Newark,850,208,642,24.47
+CMH,Columbus,IAH,Houston,925,170,755,18.38
+CMH,Columbus,JFK,New York,538,123,415,22.86
+CMH,Columbus,LAS,Las Vegas,621,72,549,11.59
+CMH,Columbus,LAX,Los Angeles,585,74,511,12.65
+CMH,Columbus,LGA,New York,1313,352,961,26.81
+CMH,Columbus,MCO,Orlando,1045,159,886,15.22
+CMH,Columbus,MDW,Chicago,1800,273,1527,15.17
+CMH,Columbus,MIA,Miami,584,132,452,22.6
+CMH,Columbus,ORD,Chicago,3131,596,2535,19.04
+CMH,Columbus,PHX,Phoenix,1047,150,897,14.33
+CMH,Columbus,STL,St Louis,591,128,463,21.66
+CMH,Columbus,TPA,Tampa,674,95,579,14.09
+CMI,Champaign/Urbana,ORD,Chicago,1676,245,1431,14.62
+CMX,Hancock,ORD,Chicago,623,73,550,11.72
+COS,Colorado Springs,DEN,Denver,2038,305,1733,14.97
+COS,Colorado Springs,DFW,Dallas-Fort Worth,1056,126,930,11.93
+COS,Colorado Springs,IAH,Houston,882,153,729,17.35
+COS,Colorado Springs,LAX,Los Angeles,639,96,543,15.02
+COS,Colorado Springs,ORD,Chicago,919,174,745,18.93
+COS,Colorado Springs,SLC,Salt Lake City,593,49,544,8.26
+COU,Columbia,DFW,Dallas-Fort Worth,627,93,534,14.83
+COU,Columbia,ORD,Chicago,617,128,489,20.75
+CPR,Casper,DEN,Denver,931,130,801,13.96
+CPR,Casper,SLC,Salt Lake City,814,38,776,4.67
+CRP,Corpus Christi,DFW,Dallas-Fort Worth,1405,352,1053,25.05
+CRP,Corpus Christi,HOU,Houston,1240,176,1064,14.19
+CRP,Corpus Christi,IAH,Houston,2090,260,1830,12.44
+CRW,Charleston,ATL,Atlanta,1293,224,1069,17.32
+CRW,Charleston,ORD,Chicago,556,72,484,12.95
+CSG,Columbus,ATL,Atlanta,1061,141,920,13.29
+CVG,Covington,ATL,Atlanta,2363,251,2112,10.62
+CVG,Covington,DEN,Denver,868,207,661,23.85
+CVG,Covington,DFW,Dallas-Fort Worth,2034,383,1651,18.83
+CVG,Covington,EWR,Newark,1373,246,1127,17.92
+CVG,Covington,IAH,Houston,1074,238,836,22.16
+CVG,Covington,LAS,Las Vegas,644,148,496,22.98
+CVG,Covington,LAX,Los Angeles,533,37,496,6.94
+CVG,Covington,MCO,Orlando,888,121,767,13.63
+CVG,Covington,MIA,Miami,600,112,488,18.67
+CVG,Covington,ORD,Chicago,3906,684,3222,17.51
+CVG,Covington,SLC,Salt Lake City,521,45,476,8.64
+CWA,Mosinee,ORD,Chicago,1338,167,1171,12.48
+DAB,Daytona Beach,ATL,Atlanta,1485,168,1317,11.31
+DAL,Dallas,ABQ,Albuquerque,1559,447,1112,28.67
+DAL,Dallas,AMA,Amarillo,1194,255,939,21.36
+DAL,Dallas,ATL,Atlanta,2849,530,2319,18.6
+DAL,Dallas,AUS,Austin,3825,894,2931,23.37
+DAL,Dallas,BHM,Birmingham,678,174,504,25.66
+DAL,Dallas,BNA,Nashville,890,211,679,23.71
+DAL,Dallas,BWI,Baltimore,1076,256,820,23.79
+DAL,Dallas,DCA,Arlington,2458,489,1969,19.89
+DAL,Dallas,DEN,Denver,1488,341,1147,22.92
+DAL,Dallas,ELP,El Paso,1274,328,946,25.75
+DAL,Dallas,FLL,Ft. Lauderdale,857,210,647,24.5
+DAL,Dallas,HOU,Houston,6069,1290,4779,21.26
+DAL,Dallas,ICT,Wichita,592,126,466,21.28
+DAL,Dallas,LAS,Las Vegas,1423,271,1152,19.04
+DAL,Dallas,LAX,Los Angeles,2464,577,1887,23.42
+DAL,Dallas,LBB,Lubbock,1532,280,1252,18.28
+DAL,Dallas,LGA,New York,2489,642,1847,25.79
+DAL,Dallas,LIT,Little Rock,1007,245,762,24.33
+DAL,Dallas,MAF,Midland,1480,328,1152,22.16
+DAL,Dallas,MCI,Kansas City,2146,553,1593,25.77
+DAL,Dallas,MCO,Orlando,1008,212,796,21.03
+DAL,Dallas,MDW,Chicago,1942,439,1503,22.61
+DAL,Dallas,MSY,New Orleans,2381,445,1936,18.69
+DAL,Dallas,OAK,Oakland,591,142,449,24.03
+DAL,Dallas,OKC,Oklahoma City,935,199,736,21.28
+DAL,Dallas,PHX,Phoenix,1454,308,1146,21.18
+DAL,Dallas,SAN,San Diego,717,150,567,20.92
+DAL,Dallas,SAT,San Antonio,3000,671,2329,22.37
+DAL,Dallas,SFO,San Francisco,1313,370,943,28.18
+DAL,Dallas,SNA,Santa Ana,534,136,398,25.47
+DAL,Dallas,STL,St Louis,2082,476,1606,22.86
+DAL,Dallas,TPA,Tampa,670,185,485,27.61
+DAL,Dallas,TUL,Tulsa,932,262,670,28.11
+DAY,Dayton,ATL,Atlanta,1302,160,1142,12.29
+DAY,Dayton,BWI,Baltimore,681,106,575,15.57
+DAY,Dayton,DFW,Dallas-Fort Worth,910,121,789,13.3
+DAY,Dayton,EWR,Newark,713,156,557,21.88
+DAY,Dayton,MSP,Minneapolis,598,61,537,10.2
+DAY,Dayton,ORD,Chicago,2546,424,2122,16.65
+DBQ,Dubuque,ORD,Chicago,870,114,756,13.1
+DCA,Arlington,ATL,Atlanta,6357,950,5407,14.94
+DCA,Arlington,BDL,Windsor Locks,648,114,534,17.59
+DCA,Arlington,BNA,Nashville,954,124,830,13.0
+DCA,Arlington,BOS,Boston,7415,1084,6331,14.62
+DCA,Arlington,CHS,Charleston,641,101,540,15.76
+DCA,Arlington,CLE,Cleveland,1357,166,1191,12.23
+DCA,Arlington,CLT,Charlotte,2457,319,2138,12.98
+DCA,Arlington,DAL,Dallas,2450,289,2161,11.8
+DCA,Arlington,DEN,Denver,1312,224,1088,17.07
+DCA,Arlington,DFW,Dallas-Fort Worth,3101,505,2596,16.29
+DCA,Arlington,DTW,Detroit,1695,243,1452,14.34
+DCA,Arlington,EWR,Newark,1384,290,1094,20.95
+DCA,Arlington,FLL,Ft. Lauderdale,2444,351,2093,14.36
+DCA,Arlington,HOU,Houston,1221,144,1077,11.79
+DCA,Arlington,IAH,Houston,2000,379,1621,18.95
+DCA,Arlington,IND,Indianapolis,696,91,605,13.07
+DCA,Arlington,JAX,Jacksonville,665,79,586,11.88
+DCA,Arlington,JFK,New York,882,267,615,30.27
+DCA,Arlington,LAX,Los Angeles,992,109,883,10.99
+DCA,Arlington,LGA,New York,3969,759,3210,19.12
+DCA,Arlington,MCI,Kansas City,630,85,545,13.49
+DCA,Arlington,MCO,Orlando,3310,498,2812,15.05
+DCA,Arlington,MDW,Chicago,2732,425,2307,15.56
+DCA,Arlington,MIA,Miami,2932,513,2419,17.5
+DCA,Arlington,MKE,Milwaukee,945,117,828,12.38
+DCA,Arlington,MSP,Minneapolis,1648,235,1413,14.26
+DCA,Arlington,MSY,New Orleans,697,91,606,13.06
+DCA,Arlington,ORD,Chicago,5729,1017,4712,17.75
+DCA,Arlington,PBI,West Palm Beach,962,112,850,11.64
+DCA,Arlington,PHX,Phoenix,967,152,815,15.72
+DCA,Arlington,RSW,Ft. Myers,800,111,689,13.88
+DCA,Arlington,SEA,Seattle,656,57,599,8.69
+DCA,Arlington,SFO,San Francisco,658,120,538,18.24
+DCA,Arlington,SLC,Salt Lake City,627,71,556,11.32
+DCA,Arlington,STL,St Louis,951,118,833,12.41
+DCA,Arlington,TPA,Tampa,2656,433,2223,16.3
+DEN,Denver,ABQ,Albuquerque,1640,339,1301,20.67
+DEN,Denver,AMA,Amarillo,554,96,458,17.33
+DEN,Denver,ASE,Aspen,1022,268,754,26.22
+DEN,Denver,ATL,Atlanta,5066,920,4146,18.16
+DEN,Denver,AUS,Austin,2930,637,2293,21.74
+DEN,Denver,BFL,Bakersfield,601,132,469,21.96
+DEN,Denver,BIL,Billings,1101,264,837,23.98
+DEN,Denver,BIS,Bismarck,1263,233,1030,18.45
+DEN,Denver,BNA,Nashville,2047,382,1665,18.66
+DEN,Denver,BOI,Boise,1936,473,1463,24.43
+DEN,Denver,BOS,Boston,2369,617,1752,26.04
+DEN,Denver,BUR,Burbank,1245,272,973,21.85
+DEN,Denver,BWI,Baltimore,1879,494,1385,26.29
+DEN,Denver,BZN,Bozeman,856,209,647,24.42
+DEN,Denver,CID,Cedar Rapids,666,131,535,19.67
+DEN,Denver,CLE,Cleveland,1359,244,1115,17.95
+DEN,Denver,CLT,Charlotte,1889,256,1633,13.55
+DEN,Denver,CMH,Columbus,692,134,558,19.36
+DEN,Denver,COS,Colorado Springs,2022,532,1490,26.31
+DEN,Denver,CPR,Casper,935,174,761,18.61
+DEN,Denver,CVG,Covington,964,227,737,23.55
+DEN,Denver,DAL,Dallas,1466,319,1147,21.76
+DEN,Denver,DCA,Arlington,1311,194,1117,14.8
+DEN,Denver,DFW,Dallas-Fort Worth,6038,1212,4826,20.07
+DEN,Denver,DRO,Durango,559,106,453,18.96
+DEN,Denver,DSM,Des Moines,964,211,753,21.89
+DEN,Denver,DTW,Detroit,2659,606,2053,22.79
+DEN,Denver,ELP,El Paso,912,179,733,19.63
+DEN,Denver,EUG,Eugene,621,144,477,23.19
+DEN,Denver,EWR,Newark,2554,776,1778,30.38
+DEN,Denver,FAR,Fargo,1215,243,972,20.0
+DEN,Denver,FAT,Fresno,999,207,792,20.72
+DEN,Denver,FCA,Kalispell,765,159,606,20.78
+DEN,Denver,FLL,Ft. Lauderdale,1209,226,983,18.69
+DEN,Denver,FSD,Sioux Falls,1296,296,1000,22.84
+DEN,Denver,GCC,Gillette,627,99,528,15.79
+DEN,Denver,GEG,Spokane,1328,362,966,27.26
+DEN,Denver,GRR,Grand Rapids,693,142,551,20.49
+DEN,Denver,GTF,Great Falls,758,164,594,21.64
+DEN,Denver,HOU,Houston,1751,393,1358,22.44
+DEN,Denver,HYS,Hays,562,80,482,14.23
+DEN,Denver,IAD,Chantilly,3140,771,2369,24.55
+DEN,Denver,IAH,Houston,4788,1099,3689,22.95
+DEN,Denver,ICT,Wichita,826,164,662,19.85
+DEN,Denver,IDA,Idaho Falls,892,186,706,20.85
+DEN,Denver,IND,Indianapolis,1875,394,1481,21.01
+DEN,Denver,ISN,Williston,1137,213,924,18.73
+DEN,Denver,JAC,Jackson,934,239,695,25.59
+DEN,Denver,JFK,New York,809,184,625,22.74
+DEN,Denver,JMS,Jamestown,520,100,420,19.23
+DEN,Denver,LAR,Laramie,557,83,474,14.9
+DEN,Denver,LAS,Las Vegas,6218,1334,4884,21.45
+DEN,Denver,LAX,Los Angeles,5647,1467,4180,25.98
+DEN,Denver,LBB,Lubbock,587,112,475,19.08
+DEN,Denver,LGA,New York,3229,886,2343,27.44
+DEN,Denver,LIT,Little Rock,611,105,506,17.18
+DEN,Denver,LNK,Lincoln,752,144,608,19.15
+DEN,Denver,MAF,Midland,1058,177,881,16.73
+DEN,Denver,MCI,Kansas City,2085,435,1650,20.86
+DEN,Denver,MCO,Orlando,2888,552,2336,19.11
+DEN,Denver,MDW,Chicago,2657,606,2051,22.81
+DEN,Denver,MEM,Memphis,687,125,562,18.2
+DEN,Denver,MFR,Medford,517,131,386,25.34
+DEN,Denver,MIA,Miami,1336,274,1062,20.51
+DEN,Denver,MKE,Milwaukee,2021,467,1554,23.11
+DEN,Denver,MOT,Minot,1004,179,825,17.83
+DEN,Denver,MSN,Madison,710,142,568,20.0
+DEN,Denver,MSO,Missoula,558,118,440,21.15
+DEN,Denver,MSP,Minneapolis,5471,1131,4340,20.67
+DEN,Denver,MSY,New Orleans,1548,312,1236,20.16
+DEN,Denver,OAK,Oakland,1228,270,958,21.99
+DEN,Denver,OKC,Oklahoma City,1775,419,1356,23.61
+DEN,Denver,OMA,Omaha,2031,490,1541,24.13
+DEN,Denver,ONT,Ontario,1148,239,909,20.82
+DEN,Denver,ORD,Chicago,5494,1272,4222,23.15
+DEN,Denver,PDX,Portland,3426,792,2634,23.12
+DEN,Denver,PHL,Philadelphia,2102,427,1675,20.31
+DEN,Denver,PHX,Phoenix,7156,1389,5767,19.41
+DEN,Denver,PIT,Pittsburgh,996,247,749,24.8
+DEN,Denver,PSC,Pasco,690,181,509,26.23
+DEN,Denver,PSP,Palm Springs,981,223,758,22.73
+DEN,Denver,RAP,Rapid City,577,119,458,20.62
+DEN,Denver,RDU,Raleigh,899,217,682,24.14
+DEN,Denver,RKS,Rock Springs,617,93,524,15.07
+DEN,Denver,RNO,Reno,1365,260,1105,19.05
+DEN,Denver,SAN,San Diego,3893,819,3074,21.04
+DEN,Denver,SAT,San Antonio,1718,363,1355,21.13
+DEN,Denver,SBA,Santa Barbara,644,136,508,21.12
+DEN,Denver,SDF,Louisville,588,143,445,24.32
+DEN,Denver,SEA,Seattle,5111,1096,4015,21.44
+DEN,Denver,SFO,San Francisco,5314,1568,3746,29.51
+DEN,Denver,SGF,Springfield,599,110,489,18.36
+DEN,Denver,SGU,St George,583,115,468,19.73
+DEN,Denver,SJC,San Jose,2102,455,1647,21.65
+DEN,Denver,SLC,Salt Lake City,5822,1172,4650,20.13
+DEN,Denver,SMF,Sacramento,2382,549,1833,23.05
+DEN,Denver,SNA,Santa Ana,3326,589,2737,17.71
+DEN,Denver,STL,St Louis,1828,444,1384,24.29
+DEN,Denver,TPA,Tampa,1578,376,1202,23.83
+DEN,Denver,TUL,Tulsa,1472,329,1143,22.35
+DEN,Denver,TUS,Tucson,1841,397,1444,21.56
+DFW,Dallas-Fort Worth,ABI,Abilene,2227,403,1824,18.1
+DFW,Dallas-Fort Worth,ABQ,Albuquerque,1756,356,1400,20.27
+DFW,Dallas-Fort Worth,ACT,Waco,1542,352,1190,22.83
+DFW,Dallas-Fort Worth,AEX,Alexandria,942,190,752,20.17
+DFW,Dallas-Fort Worth,AMA,Amarillo,1123,260,863,23.15
+DFW,Dallas-Fort Worth,ATL,Atlanta,6980,1226,5754,17.56
+DFW,Dallas-Fort Worth,AUS,Austin,4544,887,3657,19.52
+DFW,Dallas-Fort Worth,BDL,Windsor Locks,623,137,486,21.99
+DFW,Dallas-Fort Worth,BHM,Birmingham,600,111,489,18.5
+DFW,Dallas-Fort Worth,BMI,Bloomington,631,146,485,23.14
+DFW,Dallas-Fort Worth,BNA,Nashville,2678,501,2177,18.71
+DFW,Dallas-Fort Worth,BOS,Boston,2989,608,2381,20.34
+DFW,Dallas-Fort Worth,BPT,Beaumont/Port Arthur,922,211,711,22.89
+DFW,Dallas-Fort Worth,BRO,Brownsville,1013,216,797,21.32
+DFW,Dallas-Fort Worth,BTR,Baton Rouge,2247,527,1720,23.45
+DFW,Dallas-Fort Worth,BWI,Baltimore,1746,408,1338,23.37
+DFW,Dallas-Fort Worth,CAE,Columbia,938,238,700,25.37
+DFW,Dallas-Fort Worth,CHA,Chattanooga,620,176,444,28.39
+DFW,Dallas-Fort Worth,CID,Cedar Rapids,985,312,673,31.68
+DFW,Dallas-Fort Worth,CLE,Cleveland,1534,326,1208,21.25
+DFW,Dallas-Fort Worth,CLL,College Station,1521,243,1278,15.98
+DFW,Dallas-Fort Worth,CLT,Charlotte,3963,600,3363,15.14
+DFW,Dallas-Fort Worth,CMH,Columbus,1480,300,1180,20.27
+DFW,Dallas-Fort Worth,COS,Colorado Springs,1060,219,841,20.66
+DFW,Dallas-Fort Worth,COU,Columbia,636,144,492,22.64
+DFW,Dallas-Fort Worth,CRP,Corpus Christi,1408,341,1067,24.22
+DFW,Dallas-Fort Worth,CVG,Covington,2043,445,1598,21.78
+DFW,Dallas-Fort Worth,DAY,Dayton,913,173,740,18.95
+DFW,Dallas-Fort Worth,DCA,Arlington,3102,544,2558,17.54
+DFW,Dallas-Fort Worth,DEN,Denver,5965,1277,4688,21.41
+DFW,Dallas-Fort Worth,DRO,Durango,786,150,636,19.08
+DFW,Dallas-Fort Worth,DSM,Des Moines,822,181,641,22.02
+DFW,Dallas-Fort Worth,DTW,Detroit,2603,585,2018,22.47
+DFW,Dallas-Fort Worth,ELP,El Paso,1334,278,1056,20.84
+DFW,Dallas-Fort Worth,EWR,Newark,2424,626,1798,25.83
+DFW,Dallas-Fort Worth,FAT,Fresno,608,124,484,20.39
+DFW,Dallas-Fort Worth,FLL,Ft. Lauderdale,2657,590,2067,22.21
+DFW,Dallas-Fort Worth,FSM,Fort Smith,1249,285,964,22.82
+DFW,Dallas-Fort Worth,FWA,Fort Wayne,632,126,506,19.94
+DFW,Dallas-Fort Worth,GCK,Garden City,639,120,519,18.78
+DFW,Dallas-Fort Worth,GGG,Longview,618,98,520,15.86
+DFW,Dallas-Fort Worth,GJT,Grand Junction,835,153,682,18.32
+DFW,Dallas-Fort Worth,GPT,Gulfport-Biloxi,900,235,665,26.11
+DFW,Dallas-Fort Worth,GRI,Grand Island,613,108,505,17.62
+DFW,Dallas-Fort Worth,GRK,Killeen,2507,467,2040,18.63
+DFW,Dallas-Fort Worth,GRR,Grand Rapids,733,206,527,28.1
+DFW,Dallas-Fort Worth,HNL,Honolulu,695,236,459,33.96
+DFW,Dallas-Fort Worth,HOU,Houston,1516,340,1176,22.43
+DFW,Dallas-Fort Worth,IAD,Chantilly,1280,276,1004,21.56
+DFW,Dallas-Fort Worth,IAH,Houston,3900,773,3127,19.82
+DFW,Dallas-Fort Worth,ICT,Wichita,774,180,594,23.26
+DFW,Dallas-Fort Worth,IND,Indianapolis,1563,331,1232,21.18
+DFW,Dallas-Fort Worth,JAN,Jackson,2200,514,1686,23.36
+DFW,Dallas-Fort Worth,JAX,Jacksonville,1231,243,988,19.74
+DFW,Dallas-Fort Worth,JFK,New York,550,178,372,32.36
+DFW,Dallas-Fort Worth,JLN,Joplin,640,151,489,23.59
+DFW,Dallas-Fort Worth,LAS,Las Vegas,4231,941,3290,22.24
+DFW,Dallas-Fort Worth,LAW,Lawton,1241,246,995,19.82
+DFW,Dallas-Fort Worth,LAX,Los Angeles,6544,1526,5018,23.32
+DFW,Dallas-Fort Worth,LBB,Lubbock,675,158,517,23.41
+DFW,Dallas-Fort Worth,LCH,Lake Charles,752,151,601,20.08
+DFW,Dallas-Fort Worth,LEX,Lexington,740,159,581,21.49
+DFW,Dallas-Fort Worth,LFT,Lafayette,1555,293,1262,18.84
+DFW,Dallas-Fort Worth,LGA,New York,4375,993,3382,22.7
+DFW,Dallas-Fort Worth,LIT,Little Rock,1271,344,927,27.07
+DFW,Dallas-Fort Worth,LRD,Laredo,1239,226,1013,18.24
+DFW,Dallas-Fort Worth,MAF,Midland,1084,274,810,25.28
+DFW,Dallas-Fort Worth,MCI,Kansas City,2511,478,2033,19.04
+DFW,Dallas-Fort Worth,MCO,Orlando,3761,756,3005,20.1
+DFW,Dallas-Fort Worth,MEI,Meridian,567,141,426,24.87
+DFW,Dallas-Fort Worth,MEM,Memphis,842,186,656,22.09
+DFW,Dallas-Fort Worth,MFE,McAllen,1406,287,1119,20.41
+DFW,Dallas-Fort Worth,MGM,Montgomery,939,217,722,23.11
+DFW,Dallas-Fort Worth,MHK,Manhattan,953,165,788,17.31
+DFW,Dallas-Fort Worth,MIA,Miami,3628,884,2744,24.37
+DFW,Dallas-Fort Worth,MKE,Milwaukee,978,204,774,20.86
+DFW,Dallas-Fort Worth,MLI,Moline,901,180,721,19.98
+DFW,Dallas-Fort Worth,MLU,Monroe,924,221,703,23.92
+DFW,Dallas-Fort Worth,MOB,Mobile,928,190,738,20.47
+DFW,Dallas-Fort Worth,MSN,Madison,900,185,715,20.56
+DFW,Dallas-Fort Worth,MSP,Minneapolis,2534,546,1988,21.55
+DFW,Dallas-Fort Worth,MSY,New Orleans,2577,530,2047,20.57
+DFW,Dallas-Fort Worth,OKC,Oklahoma City,2626,636,1990,24.22
+DFW,Dallas-Fort Worth,OMA,Omaha,1328,271,1057,20.41
+DFW,Dallas-Fort Worth,ONT,Ontario,1412,318,1094,22.52
+DFW,Dallas-Fort Worth,ORD,Chicago,7677,1665,6012,21.69
+DFW,Dallas-Fort Worth,ORF,Norfolk,620,142,478,22.9
+DFW,Dallas-Fort Worth,PBI,West Palm Beach,832,168,664,20.19
+DFW,Dallas-Fort Worth,PDX,Portland,1806,344,1462,19.05
+DFW,Dallas-Fort Worth,PHL,Philadelphia,3533,766,2767,21.68
+DFW,Dallas-Fort Worth,PHX,Phoenix,4084,697,3387,17.07
+DFW,Dallas-Fort Worth,PIA,Peoria,902,178,724,19.73
+DFW,Dallas-Fort Worth,PIT,Pittsburgh,1401,294,1107,20.99
+DFW,Dallas-Fort Worth,PNS,Pensacola,1121,235,886,20.96
+DFW,Dallas-Fort Worth,PSP,Palm Springs,706,159,547,22.52
+DFW,Dallas-Fort Worth,RAP,Rapid City,505,118,387,23.37
+DFW,Dallas-Fort Worth,RDU,Raleigh,1576,332,1244,21.07
+DFW,Dallas-Fort Worth,RIC,Richmond,787,136,651,17.28
+DFW,Dallas-Fort Worth,RNO,Reno,733,161,572,21.96
+DFW,Dallas-Fort Worth,ROW,Roswell,923,169,754,18.31
+DFW,Dallas-Fort Worth,RSW,Ft. Myers,1144,228,916,19.93
+DFW,Dallas-Fort Worth,SAF,Santa Fe,945,173,772,18.31
+DFW,Dallas-Fort Worth,SAN,San Diego,3249,671,2578,20.65
+DFW,Dallas-Fort Worth,SAT,San Antonio,4594,869,3725,18.92
+DFW,Dallas-Fort Worth,SAV,Savannah,702,169,533,24.07
+DFW,Dallas-Fort Worth,SEA,Seattle,3505,679,2826,19.37
+DFW,Dallas-Fort Worth,SFO,San Francisco,4474,1175,3299,26.26
+DFW,Dallas-Fort Worth,SGF,Springfield,2149,478,1671,22.24
+DFW,Dallas-Fort Worth,SHV,Shreveport,2182,536,1646,24.56
+DFW,Dallas-Fort Worth,SJC,San Jose,1487,322,1165,21.65
+DFW,Dallas-Fort Worth,SJT,San Angelo,1558,259,1299,16.62
+DFW,Dallas-Fort Worth,SJU,San Juan,585,149,436,25.47
+DFW,Dallas-Fort Worth,SLC,Salt Lake City,2941,580,2361,19.72
+DFW,Dallas-Fort Worth,SMF,Sacramento,1303,289,1014,22.18
+DFW,Dallas-Fort Worth,SNA,Santa Ana,2822,509,2313,18.04
+DFW,Dallas-Fort Worth,SPI,Springfield,567,127,440,22.4
+DFW,Dallas-Fort Worth,SPS,Wichita Falls,1175,225,950,19.15
+DFW,Dallas-Fort Worth,STL,St Louis,2484,418,2066,16.83
+DFW,Dallas-Fort Worth,TLH,Tallahassee,640,169,471,26.41
+DFW,Dallas-Fort Worth,TPA,Tampa,2466,480,1986,19.46
+DFW,Dallas-Fort Worth,TUL,Tulsa,2576,584,1992,22.67
+DFW,Dallas-Fort Worth,TUS,Tucson,2148,452,1696,21.04
+DFW,Dallas-Fort Worth,TXK,Texarkana,918,149,769,16.23
+DFW,Dallas-Fort Worth,TYR,Tyler,1537,328,1209,21.34
+DFW,Dallas-Fort Worth,TYS,Knoxville,1578,408,1170,25.86
+DFW,Dallas-Fort Worth,VPS,Valparaiso,1693,422,1271,24.93
+DFW,Dallas-Fort Worth,XNA,Fayetteville/Springdale/Rogers,2139,571,1568,26.69
+DHN,Dothan,ATL,Atlanta,1243,190,1053,15.29
+DIK,Dickinson,MSP,Minneapolis,589,28,561,4.75
+DLH,Duluth,MSP,Minneapolis,607,64,543,10.54
+DLH,Duluth,ORD,Chicago,1060,192,868,18.11
+DRO,Durango,DEN,Denver,559,90,469,16.1
+DRO,Durango,DFW,Dallas-Fort Worth,785,153,632,19.49
+DRO,Durango,PHX,Phoenix,680,54,626,7.94
+DSM,Des Moines,ATL,Atlanta,923,108,815,11.7
+DSM,Des Moines,DEN,Denver,1142,239,903,20.93
+DSM,Des Moines,DFW,Dallas-Fort Worth,822,155,667,18.86
+DSM,Des Moines,IAH,Houston,500,84,416,16.8
+DSM,Des Moines,MDW,Chicago,631,77,554,12.2
+DSM,Des Moines,ORD,Chicago,2896,577,2319,19.92
+DTW,Detroit,ABE,Allentown,691,90,601,13.02
+DTW,Detroit,APN,Alpena,552,69,483,12.5
+DTW,Detroit,ATL,Atlanta,4836,872,3964,18.03
+DTW,Detroit,BDL,Windsor Locks,1343,230,1113,17.13
+DTW,Detroit,BHM,Birmingham,583,92,491,15.78
+DTW,Detroit,BNA,Nashville,1980,310,1670,15.66
+DTW,Detroit,BOS,Boston,3374,519,2855,15.38
+DTW,Detroit,BTV,Burlington,518,114,404,22.01
+DTW,Detroit,BUF,Buffalo,793,120,673,15.13
+DTW,Detroit,BWI,Baltimore,2393,354,2039,14.79
+DTW,Detroit,CID,Cedar Rapids,719,106,613,14.74
+DTW,Detroit,CIU,Sault Ste. Marie,598,83,515,13.88
+DTW,Detroit,CLE,Cleveland,672,124,548,18.45
+DTW,Detroit,CLT,Charlotte,3060,361,2699,11.8
+DTW,Detroit,DCA,Arlington,1689,258,1431,15.28
+DTW,Detroit,DEN,Denver,2673,489,2184,18.29
+DTW,Detroit,DFW,Dallas-Fort Worth,2594,445,2149,17.15
+DTW,Detroit,ELM,Elmira,1416,216,1200,15.25
+DTW,Detroit,ESC,Escanaba,557,64,493,11.49
+DTW,Detroit,EVV,Evansville,764,107,657,14.01
+DTW,Detroit,EWR,Newark,2085,452,1633,21.68
+DTW,Detroit,FLL,Ft. Lauderdale,2618,405,2213,15.47
+DTW,Detroit,FWA,Fort Wayne,991,129,862,13.02
+DTW,Detroit,GRB,Green Bay,650,105,545,16.15
+DTW,Detroit,GRR,Grand Rapids,1336,235,1101,17.59
+DTW,Detroit,IAD,Chantilly,691,124,567,17.95
+DTW,Detroit,IAH,Houston,1981,384,1597,19.38
+DTW,Detroit,IND,Indianapolis,803,130,673,16.19
+DTW,Detroit,LAS,Las Vegas,2928,509,2419,17.38
+DTW,Detroit,LAX,Los Angeles,1998,367,1631,18.37
+DTW,Detroit,LGA,New York,4248,965,3283,22.72
+DTW,Detroit,MCI,Kansas City,1416,242,1174,17.09
+DTW,Detroit,MCO,Orlando,2626,358,2268,13.63
+DTW,Detroit,MDT,Harrisburg,522,71,451,13.6
+DTW,Detroit,MDW,Chicago,2748,516,2232,18.78
+DTW,Detroit,MIA,Miami,1196,146,1050,12.21
+DTW,Detroit,MKE,Milwaukee,1714,210,1504,12.25
+DTW,Detroit,MSN,Madison,1418,184,1234,12.98
+DTW,Detroit,MSP,Minneapolis,2642,408,2234,15.44
+DTW,Detroit,MSY,New Orleans,978,213,765,21.78
+DTW,Detroit,OMA,Omaha,646,86,560,13.31
+DTW,Detroit,ORD,Chicago,4114,809,3305,19.66
+DTW,Detroit,ORF,Norfolk,531,68,463,12.81
+DTW,Detroit,PHL,Philadelphia,1970,360,1610,18.27
+DTW,Detroit,PHX,Phoenix,2704,316,2388,11.69
+DTW,Detroit,PIT,Pittsburgh,623,122,501,19.58
+DTW,Detroit,PLN,Pellston,733,110,623,15.01
+DTW,Detroit,PVD,Providence,789,118,671,14.96
+DTW,Detroit,PWM,Portland,512,85,427,16.6
+DTW,Detroit,RDU,Raleigh,925,130,795,14.05
+DTW,Detroit,RIC,Richmond,865,131,734,15.14
+DTW,Detroit,RSW,Ft. Myers,1607,265,1342,16.49
+DTW,Detroit,SAN,San Diego,707,95,612,13.44
+DTW,Detroit,SBN,South Bend,1291,190,1101,14.72
+DTW,Detroit,SEA,Seattle,1893,252,1641,13.31
+DTW,Detroit,SFO,San Francisco,1308,223,1085,17.05
+DTW,Detroit,SLC,Salt Lake City,1386,190,1196,13.71
+DTW,Detroit,STL,St Louis,1330,216,1114,16.24
+DTW,Detroit,TPA,Tampa,2127,358,1769,16.83
+DTW,Detroit,TVC,Traverse City,753,97,656,12.88
+EAU,Eau Claire,ORD,Chicago,635,95,540,14.96
+ECP,Panama City,ATL,Atlanta,2015,243,1772,12.06
+ECP,Panama City,BNA,Nashville,589,51,538,8.66
+ECP,Panama City,IAH,Houston,531,46,485,8.66
+EKO,Elko,SLC,Salt Lake City,517,26,491,5.03
+ELM,Elmira,DTW,Detroit,1413,177,1236,12.53
+ELM,Elmira,ORD,Chicago,583,91,492,15.61
+ELP,El Paso,ATL,Atlanta,698,90,608,12.89
+ELP,El Paso,AUS,Austin,858,153,705,17.83
+ELP,El Paso,DAL,Dallas,1261,163,1098,12.93
+ELP,El Paso,DEN,Denver,864,119,745,13.77
+ELP,El Paso,DFW,Dallas-Fort Worth,1333,198,1135,14.85
+ELP,El Paso,HOU,Houston,913,158,755,17.31
+ELP,El Paso,IAH,Houston,1570,184,1386,11.72
+ELP,El Paso,LAS,Las Vegas,650,111,539,17.08
+ELP,El Paso,LAX,Los Angeles,907,160,747,17.64
+ELP,El Paso,ORD,Chicago,554,109,445,19.68
+ELP,El Paso,PHX,Phoenix,1446,234,1212,16.18
+ELP,El Paso,SAT,San Antonio,786,159,627,20.23
+ERI,Erie,ORD,Chicago,612,77,535,12.58
+ESC,Escanaba,DTW,Detroit,556,53,503,9.53
+EUG,Eugene,DEN,Denver,619,104,515,16.8
+EUG,Eugene,LAX,Los Angeles,508,53,455,10.43
+EUG,Eugene,SFO,San Francisco,1814,352,1462,19.4
+EUG,Eugene,SLC,Salt Lake City,623,27,596,4.33
+EVV,Evansville,ATL,Atlanta,949,141,808,14.86
+EVV,Evansville,DTW,Detroit,765,100,665,13.07
+EVV,Evansville,ORD,Chicago,1651,236,1415,14.29
+EWN,New Bern,ATL,Atlanta,567,70,497,12.35
+EWR,Newark,ATL,Atlanta,4999,891,4108,17.82
+EWR,Newark,AUS,Austin,909,223,686,24.53
+EWR,Newark,BNA,Nashville,1846,428,1418,23.19
+EWR,Newark,BOS,Boston,4324,1016,3308,23.5
+EWR,Newark,BTV,Burlington,537,105,432,19.55
+EWR,Newark,BUF,Buffalo,507,96,411,18.93
+EWR,Newark,CHS,Charleston,1206,220,986,18.24
+EWR,Newark,CLE,Cleveland,1555,439,1116,28.23
+EWR,Newark,CLT,Charlotte,4016,564,3452,14.04
+EWR,Newark,CMH,Columbus,867,132,735,15.22
+EWR,Newark,CVG,Covington,1436,230,1206,16.02
+EWR,Newark,DAY,Dayton,705,140,565,19.86
+EWR,Newark,DCA,Arlington,1380,314,1066,22.75
+EWR,Newark,DEN,Denver,2599,746,1853,28.7
+EWR,Newark,DFW,Dallas-Fort Worth,2525,482,2043,19.09
+EWR,Newark,DTW,Detroit,2073,343,1730,16.55
+EWR,Newark,FLL,Ft. Lauderdale,3377,826,2551,24.46
+EWR,Newark,GSO,Greensboro,808,148,660,18.32
+EWR,Newark,GSP,Greer,648,105,543,16.2
+EWR,Newark,HOU,Houston,840,174,666,20.71
+EWR,Newark,IAD,Chantilly,687,155,532,22.56
+EWR,Newark,IAH,Houston,3285,938,2347,28.55
+EWR,Newark,IND,Indianapolis,1161,181,980,15.59
+EWR,Newark,JAX,Jacksonville,981,190,791,19.37
+EWR,Newark,LAS,Las Vegas,1684,444,1240,26.37
+EWR,Newark,LAX,Los Angeles,4546,1225,3321,26.95
+EWR,Newark,MCI,Kansas City,628,135,493,21.5
+EWR,Newark,MCO,Orlando,4702,1194,3508,25.39
+EWR,Newark,MDW,Chicago,1714,368,1346,21.47
+EWR,Newark,MEM,Memphis,969,188,781,19.4
+EWR,Newark,MHT,Manchester,677,125,552,18.46
+EWR,Newark,MIA,Miami,2671,585,2086,21.9
+EWR,Newark,MKE,Milwaukee,1030,201,829,19.51
+EWR,Newark,MSP,Minneapolis,1252,225,1027,17.97
+EWR,Newark,MSY,New Orleans,1069,224,845,20.95
+EWR,Newark,OMA,Omaha,552,92,460,16.67
+EWR,Newark,ORD,Chicago,3605,998,2607,27.68
+EWR,Newark,ORF,Norfolk,640,124,516,19.38
+EWR,Newark,PBI,West Palm Beach,2525,689,1836,27.29
+EWR,Newark,PHX,Phoenix,2068,498,1570,24.08
+EWR,Newark,PWM,Portland,566,145,421,25.62
+EWR,Newark,RDU,Raleigh,874,180,694,20.59
+EWR,Newark,RIC,Richmond,912,245,667,26.86
+EWR,Newark,ROC,Rochester,721,121,600,16.78
+EWR,Newark,RSW,Ft. Myers,1361,331,1030,24.32
+EWR,Newark,SAN,San Diego,975,291,684,29.85
+EWR,Newark,SAV,Savannah,627,124,503,19.78
+EWR,Newark,SDF,Louisville,583,126,457,21.61
+EWR,Newark,SEA,Seattle,1476,319,1157,21.61
+EWR,Newark,SFO,San Francisco,4960,1436,3524,28.95
+EWR,Newark,SJU,San Juan,1182,325,857,27.5
+EWR,Newark,SNA,Santa Ana,722,172,550,23.82
+EWR,Newark,STL,St Louis,1736,340,1396,19.59
+EWR,Newark,TPA,Tampa,2083,587,1496,28.18
+EYW,Key West,ATL,Atlanta,1417,159,1258,11.22
+EYW,Key West,MIA,Miami,536,89,447,16.6
+FAI,Fairbanks,ANC,Anchorage,663,58,605,8.75
+FAI,Fairbanks,SEA,Seattle,1313,126,1187,9.6
+FAR,Fargo,DEN,Denver,1210,187,1023,15.45
+FAR,Fargo,MSP,Minneapolis,1709,211,1498,12.35
+FAR,Fargo,ORD,Chicago,2026,333,1693,16.44
+FAT,Fresno,DEN,Denver,1002,156,846,15.57
+FAT,Fresno,DFW,Dallas-Fort Worth,607,108,499,17.79
+FAT,Fresno,LAX,Los Angeles,1679,379,1300,22.57
+FAT,Fresno,SEA,Seattle,879,126,753,14.33
+FAT,Fresno,SFO,San Francisco,1168,250,918,21.4
+FAT,Fresno,SLC,Salt Lake City,855,54,801,6.32
+FAY,Fayetteville,ATL,Atlanta,1618,249,1369,15.39
+FCA,Kalispell,DEN,Denver,765,98,667,12.81
+FCA,Kalispell,SLC,Salt Lake City,883,39,844,4.42
+FLG,Flagstaff,PHX,Phoenix,1610,175,1435,10.87
+FLL,Ft. Lauderdale,ACY,Atlantic City,809,205,604,25.34
+FLL,Ft. Lauderdale,ATL,Atlanta,7384,1010,6374,13.68
+FLL,Ft. Lauderdale,AUS,Austin,784,178,606,22.7
+FLL,Ft. Lauderdale,BDL,Windsor Locks,934,281,653,30.09
+FLL,Ft. Lauderdale,BNA,Nashville,771,133,638,17.25
+FLL,Ft. Lauderdale,BOS,Boston,2144,562,1582,26.21
+FLL,Ft. Lauderdale,BUF,Buffalo,582,126,456,21.65
+FLL,Ft. Lauderdale,BWI,Baltimore,3912,730,3182,18.66
+FLL,Ft. Lauderdale,CLE,Cleveland,827,179,648,21.64
+FLL,Ft. Lauderdale,CLT,Charlotte,2411,242,2169,10.04
+FLL,Ft. Lauderdale,DAL,Dallas,860,160,700,18.6
+FLL,Ft. Lauderdale,DCA,Arlington,2443,474,1969,19.4
+FLL,Ft. Lauderdale,DEN,Denver,1205,227,978,18.84
+FLL,Ft. Lauderdale,DFW,Dallas-Fort Worth,2670,373,2297,13.97
+FLL,Ft. Lauderdale,DTW,Detroit,2619,362,2257,13.82
+FLL,Ft. Lauderdale,EWR,Newark,3371,793,2578,23.52
+FLL,Ft. Lauderdale,HOU,Houston,679,98,581,14.43
+FLL,Ft. Lauderdale,HPN,White Plains,660,150,510,22.73
+FLL,Ft. Lauderdale,IAH,Houston,1842,277,1565,15.04
+FLL,Ft. Lauderdale,ISP,Islip,549,158,391,28.78
+FLL,Ft. Lauderdale,JAX,Jacksonville,723,135,588,18.67
+FLL,Ft. Lauderdale,JFK,New York,4327,1119,3208,25.86
+FLL,Ft. Lauderdale,LAS,Las Vegas,1032,165,867,15.99
+FLL,Ft. Lauderdale,LAX,Los Angeles,1744,463,1281,26.55
+FLL,Ft. Lauderdale,LGA,New York,5181,1286,3895,24.82
+FLL,Ft. Lauderdale,MCO,Orlando,667,94,573,14.09
+FLL,Ft. Lauderdale,MDW,Chicago,1140,234,906,20.53
+FLL,Ft. Lauderdale,MSP,Minneapolis,609,111,498,18.23
+FLL,Ft. Lauderdale,MSY,New Orleans,934,133,801,14.24
+FLL,Ft. Lauderdale,ORD,Chicago,2507,483,2024,19.27
+FLL,Ft. Lauderdale,PHL,Philadelphia,1884,333,1551,17.68
+FLL,Ft. Lauderdale,PHX,Phoenix,672,89,583,13.24
+FLL,Ft. Lauderdale,PIT,Pittsburgh,764,191,573,25.0
+FLL,Ft. Lauderdale,PVD,Providence,773,163,610,21.09
+FLL,Ft. Lauderdale,RDU,Raleigh,624,147,477,23.56
+FLL,Ft. Lauderdale,SFO,San Francisco,1242,277,965,22.3
+FLL,Ft. Lauderdale,SJU,San Juan,2779,639,2140,22.99
+FLL,Ft. Lauderdale,TPA,Tampa,1917,401,1516,20.92
+FNT,Flint,ATL,Atlanta,950,84,866,8.84
+FNT,Flint,BWI,Baltimore,526,63,463,11.98
+FNT,Flint,ORD,Chicago,1775,219,1556,12.34
+FSD,Sioux Falls,DEN,Denver,1308,245,1063,18.73
+FSD,Sioux Falls,MSP,Minneapolis,1264,159,1105,12.58
+FSD,Sioux Falls,ORD,Chicago,1943,342,1601,17.6
+FSM,Fort Smith,ATL,Atlanta,669,97,572,14.5
+FSM,Fort Smith,DFW,Dallas-Fort Worth,1244,187,1057,15.03
+FWA,Fort Wayne,ATL,Atlanta,1092,174,918,15.93
+FWA,Fort Wayne,DFW,Dallas-Fort Worth,629,88,541,13.99
+FWA,Fort Wayne,DTW,Detroit,952,157,795,16.49
+FWA,Fort Wayne,ORD,Chicago,2144,336,1808,15.67
+GCC,Gillette,DEN,Denver,627,64,563,10.21
+GCK,Garden City,DFW,Dallas-Fort Worth,638,79,559,12.38
+GEG,Spokane,BOI,Boise,574,85,489,14.81
+GEG,Spokane,DEN,Denver,1337,157,1180,11.74
+GEG,Spokane,LAS,Las Vegas,646,101,545,15.63
+GEG,Spokane,MSP,Minneapolis,769,91,678,11.83
+GEG,Spokane,OAK,Oakland,642,119,523,18.54
+GEG,Spokane,PHX,Phoenix,918,80,838,8.71
+GEG,Spokane,SEA,Seattle,3155,363,2792,11.51
+GEG,Spokane,SLC,Salt Lake City,1197,111,1086,9.27
+GFK,Grand Forks,MSP,Minneapolis,714,77,637,10.78
+GGG,Longview,DFW,Dallas-Fort Worth,615,104,511,16.91
+GJT,Grand Junction,DFW,Dallas-Fort Worth,829,109,720,13.15
+GJT,Grand Junction,PHX,Phoenix,988,62,926,6.28
+GJT,Grand Junction,SLC,Salt Lake City,618,29,589,4.69
+GNV,Gainesville,ATL,Atlanta,2073,335,1738,16.16
+GNV,Gainesville,MIA,Miami,571,87,484,15.24
+GPT,Gulfport-Biloxi,ATL,Atlanta,1405,165,1240,11.74
+GPT,Gulfport-Biloxi,DFW,Dallas-Fort Worth,895,163,732,18.21
+GPT,Gulfport-Biloxi,IAH,Houston,1229,111,1118,9.03
+GRB,Green Bay,DTW,Detroit,645,63,582,9.77
+GRB,Green Bay,MSP,Minneapolis,1052,120,932,11.41
+GRB,Green Bay,ORD,Chicago,2635,341,2294,12.94
+GRI,Grand Island,DFW,Dallas-Fort Worth,611,70,541,11.46
+GRK,Killeen,ATL,Atlanta,587,95,492,16.18
+GRK,Killeen,DFW,Dallas-Fort Worth,2501,370,2131,14.79
+GRK,Killeen,IAH,Houston,788,85,703,10.79
+GRR,Grand Rapids,ATL,Atlanta,1286,132,1154,10.26
+GRR,Grand Rapids,BWI,Baltimore,637,102,535,16.01
+GRR,Grand Rapids,DEN,Denver,764,134,630,17.54
+GRR,Grand Rapids,DFW,Dallas-Fort Worth,729,198,531,27.16
+GRR,Grand Rapids,DTW,Detroit,1391,148,1243,10.64
+GRR,Grand Rapids,MSP,Minneapolis,1072,123,949,11.47
+GRR,Grand Rapids,ORD,Chicago,2694,445,2249,16.52
+GSO,Greensboro,ATL,Atlanta,2649,363,2286,13.7
+GSO,Greensboro,EWR,Newark,808,146,662,18.07
+GSO,Greensboro,LGA,New York,1166,269,897,23.07
+GSP,Greer,ATL,Atlanta,2453,288,2165,11.74
+GSP,Greer,EWR,Newark,660,144,516,21.82
+GSP,Greer,MDW,Chicago,619,93,526,15.02
+GSP,Greer,ORD,Chicago,797,90,707,11.29
+GTF,Great Falls,DEN,Denver,762,96,666,12.6
+GTF,Great Falls,SLC,Salt Lake City,886,29,857,3.27
+GTR,Columbus-Starkville-West Point,ATL,Atlanta,913,112,801,12.27
+HIB,Hibbing,MSP,Minneapolis,555,43,512,7.75
+HLN,Helena,SLC,Salt Lake City,867,39,828,4.5
+HNL,Honolulu,DFW,Dallas-Fort Worth,691,98,593,14.18
+HNL,Honolulu,ITO,Hilo,4786,285,4501,5.95
+HNL,Honolulu,KOA,Kailua/Kona,6383,353,6030,5.53
+HNL,Honolulu,LAS,Las Vegas,811,54,757,6.66
+HNL,Honolulu,LAX,Los Angeles,5202,628,4574,12.07
+HNL,Honolulu,LIH,Lihue,5852,283,5569,4.84
+HNL,Honolulu,OAK,Oakland,520,69,451,13.27
+HNL,Honolulu,OGG,Kahului,8254,512,7742,6.2
+HNL,Honolulu,PDX,Portland,714,70,644,9.8
+HNL,Honolulu,PHX,Phoenix,1122,143,979,12.75
+HNL,Honolulu,SAN,San Diego,638,77,561,12.07
+HNL,Honolulu,SEA,Seattle,1738,172,1566,9.9
+HNL,Honolulu,SFO,San Francisco,2036,311,1725,15.28
+HNL,Honolulu,SJC,San Jose,557,78,479,14.0
+HOB,Hobbs,IAH,Houston,548,48,500,8.76
+HOU,Houston,ABQ,Albuquerque,941,251,690,26.67
+HOU,Houston,ATL,Atlanta,4030,759,3271,18.83
+HOU,Houston,AUS,Austin,1292,323,969,25.0
+HOU,Houston,BHM,Birmingham,606,199,407,32.84
+HOU,Houston,BNA,Nashville,1214,292,922,24.05
+HOU,Houston,BOS,Boston,908,263,645,28.96
+HOU,Houston,BWI,Baltimore,1029,216,813,20.99
+HOU,Houston,CRP,Corpus Christi,1238,286,952,23.1
+HOU,Houston,DAL,Dallas,6079,1229,4850,20.22
+HOU,Houston,DCA,Arlington,1216,227,989,18.67
+HOU,Houston,DEN,Denver,1758,341,1417,19.4
+HOU,Houston,DFW,Dallas-Fort Worth,1506,279,1227,18.53
+HOU,Houston,ELP,El Paso,895,221,674,24.69
+HOU,Houston,EWR,Newark,842,242,600,28.74
+HOU,Houston,FLL,Ft. Lauderdale,677,207,470,30.58
+HOU,Houston,HRL,Harlingen,1537,310,1227,20.17
+HOU,Houston,IND,Indianapolis,537,149,388,27.75
+HOU,Houston,LAS,Las Vegas,1418,217,1201,15.3
+HOU,Houston,LAX,Los Angeles,1533,366,1167,23.87
+HOU,Houston,LGA,New York,908,287,621,31.61
+HOU,Houston,MAF,Midland,1110,233,877,20.99
+HOU,Houston,MCI,Kansas City,616,153,463,24.84
+HOU,Houston,MCO,Orlando,1394,407,987,29.2
+HOU,Houston,MDW,Chicago,2044,428,1616,20.94
+HOU,Houston,MEM,Memphis,619,181,438,29.24
+HOU,Houston,MSY,New Orleans,3006,602,2404,20.03
+HOU,Houston,OAK,Oakland,630,124,506,19.68
+HOU,Houston,OKC,Oklahoma City,1181,242,939,20.49
+HOU,Houston,PHX,Phoenix,1381,254,1127,18.39
+HOU,Houston,RDU,Raleigh,501,161,340,32.14
+HOU,Houston,SAN,San Diego,682,181,501,26.54
+HOU,Houston,SAT,San Antonio,1290,295,995,22.87
+HOU,Houston,STL,St Louis,1205,246,959,20.41
+HOU,Houston,TPA,Tampa,965,279,686,28.91
+HOU,Houston,TUL,Tulsa,916,223,693,24.34
+HPN,White Plains,ATL,Atlanta,1820,416,1404,22.86
+HPN,White Plains,FLL,Ft. Lauderdale,658,154,504,23.4
+HPN,White Plains,MCO,Orlando,1212,246,966,20.3
+HPN,White Plains,ORD,Chicago,1677,300,1377,17.89
+HPN,White Plains,PBI,West Palm Beach,1016,244,772,24.02
+HRL,Harlingen,HOU,Houston,1537,188,1349,12.23
+HRL,Harlingen,IAH,Houston,1176,99,1077,8.42
+HSV,Huntsville,ATL,Atlanta,2444,291,2153,11.91
+HSV,Huntsville,IAH,Houston,878,95,783,10.82
+HSV,Huntsville,ORD,Chicago,558,126,432,22.58
+HYS,Hays,DEN,Denver,558,75,483,13.44
+IAD,Chantilly,ATL,Atlanta,2618,406,2212,15.51
+IAD,Chantilly,BOS,Boston,1984,387,1597,19.51
+IAD,Chantilly,DEN,Denver,3068,602,2466,19.62
+IAD,Chantilly,DFW,Dallas-Fort Worth,1315,250,1065,19.01
+IAD,Chantilly,DTW,Detroit,684,99,585,14.47
+IAD,Chantilly,EWR,Newark,681,145,536,21.29
+IAD,Chantilly,IAH,Houston,1370,339,1031,24.74
+IAD,Chantilly,JFK,New York,912,165,747,18.09
+IAD,Chantilly,LAS,Las Vegas,1169,247,922,21.13
+IAD,Chantilly,LAX,Los Angeles,3574,702,2872,19.64
+IAD,Chantilly,MCO,Orlando,1646,381,1265,23.15
+IAD,Chantilly,MDW,Chicago,663,89,574,13.42
+IAD,Chantilly,MIA,Miami,803,116,687,14.45
+IAD,Chantilly,MSP,Minneapolis,583,63,520,10.81
+IAD,Chantilly,ORD,Chicago,1704,359,1345,21.07
+IAD,Chantilly,SAN,San Diego,1128,185,943,16.4
+IAD,Chantilly,SEA,Seattle,1069,206,863,19.27
+IAD,Chantilly,SFO,San Francisco,3585,726,2859,20.25
+IAD,Chantilly,TPA,Tampa,982,208,774,21.18
+IAH,Houston,ABQ,Albuquerque,782,150,632,19.18
+IAH,Houston,AEX,Alexandria,903,135,768,14.95
+IAH,Houston,AMA,Amarillo,883,99,784,11.21
+IAH,Houston,ATL,Atlanta,3915,779,3136,19.9
+IAH,Houston,AUS,Austin,2001,523,1478,26.14
+IAH,Houston,BHM,Birmingham,1565,264,1301,16.87
+IAH,Houston,BNA,Nashville,1028,190,838,18.48
+IAH,Houston,BOS,Boston,1643,448,1195,27.27
+IAH,Houston,BRO,Brownsville,1268,165,1103,13.01
+IAH,Houston,BTR,Baton Rouge,2275,290,1985,12.75
+IAH,Houston,BWI,Baltimore,979,261,718,26.66
+IAH,Houston,CHS,Charleston,570,85,485,14.91
+IAH,Houston,CLE,Cleveland,1159,231,928,19.93
+IAH,Houston,CLL,College Station,681,78,603,11.45
+IAH,Houston,CLT,Charlotte,3419,466,2953,13.63
+IAH,Houston,CMH,Columbus,940,133,807,14.15
+IAH,Houston,COS,Colorado Springs,902,188,714,20.84
+IAH,Houston,CRP,Corpus Christi,2087,286,1801,13.7
+IAH,Houston,CVG,Covington,1067,190,877,17.81
+IAH,Houston,DCA,Arlington,1998,480,1518,24.02
+IAH,Houston,DEN,Denver,4473,1212,3261,27.1
+IAH,Houston,DFW,Dallas-Fort Worth,3855,758,3097,19.66
+IAH,Houston,DTW,Detroit,1891,440,1451,23.27
+IAH,Houston,ECP,Panama City,536,77,459,14.37
+IAH,Houston,ELP,El Paso,1528,248,1280,16.23
+IAH,Houston,EWR,Newark,3169,998,2171,31.49
+IAH,Houston,FLL,Ft. Lauderdale,1843,419,1424,22.73
+IAH,Houston,GPT,Gulfport-Biloxi,1232,158,1074,12.82
+IAH,Houston,GRK,Killeen,791,103,688,13.02
+IAH,Houston,HOB,Hobbs,542,71,471,13.1
+IAH,Houston,HRL,Harlingen,1181,135,1046,11.43
+IAH,Houston,HSV,Huntsville,869,132,737,15.19
+IAH,Houston,IAD,Chantilly,1294,320,974,24.73
+IAH,Houston,ICT,Wichita,1037,156,881,15.04
+IAH,Houston,IND,Indianapolis,971,179,792,18.43
+IAH,Houston,JAN,Jackson,1903,230,1673,12.09
+IAH,Houston,JAX,Jacksonville,619,130,489,21.0
+IAH,Houston,LAS,Las Vegas,2756,771,1985,27.98
+IAH,Houston,LAX,Los Angeles,4393,1543,2850,35.12
+IAH,Houston,LBB,Lubbock,1035,128,907,12.37
+IAH,Houston,LCH,Lake Charles,1057,119,938,11.26
+IAH,Houston,LFT,Lafayette,2109,285,1824,13.51
+IAH,Houston,LGA,New York,2275,736,1539,32.35
+IAH,Houston,LIT,Little Rock,1748,252,1496,14.42
+IAH,Houston,LRD,Laredo,899,92,807,10.23
+IAH,Houston,MAF,Midland,2014,275,1739,13.65
+IAH,Houston,MCI,Kansas City,1608,278,1330,17.29
+IAH,Houston,MCO,Orlando,2592,695,1897,26.81
+IAH,Houston,MEM,Memphis,1703,278,1425,16.32
+IAH,Houston,MFE,McAllen,1897,354,1543,18.66
+IAH,Houston,MIA,Miami,2855,571,2284,20.0
+IAH,Houston,MKE,Milwaukee,850,165,685,19.41
+IAH,Houston,MLU,Monroe,773,76,697,9.83
+IAH,Houston,MOB,Mobile,1488,179,1309,12.03
+IAH,Houston,MSP,Minneapolis,1650,292,1358,17.7
+IAH,Houston,MSY,New Orleans,2730,622,2108,22.78
+IAH,Houston,OKC,Oklahoma City,977,152,825,15.56
+IAH,Houston,OMA,Omaha,1190,170,1020,14.29
+IAH,Houston,ORD,Chicago,4225,1198,3027,28.36
+IAH,Houston,PDX,Portland,765,209,556,27.32
+IAH,Houston,PHL,Philadelphia,2145,503,1642,23.45
+IAH,Houston,PHX,Phoenix,3256,633,2623,19.44
+IAH,Houston,PIT,Pittsburgh,758,153,605,20.18
+IAH,Houston,PNS,Pensacola,1391,178,1213,12.8
+IAH,Houston,RIC,Richmond,508,94,414,18.5
+IAH,Houston,RSW,Ft. Myers,613,158,455,25.77
+IAH,Houston,SAN,San Diego,2011,540,1471,26.85
+IAH,Houston,SAT,San Antonio,2280,600,1680,26.32
+IAH,Houston,SDF,Louisville,720,72,648,10.0
+IAH,Houston,SEA,Seattle,2196,560,1636,25.5
+IAH,Houston,SFO,San Francisco,3407,1131,2276,33.2
+IAH,Houston,SHV,Shreveport,1442,218,1224,15.12
+IAH,Houston,SJU,San Juan,525,143,382,27.24
+IAH,Houston,SLC,Salt Lake City,2022,420,1602,20.77
+IAH,Houston,SMF,Sacramento,642,151,491,23.52
+IAH,Houston,SNA,Santa Ana,1496,333,1163,22.26
+IAH,Houston,STL,St Louis,859,91,768,10.59
+IAH,Houston,TPA,Tampa,1744,471,1273,27.01
+IAH,Houston,TUL,Tulsa,1781,221,1560,12.41
+IAH,Houston,TUS,Tucson,1142,211,931,18.48
+IAH,Houston,TYR,Tyler,667,81,586,12.14
+IAH,Houston,TYS,Knoxville,768,90,678,11.72
+IAH,Houston,VPS,Valparaiso,880,124,756,14.09
+IAH,Houston,XNA,Fayetteville/Springdale/Rogers,1059,182,877,17.19
+ICT,Wichita,ATL,Atlanta,964,126,838,13.07
+ICT,Wichita,DAL,Dallas,590,67,523,11.36
+ICT,Wichita,DEN,Denver,874,170,704,19.45
+ICT,Wichita,DFW,Dallas-Fort Worth,770,150,620,19.48
+ICT,Wichita,IAH,Houston,1079,162,917,15.01
+ICT,Wichita,MDW,Chicago,597,110,487,18.43
+ICT,Wichita,MSP,Minneapolis,629,84,545,13.35
+ICT,Wichita,ORD,Chicago,2009,417,1592,20.76
+IDA,Idaho Falls,DEN,Denver,891,126,765,14.14
+IDA,Idaho Falls,SLC,Salt Lake City,1318,50,1268,3.79
+ILM,Wilmington,ATL,Atlanta,1598,197,1401,12.33
+IND,Indianapolis,ATL,Atlanta,3801,472,3329,12.42
+IND,Indianapolis,BWI,Baltimore,995,171,824,17.19
+IND,Indianapolis,CLT,Charlotte,814,88,726,10.81
+IND,Indianapolis,DCA,Arlington,702,98,604,13.96
+IND,Indianapolis,DEN,Denver,1835,337,1498,18.37
+IND,Indianapolis,DFW,Dallas-Fort Worth,1560,208,1352,13.33
+IND,Indianapolis,DTW,Detroit,670,115,555,17.16
+IND,Indianapolis,EWR,Newark,1205,274,931,22.74
+IND,Indianapolis,HOU,Houston,532,93,439,17.48
+IND,Indianapolis,IAH,Houston,896,173,723,19.31
+IND,Indianapolis,LAS,Las Vegas,859,98,761,11.41
+IND,Indianapolis,LAX,Los Angeles,784,99,685,12.63
+IND,Indianapolis,MCI,Kansas City,612,99,513,16.18
+IND,Indianapolis,MCO,Orlando,1282,228,1054,17.78
+IND,Indianapolis,MSP,Minneapolis,968,120,848,12.4
+IND,Indianapolis,ORD,Chicago,2910,499,2411,17.15
+IND,Indianapolis,PHX,Phoenix,1298,168,1130,12.94
+IND,Indianapolis,RSW,Ft. Myers,749,116,633,15.49
+IND,Indianapolis,TPA,Tampa,897,130,767,14.49
+ISN,Williston,DEN,Denver,1138,156,982,13.71
+ISN,Williston,MSP,Minneapolis,1056,95,961,9.0
+ISP,Islip,BWI,Baltimore,1490,288,1202,19.33
+ISP,Islip,FLL,Ft. Lauderdale,550,68,482,12.36
+ISP,Islip,MCO,Orlando,1037,190,847,18.32
+ISP,Islip,PBI,West Palm Beach,681,143,538,21.0
+ITO,Hilo,HNL,Honolulu,4786,292,4494,6.1
+ITO,Hilo,OGG,Kahului,667,29,638,4.35
+JAC,Jackson,DEN,Denver,1067,180,887,16.87
+JAC,Jackson,SLC,Salt Lake City,944,73,871,7.73
+JAN,Jackson,ATL,Atlanta,2280,272,2008,11.93
+JAN,Jackson,DFW,Dallas-Fort Worth,2195,445,1750,20.27
+JAN,Jackson,IAH,Houston,1904,228,1676,11.97
+JAN,Jackson,ORD,Chicago,547,55,492,10.05
+JAX,Jacksonville,ATL,Atlanta,5081,651,4430,12.81
+JAX,Jacksonville,BNA,Nashville,906,166,740,18.32
+JAX,Jacksonville,BOS,Boston,673,148,525,21.99
+JAX,Jacksonville,BWI,Baltimore,1092,172,920,15.75
+JAX,Jacksonville,CLT,Charlotte,2075,262,1813,12.63
+JAX,Jacksonville,DCA,Arlington,664,68,596,10.24
+JAX,Jacksonville,DFW,Dallas-Fort Worth,1231,209,1022,16.98
+JAX,Jacksonville,EWR,Newark,876,168,708,19.18
+JAX,Jacksonville,FLL,Ft. Lauderdale,724,111,613,15.33
+JAX,Jacksonville,IAH,Houston,608,127,481,20.89
+JAX,Jacksonville,JFK,New York,936,240,696,25.64
+JAX,Jacksonville,ORD,Chicago,572,147,425,25.7
+JFK,New York,ATL,Atlanta,1891,517,1374,27.34
+JFK,New York,AUS,Austin,1564,355,1209,22.7
+JFK,New York,BOS,Boston,4892,1056,3836,21.59
+JFK,New York,BTV,Burlington,1000,206,794,20.6
+JFK,New York,BUF,Buffalo,2403,549,1854,22.85
+JFK,New York,CHS,Charleston,1180,195,985,16.53
+JFK,New York,CLT,Charlotte,2504,456,2048,18.21
+JFK,New York,CMH,Columbus,526,122,404,23.19
+JFK,New York,DCA,Arlington,896,214,682,23.88
+JFK,New York,DEN,Denver,807,202,605,25.03
+JFK,New York,DFW,Dallas-Fort Worth,548,75,473,13.69
+JFK,New York,FLL,Ft. Lauderdale,4334,996,3338,22.98
+JFK,New York,IAD,Chantilly,913,216,697,23.66
+JFK,New York,JAX,Jacksonville,941,222,719,23.59
+JFK,New York,LAS,Las Vegas,3654,623,3031,17.05
+JFK,New York,LAX,Los Angeles,11875,1787,10088,15.05
+JFK,New York,LGB,Long Beach,604,119,485,19.7
+JFK,New York,MCO,Orlando,5266,1012,4254,19.22
+JFK,New York,MIA,Miami,3533,757,2776,21.43
+JFK,New York,MSP,Minneapolis,838,177,661,21.12
+JFK,New York,MSY,New Orleans,1088,220,868,20.22
+JFK,New York,ORD,Chicago,1541,337,1204,21.87
+JFK,New York,PBI,West Palm Beach,1861,437,1424,23.48
+JFK,New York,PDX,Portland,851,255,596,29.96
+JFK,New York,PHX,Phoenix,2287,463,1824,20.24
+JFK,New York,PWM,Portland,1143,237,906,20.73
+JFK,New York,RDU,Raleigh,1492,303,1189,20.31
+JFK,New York,ROC,Rochester,1071,229,842,21.38
+JFK,New York,RSW,Ft. Myers,1199,247,952,20.6
+JFK,New York,SAN,San Diego,1688,346,1342,20.5
+JFK,New York,SAV,Savannah,657,105,552,15.98
+JFK,New York,SEA,Seattle,2080,505,1575,24.28
+JFK,New York,SFO,San Francisco,8323,1463,6860,17.58
+JFK,New York,SJU,San Juan,4397,949,3448,21.58
+JFK,New York,SLC,Salt Lake City,1827,399,1428,21.84
+JFK,New York,STT,Charlotte Amalie,543,85,458,15.65
+JFK,New York,SYR,Syracuse,983,244,739,24.82
+JFK,New York,TPA,Tampa,2502,526,1976,21.02
+JLN,Joplin,DFW,Dallas-Fort Worth,633,105,528,16.59
+JNU,Juneau,ANC,Anchorage,1019,159,860,15.6
+JNU,Juneau,SEA,Seattle,1215,165,1050,13.58
+JNU,Juneau,SIT,Sitka,747,94,653,12.58
+KOA,Kailua/Kona,HNL,Honolulu,6329,428,5901,6.76
+KOA,Kailua/Kona,LAX,Los Angeles,1378,208,1170,15.09
+KOA,Kailua/Kona,OGG,Kahului,857,45,812,5.25
+KOA,Kailua/Kona,SEA,Seattle,591,52,539,8.8
+KOA,Kailua/Kona,SFO,San Francisco,683,118,565,17.28
+KTN,Ketchikan,SEA,Seattle,1300,189,1111,14.54
+LAN,Lansing,MSP,Minneapolis,515,65,450,12.62
+LAN,Lansing,ORD,Chicago,843,110,733,13.05
+LAR,Laramie,DEN,Denver,557,53,504,9.52
+LAS,Las Vegas,ABQ,Albuquerque,1260,267,993,21.19
+LAS,Las Vegas,ATL,Atlanta,4101,594,3507,14.48
+LAS,Las Vegas,AUS,Austin,1195,263,932,22.01
+LAS,Las Vegas,BNA,Nashville,878,248,630,28.25
+LAS,Las Vegas,BOI,Boise,655,153,502,23.36
+LAS,Las Vegas,BOS,Boston,1007,292,715,29.0
+LAS,Las Vegas,BUF,Buffalo,544,112,432,20.59
+LAS,Las Vegas,BUR,Burbank,3058,603,2455,19.72
+LAS,Las Vegas,BWI,Baltimore,1702,401,1301,23.56
+LAS,Las Vegas,CLE,Cleveland,1375,294,1081,21.38
+LAS,Las Vegas,CLT,Charlotte,1542,121,1421,7.85
+LAS,Las Vegas,CMH,Columbus,619,144,475,23.26
+LAS,Las Vegas,CVG,Covington,641,159,482,24.8
+LAS,Las Vegas,DAL,Dallas,1427,378,1049,26.49
+LAS,Las Vegas,DEN,Denver,6210,1266,4944,20.39
+LAS,Las Vegas,DFW,Dallas-Fort Worth,4214,674,3540,15.99
+LAS,Las Vegas,DTW,Detroit,2924,464,2460,15.87
+LAS,Las Vegas,ELP,El Paso,651,181,470,27.8
+LAS,Las Vegas,EWR,Newark,1692,272,1420,16.08
+LAS,Las Vegas,FLL,Ft. Lauderdale,1027,279,748,27.17
+LAS,Las Vegas,GEG,Spokane,647,168,479,25.97
+LAS,Las Vegas,HNL,Honolulu,811,69,742,8.51
+LAS,Las Vegas,HOU,Houston,1399,291,1108,20.8
+LAS,Las Vegas,IAD,Chantilly,1165,256,909,21.97
+LAS,Las Vegas,IAH,Houston,2769,537,2232,19.39
+LAS,Las Vegas,IND,Indianapolis,850,249,601,29.29
+LAS,Las Vegas,JFK,New York,3650,746,2904,20.44
+LAS,Las Vegas,LAX,Los Angeles,9652,2069,7583,21.44
+LAS,Las Vegas,LGB,Long Beach,1130,205,925,18.14
+LAS,Las Vegas,MAF,Midland,554,139,415,25.09
+LAS,Las Vegas,MCI,Kansas City,1602,398,1204,24.84
+LAS,Las Vegas,MCO,Orlando,941,260,681,27.63
+LAS,Las Vegas,MDW,Chicago,2690,599,2091,22.27
+LAS,Las Vegas,MIA,Miami,1389,141,1248,10.15
+LAS,Las Vegas,MKE,Milwaukee,1093,241,852,22.05
+LAS,Las Vegas,MSP,Minneapolis,2532,379,2153,14.97
+LAS,Las Vegas,MSY,New Orleans,703,195,508,27.74
+LAS,Las Vegas,OAK,Oakland,3426,861,2565,25.13
+LAS,Las Vegas,OKC,Oklahoma City,659,175,484,26.56
+LAS,Las Vegas,OMA,Omaha,837,225,612,26.88
+LAS,Las Vegas,ONT,Ontario,1370,407,963,29.71
+LAS,Las Vegas,ORD,Chicago,4196,801,3395,19.09
+LAS,Las Vegas,PDX,Portland,2575,471,2104,18.29
+LAS,Las Vegas,PHL,Philadelphia,2115,383,1732,18.11
+LAS,Las Vegas,PHX,Phoenix,5423,974,4449,17.96
+LAS,Las Vegas,PIT,Pittsburgh,598,137,461,22.91
+LAS,Las Vegas,RNO,Reno,3197,668,2529,20.89
+LAS,Las Vegas,SAN,San Diego,4061,934,3127,23.0
+LAS,Las Vegas,SAT,San Antonio,1271,303,968,23.84
+LAS,Las Vegas,SEA,Seattle,5008,787,4221,15.71
+LAS,Las Vegas,SFO,San Francisco,7816,2040,5776,26.1
+LAS,Las Vegas,SJC,San Jose,2781,654,2127,23.52
+LAS,Las Vegas,SLC,Salt Lake City,3738,671,3067,17.95
+LAS,Las Vegas,SMF,Sacramento,2478,567,1911,22.88
+LAS,Las Vegas,SNA,Santa Ana,2403,466,1937,19.39
+LAS,Las Vegas,STL,St Louis,1422,282,1140,19.83
+LAS,Las Vegas,TPA,Tampa,572,147,425,25.7
+LAS,Las Vegas,TUS,Tucson,1098,236,862,21.49
+LAW,Lawton,DFW,Dallas-Fort Worth,1237,191,1046,15.44
+LAX,Los Angeles,ABQ,Albuquerque,1813,456,1357,25.15
+LAX,Los Angeles,ASE,Aspen,749,170,579,22.7
+LAX,Los Angeles,ATL,Atlanta,5646,1040,4606,18.42
+LAX,Los Angeles,AUS,Austin,2590,491,2099,18.96
+LAX,Los Angeles,BNA,Nashville,1627,354,1273,21.76
+LAX,Los Angeles,BOI,Boise,670,167,503,24.93
+LAX,Los Angeles,BOS,Boston,4005,627,3378,15.66
+LAX,Los Angeles,BWI,Baltimore,1114,259,855,23.25
+LAX,Los Angeles,CLD,San Diego,627,84,543,13.4
+LAX,Los Angeles,CLE,Cleveland,802,216,586,26.93
+LAX,Los Angeles,CLT,Charlotte,1950,316,1634,16.21
+LAX,Los Angeles,CMH,Columbus,586,89,497,15.19
+LAX,Los Angeles,COS,Colorado Springs,641,120,521,18.72
+LAX,Los Angeles,CVG,Covington,533,105,428,19.7
+LAX,Los Angeles,DAL,Dallas,2460,549,1911,22.32
+LAX,Los Angeles,DCA,Arlington,993,112,881,11.28
+LAX,Los Angeles,DEN,Denver,5706,1362,4344,23.87
+LAX,Los Angeles,DFW,Dallas-Fort Worth,6557,1113,5444,16.97
+LAX,Los Angeles,DTW,Detroit,1996,451,1545,22.6
+LAX,Los Angeles,ELP,El Paso,909,248,661,27.28
+LAX,Los Angeles,EUG,Eugene,509,97,412,19.06
+LAX,Los Angeles,EWR,Newark,4547,1016,3531,22.34
+LAX,Los Angeles,FAT,Fresno,1999,470,1529,23.51
+LAX,Los Angeles,FLL,Ft. Lauderdale,1739,501,1238,28.81
+LAX,Los Angeles,HNL,Honolulu,5211,972,4239,18.65
+LAX,Los Angeles,HOU,Houston,1539,439,1100,28.53
+LAX,Los Angeles,IAD,Chantilly,3500,622,2878,17.77
+LAX,Los Angeles,IAH,Houston,4194,994,3200,23.7
+LAX,Los Angeles,IND,Indianapolis,786,180,606,22.9
+LAX,Los Angeles,JFK,New York,11872,2183,9689,18.39
+LAX,Los Angeles,KOA,Kailua/Kona,1382,245,1137,17.73
+LAX,Los Angeles,LAS,Las Vegas,9528,2069,7459,21.71
+LAX,Los Angeles,LIH,Lihue,1296,194,1102,14.97
+LAX,Los Angeles,MCI,Kansas City,992,282,710,28.43
+LAX,Los Angeles,MCO,Orlando,2408,382,2026,15.86
+LAX,Los Angeles,MDW,Chicago,1845,488,1357,26.45
+LAX,Los Angeles,MIA,Miami,3012,419,2593,13.91
+LAX,Los Angeles,MRY,Monterey,1474,281,1193,19.06
+LAX,Los Angeles,MSP,Minneapolis,3079,604,2475,19.62
+LAX,Los Angeles,MSY,New Orleans,1853,381,1472,20.56
+LAX,Los Angeles,OAK,Oakland,6061,1570,4491,25.9
+LAX,Los Angeles,OGG,Kahului,2698,389,2309,14.42
+LAX,Los Angeles,ORD,Chicago,8149,1654,6495,20.3
+LAX,Los Angeles,PDX,Portland,3271,431,2840,13.18
+LAX,Los Angeles,PHL,Philadelphia,1868,264,1604,14.13
+LAX,Los Angeles,PHX,Phoenix,7250,1628,5622,22.46
+LAX,Los Angeles,PSP,Palm Springs,717,122,595,17.02
+LAX,Los Angeles,RDU,Raleigh,804,142,662,17.66
+LAX,Los Angeles,RNO,Reno,1898,454,1444,23.92
+LAX,Los Angeles,SAN,San Diego,4541,844,3697,18.59
+LAX,Los Angeles,SAT,San Antonio,1536,355,1181,23.11
+LAX,Los Angeles,SBA,Santa Barbara,1431,220,1211,15.37
+LAX,Los Angeles,SBP,San Luis Obispo,1343,214,1129,15.93
+LAX,Los Angeles,SEA,Seattle,7705,975,6730,12.65
+LAX,Los Angeles,SFO,San Francisco,13115,3233,9882,24.65
+LAX,Los Angeles,SJC,San Jose,6201,1452,4749,23.42
+LAX,Los Angeles,SLC,Salt Lake City,5518,1094,4424,19.83
+LAX,Los Angeles,SMF,Sacramento,5489,1358,4131,24.74
+LAX,Los Angeles,STL,St Louis,1462,342,1120,23.39
+LAX,Los Angeles,TPA,Tampa,604,136,468,22.52
+LAX,Los Angeles,TUS,Tucson,2621,610,2011,23.27
+LBB,Lubbock,DAL,Dallas,1533,204,1329,13.31
+LBB,Lubbock,DEN,Denver,592,110,482,18.58
+LBB,Lubbock,DFW,Dallas-Fort Worth,669,143,526,21.38
+LBB,Lubbock,IAH,Houston,1034,130,904,12.57
+LCH,Lake Charles,DFW,Dallas-Fort Worth,749,103,646,13.75
+LCH,Lake Charles,IAH,Houston,1055,91,964,8.63
+LEX,Lexington,ATL,Atlanta,2255,273,1982,12.11
+LEX,Lexington,DFW,Dallas-Fort Worth,737,110,627,14.93
+LEX,Lexington,ORD,Chicago,1924,260,1664,13.51
+LFT,Lafayette,ATL,Atlanta,1187,203,984,17.1
+LFT,Lafayette,DFW,Dallas-Fort Worth,1547,229,1318,14.8
+LFT,Lafayette,IAH,Houston,2127,277,1850,13.02
+LGA,New York,ATL,Atlanta,7986,1752,6234,21.94
+LGA,New York,BNA,Nashville,2241,580,1661,25.88
+LGA,New York,BOS,Boston,6659,1269,5390,19.06
+LGA,New York,CLE,Cleveland,2467,439,2028,17.79
+LGA,New York,CLT,Charlotte,3560,508,3052,14.27
+LGA,New York,CMH,Columbus,1316,390,926,29.64
+LGA,New York,DAL,Dallas,2471,494,1977,19.99
+LGA,New York,DCA,Arlington,3963,690,3273,17.41
+LGA,New York,DEN,Denver,3214,763,2451,23.74
+LGA,New York,DFW,Dallas-Fort Worth,4359,734,3625,16.84
+LGA,New York,DTW,Detroit,4257,941,3316,22.1
+LGA,New York,FLL,Ft. Lauderdale,5179,1289,3890,24.89
+LGA,New York,GSO,Greensboro,1161,325,836,27.99
+LGA,New York,HOU,Houston,887,215,672,24.24
+LGA,New York,IAH,Houston,2225,439,1786,19.73
+LGA,New York,MCI,Kansas City,661,235,426,35.55
+LGA,New York,MCO,Orlando,3832,855,2977,22.31
+LGA,New York,MDW,Chicago,2114,581,1533,27.48
+LGA,New York,MIA,Miami,6173,1120,5053,18.14
+LGA,New York,MKE,Milwaukee,1157,290,867,25.06
+LGA,New York,MSP,Minneapolis,2108,419,1689,19.88
+LGA,New York,MYR,Myrtle Beach,619,192,427,31.02
+LGA,New York,ORD,Chicago,9204,1796,7408,19.51
+LGA,New York,PBI,West Palm Beach,2844,754,2090,26.51
+LGA,New York,RDU,Raleigh,1776,483,1293,27.2
+LGA,New York,RIC,Richmond,1284,339,945,26.4
+LGA,New York,RSW,Ft. Myers,751,139,612,18.51
+LGA,New York,STL,St Louis,1522,416,1106,27.33
+LGA,New York,TPA,Tampa,1906,436,1470,22.88
+LGB,Long Beach,JFK,New York,600,128,472,21.33
+LGB,Long Beach,LAS,Las Vegas,1132,217,915,19.17
+LGB,Long Beach,OAK,Oakland,992,143,849,14.42
+LGB,Long Beach,PDX,Portland,749,106,643,14.15
+LGB,Long Beach,SEA,Seattle,786,109,677,13.87
+LGB,Long Beach,SFO,San Francisco,989,276,713,27.91
+LGB,Long Beach,SLC,Salt Lake City,1947,198,1749,10.17
+LGB,Long Beach,SMF,Sacramento,656,116,540,17.68
+LIH,Lihue,HNL,Honolulu,5845,378,5467,6.47
+LIH,Lihue,LAX,Los Angeles,1294,160,1134,12.36
+LIH,Lihue,OGG,Kahului,1319,75,1244,5.69
+LIH,Lihue,SEA,Seattle,560,62,498,11.07
+LIT,Little Rock,ATL,Atlanta,1965,183,1782,9.31
+LIT,Little Rock,DAL,Dallas,1003,144,859,14.36
+LIT,Little Rock,DEN,Denver,589,105,484,17.83
+LIT,Little Rock,DFW,Dallas-Fort Worth,1266,311,955,24.57
+LIT,Little Rock,IAH,Houston,1753,265,1488,15.12
+LIT,Little Rock,ORD,Chicago,1944,389,1555,20.01
+LNK,Lincoln,DEN,Denver,753,102,651,13.55
+LNK,Lincoln,ORD,Chicago,1115,150,965,13.45
+LRD,Laredo,DFW,Dallas-Fort Worth,1235,169,1066,13.68
+LRD,Laredo,IAH,Houston,902,81,821,8.98
+LSE,La Crosse,ORD,Chicago,1099,145,954,13.19
+LWS,Lewiston,SLC,Salt Lake City,588,17,571,2.89
+MAF,Midland,DAL,Dallas,1486,223,1263,15.01
+MAF,Midland,DEN,Denver,1055,143,912,13.55
+MAF,Midland,DFW,Dallas-Fort Worth,1076,257,819,23.88
+MAF,Midland,HOU,Houston,1096,151,945,13.78
+MAF,Midland,IAH,Houston,2009,261,1748,12.99
+MAF,Midland,LAS,Las Vegas,554,106,448,19.13
+MBS,Saginaw,ORD,Chicago,1135,201,934,17.71
+MCI,Kansas City,ATL,Atlanta,3479,378,3101,10.87
+MCI,Kansas City,BNA,Nashville,1088,135,953,12.41
+MCI,Kansas City,BOS,Boston,586,151,435,25.77
+MCI,Kansas City,BWI,Baltimore,790,150,640,18.99
+MCI,Kansas City,CLT,Charlotte,1232,127,1105,10.31
+MCI,Kansas City,DAL,Dallas,2144,389,1755,18.14
+MCI,Kansas City,DCA,Arlington,630,105,525,16.67
+MCI,Kansas City,DEN,Denver,2107,442,1665,20.98
+MCI,Kansas City,DFW,Dallas-Fort Worth,2510,402,2108,16.02
+MCI,Kansas City,DTW,Detroit,1415,181,1234,12.79
+MCI,Kansas City,EWR,Newark,601,111,490,18.47
+MCI,Kansas City,HOU,Houston,597,103,494,17.25
+MCI,Kansas City,IAH,Houston,1674,226,1448,13.5
+MCI,Kansas City,IND,Indianapolis,601,157,444,26.12
+MCI,Kansas City,LAS,Las Vegas,1604,285,1319,17.77
+MCI,Kansas City,LAX,Los Angeles,974,205,769,21.05
+MCI,Kansas City,LGA,New York,668,157,511,23.5
+MCI,Kansas City,MCO,Orlando,900,155,745,17.22
+MCI,Kansas City,MDW,Chicago,2404,339,2065,14.1
+MCI,Kansas City,MKE,Milwaukee,611,89,522,14.57
+MCI,Kansas City,MSP,Minneapolis,1898,269,1629,14.17
+MCI,Kansas City,ORD,Chicago,2068,408,1660,19.73
+MCI,Kansas City,PHX,Phoenix,1818,240,1578,13.2
+MCI,Kansas City,SFO,San Francisco,572,115,457,20.1
+MCI,Kansas City,SLC,Salt Lake City,611,41,570,6.71
+MCI,Kansas City,STL,St Louis,1201,164,1037,13.66
+MCO,Orlando,ACY,Atlantic City,789,168,621,21.29
+MCO,Orlando,ALB,Albany,671,125,546,18.63
+MCO,Orlando,ATL,Atlanta,8162,1159,7003,14.2
+MCO,Orlando,AUS,Austin,996,166,830,16.67
+MCO,Orlando,BDL,Windsor Locks,1651,361,1290,21.87
+MCO,Orlando,BHM,Birmingham,656,98,558,14.94
+MCO,Orlando,BNA,Nashville,1393,250,1143,17.95
+MCO,Orlando,BOS,Boston,2801,651,2150,23.24
+MCO,Orlando,BUF,Buffalo,1513,325,1188,21.48
+MCO,Orlando,BWI,Baltimore,3064,619,2445,20.2
+MCO,Orlando,CAK,Akron,543,107,436,19.71
+MCO,Orlando,CLE,Cleveland,1377,304,1073,22.08
+MCO,Orlando,CLT,Charlotte,2938,402,2536,13.68
+MCO,Orlando,CMH,Columbus,1044,194,850,18.58
+MCO,Orlando,CVG,Covington,885,164,721,18.53
+MCO,Orlando,DAL,Dallas,1013,161,852,15.89
+MCO,Orlando,DCA,Arlington,3307,499,2808,15.09
+MCO,Orlando,DEN,Denver,2864,612,2252,21.37
+MCO,Orlando,DFW,Dallas-Fort Worth,3754,697,3057,18.57
+MCO,Orlando,DTW,Detroit,2624,405,2219,15.43
+MCO,Orlando,EWR,Newark,4695,1159,3536,24.69
+MCO,Orlando,FLL,Ft. Lauderdale,664,134,530,20.18
+MCO,Orlando,HOU,Houston,1415,227,1188,16.04
+MCO,Orlando,HPN,White Plains,1217,315,902,25.88
+MCO,Orlando,IAD,Chantilly,1641,476,1165,29.01
+MCO,Orlando,IAH,Houston,2599,648,1951,24.93
+MCO,Orlando,IND,Indianapolis,1278,260,1018,20.34
+MCO,Orlando,ISP,Islip,1045,203,842,19.43
+MCO,Orlando,JFK,New York,5260,1468,3792,27.91
+MCO,Orlando,LAS,Las Vegas,940,173,767,18.4
+MCO,Orlando,LAX,Los Angeles,2410,474,1936,19.67
+MCO,Orlando,LGA,New York,3844,899,2945,23.39
+MCO,Orlando,MCI,Kansas City,902,184,718,20.4
+MCO,Orlando,MDW,Chicago,2527,477,2050,18.88
+MCO,Orlando,MHT,Manchester,690,146,544,21.16
+MCO,Orlando,MIA,Miami,3015,470,2545,15.59
+MCO,Orlando,MKE,Milwaukee,1250,244,1006,19.52
+MCO,Orlando,MSP,Minneapolis,1585,200,1385,12.62
+MCO,Orlando,MSY,New Orleans,1151,224,927,19.46
+MCO,Orlando,ORD,Chicago,4365,1002,3363,22.96
+MCO,Orlando,PHL,Philadelphia,4792,991,3801,20.68
+MCO,Orlando,PHX,Phoenix,1286,216,1070,16.8
+MCO,Orlando,PIT,Pittsburgh,1450,364,1086,25.1
+MCO,Orlando,PVD,Providence,1998,472,1526,23.62
+MCO,Orlando,RDU,Raleigh,973,174,799,17.88
+MCO,Orlando,RIC,Richmond,681,186,495,27.31
+MCO,Orlando,SAN,San Diego,505,85,420,16.83
+MCO,Orlando,SFO,San Francisco,794,183,611,23.05
+MCO,Orlando,SJU,San Juan,3538,744,2794,21.03
+MCO,Orlando,SLC,Salt Lake City,1238,216,1022,17.45
+MCO,Orlando,STL,St Louis,1520,289,1231,19.01
+MDT,Harrisburg,ATL,Atlanta,951,105,846,11.04
+MDT,Harrisburg,DTW,Detroit,518,60,458,11.58
+MDT,Harrisburg,ORD,Chicago,1539,248,1291,16.11
+MDW,Chicago,ABQ,Albuquerque,648,156,492,24.07
+MDW,Chicago,ALB,Albany,659,185,474,28.07
+MDW,Chicago,ATL,Atlanta,4460,797,3663,17.87
+MDW,Chicago,AUS,Austin,862,192,670,22.27
+MDW,Chicago,BDL,Windsor Locks,862,221,641,25.64
+MDW,Chicago,BHM,Birmingham,619,144,475,23.26
+MDW,Chicago,BNA,Nashville,2023,426,1597,21.06
+MDW,Chicago,BOS,Boston,1346,359,987,26.67
+MDW,Chicago,BUF,Buffalo,946,218,728,23.04
+MDW,Chicago,BWI,Baltimore,1910,466,1444,24.4
+MDW,Chicago,CHS,Charleston,538,110,428,20.45
+MDW,Chicago,CLE,Cleveland,1767,395,1372,22.35
+MDW,Chicago,CLT,Charlotte,619,152,467,24.56
+MDW,Chicago,CMH,Columbus,1778,397,1381,22.33
+MDW,Chicago,DAL,Dallas,1952,431,1521,22.08
+MDW,Chicago,DCA,Arlington,2730,586,2144,21.47
+MDW,Chicago,DEN,Denver,2661,662,1999,24.88
+MDW,Chicago,DSM,Des Moines,634,152,482,23.97
+MDW,Chicago,DTW,Detroit,2752,565,2187,20.53
+MDW,Chicago,EWR,Newark,1694,500,1194,29.52
+MDW,Chicago,FLL,Ft. Lauderdale,1142,268,874,23.47
+MDW,Chicago,GSP,Greer,617,145,472,23.5
+MDW,Chicago,HOU,Houston,2037,506,1531,24.84
+MDW,Chicago,IAD,Chantilly,656,133,523,20.27
+MDW,Chicago,ICT,Wichita,602,139,463,23.09
+MDW,Chicago,LAS,Las Vegas,2711,651,2060,24.01
+MDW,Chicago,LAX,Los Angeles,1837,502,1335,27.33
+MDW,Chicago,LGA,New York,2082,634,1448,30.45
+MDW,Chicago,MCI,Kansas City,2405,540,1865,22.45
+MDW,Chicago,MCO,Orlando,2535,505,2030,19.92
+MDW,Chicago,MEM,Memphis,609,145,464,23.81
+MDW,Chicago,MHT,Manchester,859,213,646,24.8
+MDW,Chicago,MSP,Minneapolis,2906,679,2227,23.37
+MDW,Chicago,MSY,New Orleans,857,182,675,21.24
+MDW,Chicago,OAK,Oakland,983,289,694,29.4
+MDW,Chicago,OMA,Omaha,1654,431,1223,26.06
+MDW,Chicago,ORF,Norfolk,529,177,352,33.46
+MDW,Chicago,PDX,Portland,642,177,465,27.57
+MDW,Chicago,PHL,Philadelphia,1814,522,1292,28.78
+MDW,Chicago,PHX,Phoenix,2228,505,1723,22.67
+MDW,Chicago,PIT,Pittsburgh,1704,380,1324,22.3
+MDW,Chicago,PVD,Providence,864,202,662,23.38
+MDW,Chicago,RDU,Raleigh,1039,201,838,19.35
+MDW,Chicago,ROC,Rochester,502,151,351,30.08
+MDW,Chicago,RSW,Ft. Myers,1159,227,932,19.59
+MDW,Chicago,SAN,San Diego,1172,341,831,29.1
+MDW,Chicago,SAT,San Antonio,684,165,519,24.12
+MDW,Chicago,SDF,Louisville,1130,263,867,23.27
+MDW,Chicago,SEA,Seattle,1019,317,702,31.11
+MDW,Chicago,SFO,San Francisco,757,218,539,28.8
+MDW,Chicago,SLC,Salt Lake City,764,208,556,27.23
+MDW,Chicago,STL,St Louis,2096,471,1625,22.47
+MDW,Chicago,TPA,Tampa,1424,318,1106,22.33
+MEI,Meridian,PIB,Hattiesburg-Laurel,564,118,446,20.92
+MEM,Memphis,ATL,Atlanta,3089,387,2702,12.53
+MEM,Memphis,CLT,Charlotte,674,78,596,11.57
+MEM,Memphis,DEN,Denver,744,146,598,19.62
+MEM,Memphis,DFW,Dallas-Fort Worth,840,137,703,16.31
+MEM,Memphis,EWR,Newark,938,200,738,21.32
+MEM,Memphis,HOU,Houston,617,113,504,18.31
+MEM,Memphis,IAH,Houston,1655,275,1380,16.62
+MEM,Memphis,MDW,Chicago,605,106,499,17.52
+MEM,Memphis,ORD,Chicago,2108,395,1713,18.74
+MFE,McAllen,DFW,Dallas-Fort Worth,1406,203,1203,14.44
+MFE,McAllen,IAH,Houston,1894,269,1625,14.2
+MFR,Medford,DEN,Denver,517,61,456,11.8
+MFR,Medford,SFO,San Francisco,1267,274,993,21.63
+MFR,Medford,SLC,Salt Lake City,653,37,616,5.67
+MGM,Montgomery,ATL,Atlanta,2186,359,1827,16.42
+MGM,Montgomery,DFW,Dallas-Fort Worth,931,167,764,17.94
+MHK,Manhattan,DFW,Dallas-Fort Worth,950,103,847,10.84
+MHK,Manhattan,ORD,Chicago,616,82,534,13.31
+MHT,Manchester,BWI,Baltimore,2168,335,1833,15.45
+MHT,Manchester,EWR,Newark,668,111,557,16.62
+MHT,Manchester,MCO,Orlando,695,100,595,14.39
+MHT,Manchester,MDW,Chicago,847,102,745,12.04
+MIA,Miami,ATL,Atlanta,5125,869,4256,16.96
+MIA,Miami,BHM,Birmingham,538,97,441,18.03
+MIA,Miami,BOS,Boston,2277,607,1670,26.66
+MIA,Miami,BWI,Baltimore,1087,237,850,21.8
+MIA,Miami,CLT,Charlotte,2943,412,2531,14.0
+MIA,Miami,CMH,Columbus,588,106,482,18.03
+MIA,Miami,CVG,Covington,602,82,520,13.62
+MIA,Miami,DCA,Arlington,2934,657,2277,22.39
+MIA,Miami,DEN,Denver,1336,382,954,28.59
+MIA,Miami,DFW,Dallas-Fort Worth,3629,909,2720,25.05
+MIA,Miami,DTW,Detroit,1195,189,1006,15.82
+MIA,Miami,EWR,Newark,2658,686,1972,25.81
+MIA,Miami,EYW,Key West,536,78,458,14.55
+MIA,Miami,GNV,Gainesville,574,113,461,19.69
+MIA,Miami,IAD,Chantilly,803,191,612,23.79
+MIA,Miami,IAH,Houston,2849,630,2219,22.11
+MIA,Miami,JFK,New York,3534,1032,2502,29.2
+MIA,Miami,LAS,Las Vegas,1392,242,1150,17.39
+MIA,Miami,LAX,Los Angeles,3011,752,2259,24.98
+MIA,Miami,LGA,New York,6185,1494,4691,24.16
+MIA,Miami,MCO,Orlando,3020,709,2311,23.48
+MIA,Miami,MSP,Minneapolis,842,204,638,24.23
+MIA,Miami,MSY,New Orleans,621,187,434,30.11
+MIA,Miami,ORD,Chicago,4100,933,3167,22.76
+MIA,Miami,PHL,Philadelphia,2626,614,2012,23.38
+MIA,Miami,PHX,Phoenix,618,124,494,20.06
+MIA,Miami,RDU,Raleigh,1011,243,768,24.04
+MIA,Miami,SFO,San Francisco,1018,242,776,23.77
+MIA,Miami,SJU,San Juan,2432,517,1915,21.26
+MIA,Miami,STL,St Louis,599,158,441,26.38
+MIA,Miami,STT,Charlotte Amalie,932,301,631,32.3
+MIA,Miami,STX,Christiansted,535,113,422,21.12
+MIA,Miami,TPA,Tampa,1989,425,1564,21.37
+MKE,Milwaukee,ATL,Atlanta,3141,394,2747,12.54
+MKE,Milwaukee,BOS,Boston,591,153,438,25.89
+MKE,Milwaukee,BWI,Baltimore,859,147,712,17.11
+MKE,Milwaukee,CLE,Cleveland,748,75,673,10.03
+MKE,Milwaukee,DCA,Arlington,946,121,825,12.79
+MKE,Milwaukee,DEN,Denver,1995,309,1686,15.49
+MKE,Milwaukee,DFW,Dallas-Fort Worth,977,158,819,16.17
+MKE,Milwaukee,DTW,Detroit,1712,204,1508,11.92
+MKE,Milwaukee,EWR,Newark,1024,181,843,17.68
+MKE,Milwaukee,IAH,Houston,851,150,701,17.63
+MKE,Milwaukee,LAS,Las Vegas,1088,137,951,12.59
+MKE,Milwaukee,LGA,New York,1153,248,905,21.51
+MKE,Milwaukee,MCI,Kansas City,605,74,531,12.23
+MKE,Milwaukee,MCO,Orlando,1247,208,1039,16.68
+MKE,Milwaukee,MSP,Minneapolis,2230,288,1942,12.91
+MKE,Milwaukee,ORD,Chicago,4586,895,3691,19.52
+MKE,Milwaukee,PHX,Phoenix,1400,137,1263,9.79
+MKE,Milwaukee,RSW,Ft. Myers,512,89,423,17.38
+MKE,Milwaukee,SEA,Seattle,540,66,474,12.22
+MKE,Milwaukee,STL,St Louis,587,83,504,14.14
+MKE,Milwaukee,TPA,Tampa,607,96,511,15.82
+MKG,Muskegon,ORD,Chicago,618,120,498,19.42
+MLB,Melbourne,ATL,Atlanta,1327,174,1153,13.11
+MLI,Moline,ATL,Atlanta,757,137,620,18.1
+MLI,Moline,DFW,Dallas-Fort Worth,898,168,730,18.71
+MLI,Moline,ORD,Chicago,1527,215,1312,14.08
+MLU,Monroe,ATL,Atlanta,1190,191,999,16.05
+MLU,Monroe,DFW,Dallas-Fort Worth,925,162,763,17.51
+MLU,Monroe,IAH,Houston,773,72,701,9.31
+MOB,Mobile,ATL,Atlanta,2237,335,1902,14.98
+MOB,Mobile,DFW,Dallas-Fort Worth,922,189,733,20.5
+MOB,Mobile,IAH,Houston,1481,149,1332,10.06
+MOT,Minot,DEN,Denver,1005,135,870,13.43
+MOT,Minot,MSP,Minneapolis,818,85,733,10.39
+MRY,Monterey,LAX,Los Angeles,1476,241,1235,16.33
+MRY,Monterey,PHX,Phoenix,613,57,556,9.3
+MRY,Monterey,SFO,San Francisco,751,123,628,16.38
+MSN,Madison,ATL,Atlanta,891,86,805,9.65
+MSN,Madison,DEN,Denver,713,112,601,15.71
+MSN,Madison,DFW,Dallas-Fort Worth,894,144,750,16.11
+MSN,Madison,DTW,Detroit,1370,132,1238,9.64
+MSN,Madison,MSP,Minneapolis,1274,122,1152,9.58
+MSN,Madison,ORD,Chicago,2999,448,2551,14.94
+MSO,Missoula,DEN,Denver,555,97,458,17.48
+MSO,Missoula,SLC,Salt Lake City,999,53,946,5.31
+MSP,Minneapolis,ABR,Aberdeen,662,72,590,10.88
+MSP,Minneapolis,ANC,Anchorage,575,91,484,15.83
+MSP,Minneapolis,ATL,Atlanta,4705,528,4177,11.22
+MSP,Minneapolis,ATW,Appleton,507,52,455,10.26
+MSP,Minneapolis,BDL,Windsor Locks,848,113,735,13.33
+MSP,Minneapolis,BIL,Billings,644,62,582,9.63
+MSP,Minneapolis,BIS,Bismarck,1490,198,1292,13.29
+MSP,Minneapolis,BJI,Bemidji,666,46,620,6.91
+MSP,Minneapolis,BNA,Nashville,1068,179,889,16.76
+MSP,Minneapolis,BOI,Boise,702,121,581,17.24
+MSP,Minneapolis,BOS,Boston,1793,252,1541,14.05
+MSP,Minneapolis,BRD,Brainerd,581,47,534,8.09
+MSP,Minneapolis,BWI,Baltimore,1028,170,858,16.54
+MSP,Minneapolis,BZN,Bozeman,689,78,611,11.32
+MSP,Minneapolis,CID,Cedar Rapids,679,85,594,12.52
+MSP,Minneapolis,CLE,Cleveland,678,160,518,23.6
+MSP,Minneapolis,CLT,Charlotte,2120,215,1905,10.14
+MSP,Minneapolis,DAY,Dayton,569,58,511,10.19
+MSP,Minneapolis,DCA,Arlington,1650,204,1446,12.36
+MSP,Minneapolis,DEN,Denver,5475,966,4509,17.64
+MSP,Minneapolis,DFW,Dallas-Fort Worth,2528,459,2069,18.16
+MSP,Minneapolis,DIK,Dickinson,592,28,564,4.73
+MSP,Minneapolis,DLH,Duluth,607,68,539,11.2
+MSP,Minneapolis,DTW,Detroit,2644,347,2297,13.12
+MSP,Minneapolis,EWR,Newark,1299,282,1017,21.71
+MSP,Minneapolis,FAR,Fargo,1713,256,1457,14.94
+MSP,Minneapolis,FLL,Ft. Lauderdale,607,91,516,14.99
+MSP,Minneapolis,FSD,Sioux Falls,1261,200,1061,15.86
+MSP,Minneapolis,GEG,Spokane,770,111,659,14.42
+MSP,Minneapolis,GFK,Grand Forks,715,85,630,11.89
+MSP,Minneapolis,GRB,Green Bay,1049,132,917,12.58
+MSP,Minneapolis,GRR,Grand Rapids,1126,132,994,11.72
+MSP,Minneapolis,HIB,Hibbing,565,55,510,9.73
+MSP,Minneapolis,IAD,Chantilly,582,100,482,17.18
+MSP,Minneapolis,IAH,Houston,1726,377,1349,21.84
+MSP,Minneapolis,ICT,Wichita,633,72,561,11.37
+MSP,Minneapolis,IND,Indianapolis,901,96,805,10.65
+MSP,Minneapolis,ISN,Williston,1060,109,951,10.28
+MSP,Minneapolis,JFK,New York,816,127,689,15.56
+MSP,Minneapolis,LAN,Lansing,514,59,455,11.48
+MSP,Minneapolis,LAS,Las Vegas,2534,404,2130,15.94
+MSP,Minneapolis,LAX,Los Angeles,3079,468,2611,15.2
+MSP,Minneapolis,LGA,New York,2112,390,1722,18.47
+MSP,Minneapolis,MCI,Kansas City,1891,243,1648,12.85
+MSP,Minneapolis,MCO,Orlando,1587,178,1409,11.22
+MSP,Minneapolis,MDW,Chicago,2957,540,2417,18.26
+MSP,Minneapolis,MIA,Miami,843,85,758,10.08
+MSP,Minneapolis,MKE,Milwaukee,2197,239,1958,10.88
+MSP,Minneapolis,MOT,Minot,818,85,733,10.39
+MSP,Minneapolis,MSN,Madison,1231,169,1062,13.73
+MSP,Minneapolis,OMA,Omaha,1281,199,1082,15.53
+MSP,Minneapolis,ORD,Chicago,6170,1332,4838,21.59
+MSP,Minneapolis,PDX,Portland,1292,159,1133,12.31
+MSP,Minneapolis,PHL,Philadelphia,2346,365,1981,15.56
+MSP,Minneapolis,PHX,Phoenix,4041,509,3532,12.6
+MSP,Minneapolis,RAP,Rapid City,1320,157,1163,11.89
+MSP,Minneapolis,RHI,Rhinelander,664,80,584,12.05
+MSP,Minneapolis,RSW,Ft. Myers,915,124,791,13.55
+MSP,Minneapolis,SAN,San Diego,1071,122,949,11.39
+MSP,Minneapolis,SBN,South Bend,552,102,450,18.48
+MSP,Minneapolis,SEA,Seattle,2546,292,2254,11.47
+MSP,Minneapolis,SFO,San Francisco,2438,493,1945,20.22
+MSP,Minneapolis,SLC,Salt Lake City,1850,187,1663,10.11
+MSP,Minneapolis,SMF,Sacramento,541,65,476,12.01
+MSP,Minneapolis,SNA,Santa Ana,916,85,831,9.28
+MSP,Minneapolis,STL,St Louis,2265,359,1906,15.85
+MSP,Minneapolis,TPA,Tampa,1070,114,956,10.65
+MSY,New Orleans,ATL,Atlanta,5567,722,4845,12.97
+MSY,New Orleans,BNA,Nashville,1034,142,892,13.73
+MSY,New Orleans,BWI,Baltimore,804,129,675,16.04
+MSY,New Orleans,CLT,Charlotte,1460,173,1287,11.85
+MSY,New Orleans,DAL,Dallas,2384,349,2035,14.64
+MSY,New Orleans,DCA,Arlington,740,149,591,20.14
+MSY,New Orleans,DEN,Denver,1577,304,1273,19.28
+MSY,New Orleans,DFW,Dallas-Fort Worth,2574,395,2179,15.35
+MSY,New Orleans,DTW,Detroit,972,204,768,20.99
+MSY,New Orleans,EWR,Newark,1064,265,799,24.91
+MSY,New Orleans,FLL,Ft. Lauderdale,919,247,672,26.88
+MSY,New Orleans,HOU,Houston,3007,442,2565,14.7
+MSY,New Orleans,IAH,Houston,2654,354,2300,13.34
+MSY,New Orleans,JFK,New York,1091,271,820,24.84
+MSY,New Orleans,LAS,Las Vegas,703,99,604,14.08
+MSY,New Orleans,LAX,Los Angeles,1845,301,1544,16.31
+MSY,New Orleans,MCO,Orlando,1135,199,936,17.53
+MSY,New Orleans,MDW,Chicago,850,163,687,19.18
+MSY,New Orleans,MIA,Miami,621,60,561,9.66
+MSY,New Orleans,ORD,Chicago,1340,296,1044,22.09
+MSY,New Orleans,STL,St Louis,567,99,468,17.46
+MSY,New Orleans,TPA,Tampa,976,133,843,13.63
+MYR,Myrtle Beach,ATL,Atlanta,1409,187,1222,13.27
+MYR,Myrtle Beach,LGA,New York,637,176,461,27.63
+OAJ,Jacksonville,ATL,Atlanta,1121,161,960,14.36
+OAK,Oakland,ABQ,Albuquerque,790,201,589,25.44
+OAK,Oakland,BOI,Boise,658,153,505,23.25
+OAK,Oakland,BUR,Burbank,3624,691,2933,19.07
+OAK,Oakland,DAL,Dallas,593,129,464,21.75
+OAK,Oakland,DEN,Denver,1240,327,913,26.37
+OAK,Oakland,GEG,Spokane,632,174,458,27.53
+OAK,Oakland,HNL,Honolulu,521,32,489,6.14
+OAK,Oakland,HOU,Houston,629,123,506,19.55
+OAK,Oakland,LAS,Las Vegas,3463,595,2868,17.18
+OAK,Oakland,LAX,Los Angeles,6055,1364,4691,22.53
+OAK,Oakland,LGB,Long Beach,994,122,872,12.27
+OAK,Oakland,MDW,Chicago,989,201,788,20.32
+OAK,Oakland,OGG,Kahului,666,36,630,5.41
+OAK,Oakland,ONT,Ontario,2131,474,1657,22.24
+OAK,Oakland,PDX,Portland,1777,423,1354,23.8
+OAK,Oakland,PHX,Phoenix,2511,511,2000,20.35
+OAK,Oakland,SAN,San Diego,3455,775,2680,22.43
+OAK,Oakland,SEA,Seattle,3211,627,2584,19.53
+OAK,Oakland,SLC,Salt Lake City,2113,315,1798,14.91
+OAK,Oakland,SNA,Santa Ana,2461,404,2057,16.42
+OGG,Kahului,HNL,Honolulu,8269,714,7555,8.63
+OGG,Kahului,ITO,Hilo,667,49,618,7.35
+OGG,Kahului,KOA,Kailua/Kona,814,65,749,7.99
+OGG,Kahului,LAX,Los Angeles,2689,418,2271,15.54
+OGG,Kahului,LIH,Lihue,1321,111,1210,8.4
+OGG,Kahului,OAK,Oakland,666,71,595,10.66
+OGG,Kahului,PDX,Portland,576,57,519,9.9
+OGG,Kahului,PHX,Phoenix,543,46,497,8.47
+OGG,Kahului,SEA,Seattle,1241,188,1053,15.15
+OGG,Kahului,SFO,San Francisco,1402,240,1162,17.12
+OGG,Kahului,SJC,San Jose,666,79,587,11.86
+OKC,Oklahoma City,ATL,Atlanta,1960,185,1775,9.44
+OKC,Oklahoma City,DAL,Dallas,913,125,788,13.69
+OKC,Oklahoma City,DEN,Denver,1722,323,1399,18.76
+OKC,Oklahoma City,DFW,Dallas-Fort Worth,2623,418,2205,15.94
+OKC,Oklahoma City,HOU,Houston,1214,181,1033,14.91
+OKC,Oklahoma City,IAH,Houston,1035,208,827,20.1
+OKC,Oklahoma City,LAS,Las Vegas,661,111,550,16.79
+OKC,Oklahoma City,ORD,Chicago,1746,383,1363,21.94
+OKC,Oklahoma City,PHX,Phoenix,652,107,545,16.41
+OKC,Oklahoma City,SLC,Salt Lake City,602,70,532,11.63
+OMA,Omaha,ATL,Atlanta,1549,134,1415,8.65
+OMA,Omaha,DEN,Denver,2067,416,1651,20.13
+OMA,Omaha,DFW,Dallas-Fort Worth,1327,163,1164,12.28
+OMA,Omaha,DTW,Detroit,711,92,619,12.94
+OMA,Omaha,EWR,Newark,581,121,460,20.83
+OMA,Omaha,IAH,Houston,1151,152,999,13.21
+OMA,Omaha,LAS,Las Vegas,833,106,727,12.73
+OMA,Omaha,MDW,Chicago,1644,276,1368,16.79
+OMA,Omaha,MSP,Minneapolis,1264,169,1095,13.37
+OMA,Omaha,ORD,Chicago,1923,382,1541,19.86
+OMA,Omaha,PHX,Phoenix,1243,163,1080,13.11
+OMA,Omaha,STL,St Louis,938,150,788,15.99
+OME,Nome,ANC,Anchorage,590,106,484,17.97
+ONT,Ontario,DEN,Denver,1163,198,965,17.02
+ONT,Ontario,DFW,Dallas-Fort Worth,1408,206,1202,14.63
+ONT,Ontario,LAS,Las Vegas,1367,261,1106,19.09
+ONT,Ontario,OAK,Oakland,2117,477,1640,22.53
+ONT,Ontario,PDX,Portland,716,38,678,5.31
+ONT,Ontario,PHX,Phoenix,2956,491,2465,16.61
+ONT,Ontario,SEA,Seattle,893,74,819,8.29
+ONT,Ontario,SFO,San Francisco,2125,518,1607,24.38
+ONT,Ontario,SJC,San Jose,1315,228,1087,17.34
+ONT,Ontario,SLC,Salt Lake City,939,62,877,6.6
+ONT,Ontario,SMF,Sacramento,2006,400,1606,19.94
+ORD,Chicago,ABE,Allentown,639,108,531,16.9
+ORD,Chicago,ABQ,Albuquerque,530,123,407,23.21
+ORD,Chicago,ALB,Albany,854,226,628,26.46
+ORD,Chicago,ALO,Waterloo,586,132,454,22.53
+ORD,Chicago,ANC,Anchorage,636,185,451,29.09
+ORD,Chicago,ASE,Aspen,597,206,391,34.51
+ORD,Chicago,ATL,Atlanta,6298,1481,4817,23.52
+ORD,Chicago,ATW,Appleton,1364,220,1144,16.13
+ORD,Chicago,AUS,Austin,2193,549,1644,25.03
+ORD,Chicago,AVL,Asheville,696,158,538,22.7
+ORD,Chicago,AZO,Kalamazoo,1250,218,1032,17.44
+ORD,Chicago,BDL,Windsor Locks,1473,388,1085,26.34
+ORD,Chicago,BHM,Birmingham,984,190,794,19.31
+ORD,Chicago,BMI,Bloomington,900,174,726,19.33
+ORD,Chicago,BNA,Nashville,3445,823,2622,23.89
+ORD,Chicago,BOI,Boise,527,165,362,31.31
+ORD,Chicago,BOS,Boston,6383,1667,4716,26.12
+ORD,Chicago,BTV,Burlington,508,100,408,19.69
+ORD,Chicago,BUF,Buffalo,1933,450,1483,23.28
+ORD,Chicago,BWI,Baltimore,2401,679,1722,28.28
+ORD,Chicago,CAE,Columbia,580,115,465,19.83
+ORD,Chicago,CAK,Akron,1204,202,1002,16.78
+ORD,Chicago,CHO,Charlottesville,835,230,605,27.54
+ORD,Chicago,CHS,Charleston,949,176,773,18.55
+ORD,Chicago,CID,Cedar Rapids,2703,556,2147,20.57
+ORD,Chicago,CLE,Cleveland,3819,956,2863,25.03
+ORD,Chicago,CLT,Charlotte,4654,745,3909,16.01
+ORD,Chicago,CMH,Columbus,3327,711,2616,21.37
+ORD,Chicago,CMI,Champaign/Urbana,1680,337,1343,20.06
+ORD,Chicago,CMX,Hancock,620,125,495,20.16
+ORD,Chicago,COS,Colorado Springs,911,281,630,30.85
+ORD,Chicago,COU,Columbia,621,202,419,32.53
+ORD,Chicago,CRW,Charleston,546,92,454,16.85
+ORD,Chicago,CVG,Covington,3830,761,3069,19.87
+ORD,Chicago,CWA,Mosinee,1338,276,1062,20.63
+ORD,Chicago,DAY,Dayton,2511,443,2068,17.64
+ORD,Chicago,DBQ,Dubuque,871,172,699,19.75
+ORD,Chicago,DCA,Arlington,5748,1341,4407,23.33
+ORD,Chicago,DEN,Denver,5537,1694,3843,30.59
+ORD,Chicago,DFW,Dallas-Fort Worth,7494,1974,5520,26.34
+ORD,Chicago,DLH,Duluth,1056,220,836,20.83
+ORD,Chicago,DSM,Des Moines,3141,747,2394,23.78
+ORD,Chicago,DTW,Detroit,4154,908,3246,21.86
+ORD,Chicago,EAU,Eau Claire,638,123,515,19.28
+ORD,Chicago,ELM,Elmira,580,115,465,19.83
+ORD,Chicago,ELP,El Paso,560,147,413,26.25
+ORD,Chicago,ERI,Erie,615,100,515,16.26
+ORD,Chicago,EVV,Evansville,1656,315,1341,19.02
+ORD,Chicago,EWR,Newark,3761,1203,2558,31.99
+ORD,Chicago,FAR,Fargo,2032,410,1622,20.18
+ORD,Chicago,FLL,Ft. Lauderdale,2498,610,1888,24.42
+ORD,Chicago,FNT,Flint,1768,316,1452,17.87
+ORD,Chicago,FSD,Sioux Falls,1976,398,1578,20.14
+ORD,Chicago,FWA,Fort Wayne,2152,380,1772,17.66
+ORD,Chicago,GRB,Green Bay,2637,442,2195,16.76
+ORD,Chicago,GRR,Grand Rapids,2870,595,2275,20.73
+ORD,Chicago,GSP,Greer,810,133,677,16.42
+ORD,Chicago,HPN,White Plains,1691,319,1372,18.86
+ORD,Chicago,HSV,Huntsville,600,133,467,22.17
+ORD,Chicago,IAD,Chantilly,1902,499,1403,26.24
+ORD,Chicago,IAH,Houston,4111,1290,2821,31.38
+ORD,Chicago,ICT,Wichita,2111,500,1611,23.69
+ORD,Chicago,IND,Indianapolis,2878,498,2380,17.3
+ORD,Chicago,JAN,Jackson,552,101,451,18.3
+ORD,Chicago,JFK,New York,1543,485,1058,31.43
+ORD,Chicago,LAN,Lansing,835,135,700,16.17
+ORD,Chicago,LAS,Las Vegas,4225,1300,2925,30.77
+ORD,Chicago,LAX,Los Angeles,7835,2096,5739,26.75
+ORD,Chicago,LEX,Lexington,1924,336,1588,17.46
+ORD,Chicago,LGA,New York,9167,2374,6793,25.9
+ORD,Chicago,LIT,Little Rock,1953,512,1441,26.22
+ORD,Chicago,LNK,Lincoln,1122,186,936,16.58
+ORD,Chicago,LSE,La Crosse,1104,209,895,18.93
+ORD,Chicago,MBS,Saginaw,1145,232,913,20.26
+ORD,Chicago,MCI,Kansas City,2145,507,1638,23.64
+ORD,Chicago,MCO,Orlando,4364,1131,3233,25.92
+ORD,Chicago,MDT,Harrisburg,1552,356,1196,22.94
+ORD,Chicago,MEM,Memphis,2129,445,1684,20.9
+ORD,Chicago,MHK,Manhattan,619,127,492,20.52
+ORD,Chicago,MIA,Miami,4106,911,3195,22.19
+ORD,Chicago,MKE,Milwaukee,4611,1075,3536,23.31
+ORD,Chicago,MKG,Muskegon,619,115,504,18.58
+ORD,Chicago,MLI,Moline,1527,273,1254,17.88
+ORD,Chicago,MSN,Madison,3016,547,2469,18.14
+ORD,Chicago,MSP,Minneapolis,6243,1723,4520,27.6
+ORD,Chicago,MSY,New Orleans,1376,401,975,29.14
+ORD,Chicago,OKC,Oklahoma City,1785,463,1322,25.94
+ORD,Chicago,OMA,Omaha,1969,456,1513,23.16
+ORD,Chicago,ORF,Norfolk,774,167,607,21.58
+ORD,Chicago,PAH,Paducah,626,119,507,19.01
+ORD,Chicago,PBI,West Palm Beach,572,111,461,19.41
+ORD,Chicago,PDX,Portland,2113,556,1557,26.31
+ORD,Chicago,PHL,Philadelphia,4624,1148,3476,24.83
+ORD,Chicago,PHX,Phoenix,4364,954,3410,21.86
+ORD,Chicago,PIA,Peoria,2075,357,1718,17.2
+ORD,Chicago,PIT,Pittsburgh,1857,442,1415,23.8
+ORD,Chicago,RDU,Raleigh,1864,487,1377,26.13
+ORD,Chicago,RIC,Richmond,2051,401,1650,19.55
+ORD,Chicago,ROA,Roanoke,750,124,626,16.53
+ORD,Chicago,ROC,Rochester,1603,316,1287,19.71
+ORD,Chicago,RST,Rochester,1260,257,1003,20.4
+ORD,Chicago,RSW,Ft. Myers,1806,426,1380,23.59
+ORD,Chicago,SAN,San Diego,2646,687,1959,25.96
+ORD,Chicago,SAT,San Antonio,1021,305,716,29.87
+ORD,Chicago,SAV,Savannah,848,154,694,18.16
+ORD,Chicago,SBN,South Bend,1102,248,854,22.5
+ORD,Chicago,SCE,State College,641,145,496,22.62
+ORD,Chicago,SDF,Louisville,973,176,797,18.09
+ORD,Chicago,SEA,Seattle,3904,921,2983,23.59
+ORD,Chicago,SFO,San Francisco,7276,2199,5077,30.22
+ORD,Chicago,SGF,Springfield,1931,419,1512,21.7
+ORD,Chicago,SJC,San Jose,653,143,510,21.9
+ORD,Chicago,SJU,San Juan,1018,183,835,17.98
+ORD,Chicago,SLC,Salt Lake City,2562,651,1911,25.41
+ORD,Chicago,SMF,Sacramento,527,185,342,35.1
+ORD,Chicago,SNA,Santa Ana,2130,459,1671,21.55
+ORD,Chicago,SPI,Springfield,957,198,759,20.69
+ORD,Chicago,STL,St Louis,2496,585,1911,23.44
+ORD,Chicago,SUX,Sioux City,593,130,463,21.92
+ORD,Chicago,SYR,Syracuse,1582,347,1235,21.93
+ORD,Chicago,TOL,Toledo,901,160,741,17.76
+ORD,Chicago,TPA,Tampa,2406,670,1736,27.85
+ORD,Chicago,TUL,Tulsa,2006,472,1534,23.53
+ORD,Chicago,TUS,Tucson,599,156,443,26.04
+ORD,Chicago,TVC,Traverse City,1703,296,1407,17.38
+ORD,Chicago,TYS,Knoxville,2022,481,1541,23.79
+ORD,Chicago,XNA,Fayetteville/Springdale/Rogers,2500,597,1903,23.88
+ORF,Norfolk,ATL,Atlanta,2652,280,2372,10.56
+ORF,Norfolk,BWI,Baltimore,1122,217,905,19.34
+ORF,Norfolk,CLT,Charlotte,596,46,550,7.72
+ORF,Norfolk,DFW,Dallas-Fort Worth,617,96,521,15.56
+ORF,Norfolk,DTW,Detroit,639,84,555,13.15
+ORF,Norfolk,EWR,Newark,585,126,459,21.54
+ORF,Norfolk,MDW,Chicago,528,105,423,19.89
+ORF,Norfolk,ORD,Chicago,800,158,642,19.75
+PAH,Paducah,ORD,Chicago,622,74,548,11.9
+PBI,West Palm Beach,ATL,Atlanta,4182,571,3611,13.65
+PBI,West Palm Beach,BOS,Boston,1573,489,1084,31.09
+PBI,West Palm Beach,BWI,Baltimore,960,203,757,21.15
+PBI,West Palm Beach,CLT,Charlotte,1604,180,1424,11.22
+PBI,West Palm Beach,DCA,Arlington,964,161,803,16.7
+PBI,West Palm Beach,DFW,Dallas-Fort Worth,833,112,721,13.45
+PBI,West Palm Beach,EWR,Newark,2513,630,1883,25.07
+PBI,West Palm Beach,HPN,White Plains,1019,315,704,30.91
+PBI,West Palm Beach,ISP,Islip,683,179,504,26.21
+PBI,West Palm Beach,JFK,New York,1859,561,1298,30.18
+PBI,West Palm Beach,LGA,New York,2847,794,2053,27.89
+PBI,West Palm Beach,ORD,Chicago,572,101,471,17.66
+PBI,West Palm Beach,PHL,Philadelphia,1085,158,927,14.56
+PDX,Portland,ANC,Anchorage,911,75,836,8.23
+PDX,Portland,ATL,Atlanta,1089,107,982,9.83
+PDX,Portland,BUR,Burbank,952,81,871,8.51
+PDX,Portland,DEN,Denver,3402,481,2921,14.14
+PDX,Portland,DFW,Dallas-Fort Worth,1806,244,1562,13.51
+PDX,Portland,HNL,Honolulu,714,45,669,6.3
+PDX,Portland,IAH,Houston,771,83,688,10.77
+PDX,Portland,JFK,New York,850,151,699,17.76
+PDX,Portland,LAS,Las Vegas,2556,376,2180,14.71
+PDX,Portland,LAX,Los Angeles,3273,431,2842,13.17
+PDX,Portland,LGB,Long Beach,748,74,674,9.89
+PDX,Portland,MDW,Chicago,641,85,556,13.26
+PDX,Portland,MSP,Minneapolis,1290,71,1219,5.5
+PDX,Portland,OAK,Oakland,1789,376,1413,21.02
+PDX,Portland,OGG,Kahului,580,43,537,7.41
+PDX,Portland,ONT,Ontario,717,49,668,6.83
+PDX,Portland,ORD,Chicago,2134,324,1810,15.18
+PDX,Portland,PHX,Phoenix,3089,342,2747,11.07
+PDX,Portland,SAN,San Diego,1688,209,1479,12.38
+PDX,Portland,SEA,Seattle,1832,205,1627,11.19
+PDX,Portland,SFO,San Francisco,4155,783,3372,18.84
+PDX,Portland,SJC,San Jose,2245,287,1958,12.78
+PDX,Portland,SLC,Salt Lake City,2336,239,2097,10.23
+PDX,Portland,SMF,Sacramento,1593,288,1305,18.08
+PDX,Portland,SNA,Santa Ana,1142,135,1007,11.82
+PHF,Newport News,ATL,Atlanta,1233,205,1028,16.63
+PHL,Philadelphia,ATL,Atlanta,6540,1141,5399,17.45
+PHL,Philadelphia,BNA,Nashville,613,125,488,20.39
+PHL,Philadelphia,BOS,Boston,5157,958,4199,18.58
+PHL,Philadelphia,CLT,Charlotte,3062,509,2553,16.62
+PHL,Philadelphia,DEN,Denver,2117,383,1734,18.09
+PHL,Philadelphia,DFW,Dallas-Fort Worth,3537,637,2900,18.01
+PHL,Philadelphia,DTW,Detroit,1981,298,1683,15.04
+PHL,Philadelphia,FLL,Ft. Lauderdale,1878,353,1525,18.8
+PHL,Philadelphia,IAH,Houston,2148,454,1694,21.14
+PHL,Philadelphia,LAS,Las Vegas,2120,402,1718,18.96
+PHL,Philadelphia,LAX,Los Angeles,1868,327,1541,17.51
+PHL,Philadelphia,MCO,Orlando,4805,957,3848,19.92
+PHL,Philadelphia,MDW,Chicago,1826,383,1443,20.97
+PHL,Philadelphia,MIA,Miami,2629,517,2112,19.67
+PHL,Philadelphia,MSP,Minneapolis,2344,367,1977,15.66
+PHL,Philadelphia,ORD,Chicago,4625,914,3711,19.76
+PHL,Philadelphia,PBI,West Palm Beach,1089,207,882,19.01
+PHL,Philadelphia,PHX,Phoenix,2387,400,1987,16.76
+PHL,Philadelphia,PIT,Pittsburgh,868,132,736,15.21
+PHL,Philadelphia,RDU,Raleigh,832,154,678,18.51
+PHL,Philadelphia,RSW,Ft. Myers,946,181,765,19.13
+PHL,Philadelphia,SAN,San Diego,784,115,669,14.67
+PHL,Philadelphia,SEA,Seattle,985,176,809,17.87
+PHL,Philadelphia,SFO,San Francisco,2056,412,1644,20.04
+PHL,Philadelphia,SJU,San Juan,1024,231,793,22.56
+PHL,Philadelphia,SLC,Salt Lake City,606,123,483,20.3
+PHL,Philadelphia,STL,St Louis,603,131,472,21.72
+PHL,Philadelphia,TPA,Tampa,2390,392,1998,16.4
+PHX,Phoenix,ABQ,Albuquerque,2435,434,2001,17.82
+PHX,Phoenix,ATL,Atlanta,3635,482,3153,13.26
+PHX,Phoenix,AUS,Austin,1574,356,1218,22.62
+PHX,Phoenix,BFL,Bakersfield,870,105,765,12.07
+PHX,Phoenix,BNA,Nashville,725,213,512,29.38
+PHX,Phoenix,BOI,Boise,1088,212,876,19.49
+PHX,Phoenix,BOS,Boston,1406,280,1126,19.91
+PHX,Phoenix,BUR,Burbank,1876,365,1511,19.46
+PHX,Phoenix,BWI,Baltimore,1596,272,1324,17.04
+PHX,Phoenix,CLE,Cleveland,725,152,573,20.97
+PHX,Phoenix,CLT,Charlotte,2797,331,2466,11.83
+PHX,Phoenix,CMH,Columbus,1051,222,829,21.12
+PHX,Phoenix,DAL,Dallas,1447,396,1051,27.37
+PHX,Phoenix,DCA,Arlington,967,165,802,17.06
+PHX,Phoenix,DEN,Denver,7154,1495,5659,20.9
+PHX,Phoenix,DFW,Dallas-Fort Worth,4086,596,3490,14.59
+PHX,Phoenix,DRO,Durango,684,63,621,9.21
+PHX,Phoenix,DTW,Detroit,2714,422,2292,15.55
+PHX,Phoenix,ELP,El Paso,1445,356,1089,24.64
+PHX,Phoenix,EWR,Newark,2078,396,1682,19.06
+PHX,Phoenix,FLG,Flagstaff,1612,196,1416,12.16
+PHX,Phoenix,FLL,Ft. Lauderdale,671,127,544,18.93
+PHX,Phoenix,GEG,Spokane,922,142,780,15.4
+PHX,Phoenix,GJT,Grand Junction,990,113,877,11.41
+PHX,Phoenix,HNL,Honolulu,1126,135,991,11.99
+PHX,Phoenix,HOU,Houston,1393,362,1031,25.99
+PHX,Phoenix,IAH,Houston,3259,516,2743,15.83
+PHX,Phoenix,IND,Indianapolis,1303,265,1038,20.34
+PHX,Phoenix,JFK,New York,2295,476,1819,20.74
+PHX,Phoenix,LAS,Las Vegas,5456,1027,4429,18.82
+PHX,Phoenix,LAX,Los Angeles,7309,1489,5820,20.37
+PHX,Phoenix,MCI,Kansas City,1823,377,1446,20.68
+PHX,Phoenix,MCO,Orlando,1284,215,1069,16.74
+PHX,Phoenix,MDW,Chicago,2228,431,1797,19.34
+PHX,Phoenix,MIA,Miami,617,76,541,12.32
+PHX,Phoenix,MKE,Milwaukee,1402,242,1160,17.26
+PHX,Phoenix,MRY,Monterey,620,64,556,10.32
+PHX,Phoenix,MSP,Minneapolis,4050,619,3431,15.28
+PHX,Phoenix,OAK,Oakland,2495,526,1969,21.08
+PHX,Phoenix,OGG,Kahului,551,81,470,14.7
+PHX,Phoenix,OKC,Oklahoma City,655,213,442,32.52
+PHX,Phoenix,OMA,Omaha,1258,251,1007,19.95
+PHX,Phoenix,ONT,Ontario,2970,739,2231,24.88
+PHX,Phoenix,ORD,Chicago,4363,791,3572,18.13
+PHX,Phoenix,PDX,Portland,3096,594,2502,19.19
+PHX,Phoenix,PHL,Philadelphia,2429,376,2053,15.48
+PHX,Phoenix,PIT,Pittsburgh,976,134,842,13.73
+PHX,Phoenix,PSP,Palm Springs,1706,203,1503,11.9
+PHX,Phoenix,RNO,Reno,1712,310,1402,18.11
+PHX,Phoenix,SAN,San Diego,5073,944,4129,18.61
+PHX,Phoenix,SAT,San Antonio,1543,374,1169,24.24
+PHX,Phoenix,SBA,Santa Barbara,1017,119,898,11.7
+PHX,Phoenix,SBP,San Luis Obispo,709,80,629,11.28
+PHX,Phoenix,SEA,Seattle,5759,849,4910,14.74
+PHX,Phoenix,SFO,San Francisco,4830,1259,3571,26.07
+PHX,Phoenix,SJC,San Jose,3089,586,2503,18.97
+PHX,Phoenix,SLC,Salt Lake City,5465,807,4658,14.77
+PHX,Phoenix,SMF,Sacramento,3150,629,2521,19.97
+PHX,Phoenix,SNA,Santa Ana,3826,618,3208,16.15
+PHX,Phoenix,STL,St Louis,2118,386,1732,18.22
+PHX,Phoenix,TPA,Tampa,998,155,843,15.53
+PHX,Phoenix,TUL,Tulsa,588,179,409,30.44
+PHX,Phoenix,TUS,Tucson,1146,144,1002,12.57
+PHX,Phoenix,YUM,Yuma,1858,186,1672,10.01
+PIA,Peoria,ATL,Atlanta,888,134,754,15.09
+PIA,Peoria,DFW,Dallas-Fort Worth,900,146,754,16.22
+PIA,Peoria,ORD,Chicago,2074,316,1758,15.24
+PIH,Pocatello,SLC,Salt Lake City,652,30,622,4.6
+PIT,Pittsburgh,ATL,Atlanta,3238,394,2844,12.17
+PIT,Pittsburgh,BOS,Boston,1137,196,941,17.24
+PIT,Pittsburgh,BWI,Baltimore,928,154,774,16.59
+PIT,Pittsburgh,CLT,Charlotte,2399,174,2225,7.25
+PIT,Pittsburgh,DEN,Denver,1001,165,836,16.48
+PIT,Pittsburgh,DFW,Dallas-Fort Worth,1397,182,1215,13.03
+PIT,Pittsburgh,FLL,Ft. Lauderdale,765,64,701,8.37
+PIT,Pittsburgh,IAH,Houston,889,135,754,15.19
+PIT,Pittsburgh,LAS,Las Vegas,598,60,538,10.03
+PIT,Pittsburgh,MCO,Orlando,1457,247,1210,16.95
+PIT,Pittsburgh,MDW,Chicago,1731,234,1497,13.52
+PIT,Pittsburgh,MSP,Minneapolis,545,75,470,13.76
+PIT,Pittsburgh,ORD,Chicago,1714,347,1367,20.25
+PIT,Pittsburgh,PHL,Philadelphia,905,148,757,16.35
+PIT,Pittsburgh,PHX,Phoenix,975,78,897,8.0
+PIT,Pittsburgh,TPA,Tampa,843,122,721,14.47
+PLN,Pellston,DTW,Detroit,731,86,645,11.76
+PNS,Pensacola,ATL,Atlanta,2256,271,1985,12.01
+PNS,Pensacola,BNA,Nashville,592,109,483,18.41
+PNS,Pensacola,DFW,Dallas-Fort Worth,1118,244,874,21.82
+PNS,Pensacola,IAH,Houston,1393,162,1231,11.63
+PSC,Pasco,DEN,Denver,690,99,591,14.35
+PSC,Pasco,SLC,Salt Lake City,930,44,886,4.73
+PSP,Palm Springs,DEN,Denver,971,181,790,18.64
+PSP,Palm Springs,DFW,Dallas-Fort Worth,706,92,614,13.03
+PSP,Palm Springs,LAX,Los Angeles,722,107,615,14.82
+PSP,Palm Springs,PHX,Phoenix,1702,222,1480,13.04
+PSP,Palm Springs,SEA,Seattle,837,85,752,10.16
+PSP,Palm Springs,SFO,San Francisco,2119,483,1636,22.79
+PSP,Palm Springs,SLC,Salt Lake City,742,82,660,11.05
+PVD,Providence,ATL,Atlanta,936,102,834,10.9
+PVD,Providence,BWI,Baltimore,2454,394,2060,16.06
+PVD,Providence,CLT,Charlotte,1025,113,912,11.02
+PVD,Providence,DTW,Detroit,789,85,704,10.77
+PVD,Providence,FLL,Ft. Lauderdale,771,129,642,16.73
+PVD,Providence,MCO,Orlando,1984,314,1670,15.83
+PVD,Providence,MDW,Chicago,862,135,727,15.66
+PVD,Providence,ORD,Chicago,517,105,412,20.31
+PVD,Providence,TPA,Tampa,665,96,569,14.44
+PWM,Portland,ATL,Atlanta,607,81,526,13.34
+PWM,Portland,BWI,Baltimore,978,164,814,16.77
+PWM,Portland,DTW,Detroit,506,57,449,11.26
+PWM,Portland,EWR,Newark,616,161,455,26.14
+PWM,Portland,JFK,New York,1139,190,949,16.68
+RAP,Rapid City,DEN,Denver,552,95,457,17.21
+RAP,Rapid City,DFW,Dallas-Fort Worth,501,88,413,17.56
+RAP,Rapid City,MSP,Minneapolis,1313,143,1170,10.89
+RDD,Redding,SFO,San Francisco,706,119,587,16.86
+RDM,Redmond,SFO,San Francisco,818,121,697,14.79
+RDM,Redmond,SLC,Salt Lake City,594,19,575,3.2
+RDU,Raleigh,ATL,Atlanta,4676,657,4019,14.05
+RDU,Raleigh,BNA,Nashville,985,167,818,16.95
+RDU,Raleigh,BOS,Boston,1494,270,1224,18.07
+RDU,Raleigh,BWI,Baltimore,1911,362,1549,18.94
+RDU,Raleigh,CLT,Charlotte,2102,238,1864,11.32
+RDU,Raleigh,DEN,Denver,894,106,788,11.86
+RDU,Raleigh,DFW,Dallas-Fort Worth,1575,255,1320,16.19
+RDU,Raleigh,DTW,Detroit,987,94,893,9.52
+RDU,Raleigh,EWR,Newark,824,160,664,19.42
+RDU,Raleigh,FLL,Ft. Lauderdale,622,90,532,14.47
+RDU,Raleigh,HOU,Houston,508,114,394,22.44
+RDU,Raleigh,JFK,New York,1485,379,1106,25.52
+RDU,Raleigh,LAX,Los Angeles,803,132,671,16.44
+RDU,Raleigh,LGA,New York,1681,444,1237,26.41
+RDU,Raleigh,MCO,Orlando,964,170,794,17.63
+RDU,Raleigh,MDW,Chicago,1044,135,909,12.93
+RDU,Raleigh,MIA,Miami,1010,145,865,14.36
+RDU,Raleigh,ORD,Chicago,1917,377,1540,19.67
+RDU,Raleigh,PHL,Philadelphia,824,132,692,16.02
+RDU,Raleigh,SFO,San Francisco,505,92,413,18.22
+RDU,Raleigh,TPA,Tampa,858,142,716,16.55
+RHI,Rhinelander,MSP,Minneapolis,658,68,590,10.33
+RIC,Richmond,ATL,Atlanta,3546,502,3044,14.16
+RIC,Richmond,BOS,Boston,2228,377,1851,16.92
+RIC,Richmond,CLT,Charlotte,1329,144,1185,10.84
+RIC,Richmond,DFW,Dallas-Fort Worth,786,153,633,19.47
+RIC,Richmond,DTW,Detroit,859,146,713,17.0
+RIC,Richmond,EWR,Newark,970,160,810,16.49
+RIC,Richmond,IAH,Houston,515,118,397,22.91
+RIC,Richmond,LGA,New York,1287,310,977,24.09
+RIC,Richmond,MCO,Orlando,681,59,622,8.66
+RIC,Richmond,ORD,Chicago,1981,404,1577,20.39
+RKS,Rock Springs,DEN,Denver,617,64,553,10.37
+RNO,Reno,DEN,Denver,1357,183,1174,13.49
+RNO,Reno,DFW,Dallas-Fort Worth,734,110,624,14.99
+RNO,Reno,LAS,Las Vegas,3194,548,2646,17.16
+RNO,Reno,LAX,Los Angeles,1881,423,1458,22.49
+RNO,Reno,PHX,Phoenix,1705,210,1495,12.32
+RNO,Reno,SAN,San Diego,667,106,561,15.89
+RNO,Reno,SFO,San Francisco,1574,343,1231,21.79
+RNO,Reno,SLC,Salt Lake City,953,68,885,7.14
+ROA,Roanoke,ATL,Atlanta,1466,241,1225,16.44
+ROA,Roanoke,ORD,Chicago,752,121,631,16.09
+ROC,Rochester,ATL,Atlanta,969,108,861,11.15
+ROC,Rochester,BWI,Baltimore,711,140,571,19.69
+ROC,Rochester,EWR,Newark,688,115,573,16.72
+ROC,Rochester,JFK,New York,1071,172,899,16.06
+ROC,Rochester,ORD,Chicago,1617,253,1364,15.65
+ROW,Roswell,DFW,Dallas-Fort Worth,919,138,781,15.02
+RST,Rochester,ORD,Chicago,1256,173,1083,13.77
+RSW,Ft. Myers,ATL,Atlanta,3901,428,3473,10.97
+RSW,Ft. Myers,BOS,Boston,1597,407,1190,25.49
+RSW,Ft. Myers,BWI,Baltimore,1199,210,989,17.51
+RSW,Ft. Myers,CLE,Cleveland,616,149,467,24.19
+RSW,Ft. Myers,CLT,Charlotte,1712,161,1551,9.4
+RSW,Ft. Myers,DCA,Arlington,798,161,637,20.18
+RSW,Ft. Myers,DFW,Dallas-Fort Worth,1142,200,942,17.51
+RSW,Ft. Myers,DTW,Detroit,1610,232,1378,14.41
+RSW,Ft. Myers,EWR,Newark,1347,259,1088,19.23
+RSW,Ft. Myers,IAH,Houston,614,64,550,10.42
+RSW,Ft. Myers,IND,Indianapolis,742,144,598,19.41
+RSW,Ft. Myers,JFK,New York,1194,335,859,28.06
+RSW,Ft. Myers,LGA,New York,754,225,529,29.84
+RSW,Ft. Myers,MDW,Chicago,1159,195,964,16.82
+RSW,Ft. Myers,MKE,Milwaukee,520,82,438,15.77
+RSW,Ft. Myers,MSP,Minneapolis,913,132,781,14.46
+RSW,Ft. Myers,ORD,Chicago,1802,383,1419,21.25
+RSW,Ft. Myers,PHL,Philadelphia,946,151,795,15.96
+RSW,Ft. Myers,STL,St Louis,544,77,467,14.15
+SAF,Santa Fe,DFW,Dallas-Fort Worth,937,161,776,17.18
+SAN,San Diego,ABQ,Albuquerque,614,126,488,20.52
+SAN,San Diego,ATL,Atlanta,2041,146,1895,7.15
+SAN,San Diego,AUS,Austin,635,142,493,22.36
+SAN,San Diego,BOS,Boston,951,138,813,14.51
+SAN,San Diego,BWI,Baltimore,698,113,585,16.19
+SAN,San Diego,CLT,Charlotte,710,60,650,8.45
+SAN,San Diego,DAL,Dallas,711,152,559,21.38
+SAN,San Diego,DEN,Denver,4158,784,3374,18.86
+SAN,San Diego,DFW,Dallas-Fort Worth,3250,414,2836,12.74
+SAN,San Diego,DTW,Detroit,709,46,663,6.49
+SAN,San Diego,EWR,Newark,965,189,776,19.59
+SAN,San Diego,HNL,Honolulu,639,47,592,7.36
+SAN,San Diego,HOU,Houston,684,149,535,21.78
+SAN,San Diego,IAD,Chantilly,1142,214,928,18.74
+SAN,San Diego,IAH,Houston,1685,222,1463,13.18
+SAN,San Diego,JFK,New York,1687,296,1391,17.55
+SAN,San Diego,LAS,Las Vegas,4053,920,3133,22.7
+SAN,San Diego,LAX,Los Angeles,4539,730,3809,16.08
+SAN,San Diego,MCO,Orlando,505,84,421,16.63
+SAN,San Diego,MDW,Chicago,1159,188,971,16.22
+SAN,San Diego,MSP,Minneapolis,1068,55,1013,5.15
+SAN,San Diego,OAK,Oakland,3458,751,2707,21.72
+SAN,San Diego,ORD,Chicago,2644,380,2264,14.37
+SAN,San Diego,PDX,Portland,1690,196,1494,11.6
+SAN,San Diego,PHL,Philadelphia,779,103,676,13.22
+SAN,San Diego,PHX,Phoenix,5072,945,4127,18.63
+SAN,San Diego,RNO,Reno,660,153,507,23.18
+SAN,San Diego,SAT,San Antonio,625,136,489,21.76
+SAN,San Diego,SEA,Seattle,3181,397,2784,12.48
+SAN,San Diego,SFO,San Francisco,6770,1630,5140,24.08
+SAN,San Diego,SJC,San Jose,2980,673,2307,22.58
+SAN,San Diego,SLC,Salt Lake City,2260,192,2068,8.5
+SAN,San Diego,SMF,Sacramento,2779,577,2202,20.76
+SAN,San Diego,TUS,Tucson,917,230,687,25.08
+SAT,San Antonio,ATL,Atlanta,2856,360,2496,12.61
+SAT,San Antonio,BNA,Nashville,565,65,500,11.5
+SAT,San Antonio,BWI,Baltimore,781,142,639,18.18
+SAT,San Antonio,DAL,Dallas,3026,484,2542,15.99
+SAT,San Antonio,DEN,Denver,1697,304,1393,17.91
+SAT,San Antonio,DFW,Dallas-Fort Worth,4581,598,3983,13.05
+SAT,San Antonio,DTW,Detroit,509,68,441,13.36
+SAT,San Antonio,ELP,El Paso,802,155,647,19.33
+SAT,San Antonio,HOU,Houston,1277,237,1040,18.56
+SAT,San Antonio,IAH,Houston,2276,318,1958,13.97
+SAT,San Antonio,LAS,Las Vegas,1269,197,1072,15.52
+SAT,San Antonio,LAX,Los Angeles,1543,345,1198,22.36
+SAT,San Antonio,MDW,Chicago,679,170,509,25.04
+SAT,San Antonio,ORD,Chicago,1053,205,848,19.47
+SAT,San Antonio,PHX,Phoenix,1527,200,1327,13.1
+SAT,San Antonio,SAN,San Diego,628,123,505,19.59
+SAT,San Antonio,SLC,Salt Lake City,557,44,513,7.9
+SAT,San Antonio,STL,St Louis,608,105,503,17.27
+SAV,Savannah,ATL,Atlanta,3127,384,2743,12.28
+SAV,Savannah,DFW,Dallas-Fort Worth,701,159,542,22.68
+SAV,Savannah,EWR,Newark,623,167,456,26.81
+SAV,Savannah,JFK,New York,657,194,463,29.53
+SAV,Savannah,ORD,Chicago,860,139,721,16.16
+SBA,Santa Barbara,DEN,Denver,640,101,539,15.78
+SBA,Santa Barbara,LAX,Los Angeles,1426,205,1221,14.38
+SBA,Santa Barbara,PHX,Phoenix,1010,76,934,7.52
+SBA,Santa Barbara,SFO,San Francisco,2034,486,1548,23.89
+SBN,South Bend,ATL,Atlanta,1120,177,943,15.8
+SBN,South Bend,DTW,Detroit,1284,209,1075,16.28
+SBN,South Bend,MSP,Minneapolis,549,57,492,10.38
+SBN,South Bend,ORD,Chicago,1086,209,877,19.24
+SBP,San Luis Obispo,LAX,Los Angeles,1349,222,1127,16.46
+SBP,San Luis Obispo,PHX,Phoenix,707,46,661,6.51
+SBP,San Luis Obispo,SFO,San Francisco,1012,219,793,21.64
+SCC,Deadhorse,BRW,Barrow,657,89,568,13.55
+SCE,State College,ORD,Chicago,637,104,533,16.33
+SDF,Louisville,ATL,Atlanta,2723,312,2411,11.46
+SDF,Louisville,BWI,Baltimore,1112,211,901,18.97
+SDF,Louisville,DEN,Denver,516,87,429,16.86
+SDF,Louisville,EWR,Newark,689,153,536,22.21
+SDF,Louisville,MDW,Chicago,1136,195,941,17.17
+SDF,Louisville,ORD,Chicago,1234,225,1009,18.23
+SEA,Seattle,ANC,Anchorage,6362,958,5404,15.06
+SEA,Seattle,ATL,Atlanta,2670,391,2279,14.64
+SEA,Seattle,BOI,Boise,1023,170,853,16.62
+SEA,Seattle,BOS,Boston,1479,328,1151,22.18
+SEA,Seattle,BUR,Burbank,1011,96,915,9.5
+SEA,Seattle,BWI,Baltimore,695,81,614,11.65
+SEA,Seattle,CLT,Charlotte,830,127,703,15.3
+SEA,Seattle,DCA,Arlington,657,58,599,8.83
+SEA,Seattle,DEN,Denver,5071,827,4244,16.31
+SEA,Seattle,DFW,Dallas-Fort Worth,3502,495,3007,14.13
+SEA,Seattle,DTW,Detroit,1892,230,1662,12.16
+SEA,Seattle,EWR,Newark,1500,307,1193,20.47
+SEA,Seattle,FAI,Fairbanks,1315,169,1146,12.85
+SEA,Seattle,FAT,Fresno,877,118,759,13.45
+SEA,Seattle,GEG,Spokane,3158,447,2711,14.15
+SEA,Seattle,HNL,Honolulu,1743,202,1541,11.59
+SEA,Seattle,IAD,Chantilly,1123,177,946,15.76
+SEA,Seattle,IAH,Houston,2184,325,1859,14.88
+SEA,Seattle,JFK,New York,2080,459,1621,22.07
+SEA,Seattle,JNU,Juneau,1315,158,1157,12.02
+SEA,Seattle,KOA,Kailua/Kona,592,80,512,13.51
+SEA,Seattle,KTN,Ketchikan,1316,179,1137,13.6
+SEA,Seattle,LAS,Las Vegas,4998,641,4357,12.83
+SEA,Seattle,LAX,Los Angeles,7748,1175,6573,15.17
+SEA,Seattle,LGB,Long Beach,787,133,654,16.9
+SEA,Seattle,LIH,Lihue,562,58,504,10.32
+SEA,Seattle,MDW,Chicago,1018,156,862,15.32
+SEA,Seattle,MKE,Milwaukee,537,57,480,10.61
+SEA,Seattle,MSP,Minneapolis,2546,297,2249,11.67
+SEA,Seattle,OAK,Oakland,3228,644,2584,19.95
+SEA,Seattle,OGG,Kahului,1240,131,1109,10.56
+SEA,Seattle,ONT,Ontario,892,97,795,10.87
+SEA,Seattle,ORD,Chicago,3921,610,3311,15.56
+SEA,Seattle,PDX,Portland,1839,321,1518,17.46
+SEA,Seattle,PHL,Philadelphia,982,143,839,14.56
+SEA,Seattle,PHX,Phoenix,5747,765,4982,13.31
+SEA,Seattle,PSP,Palm Springs,839,85,754,10.13
+SEA,Seattle,SAN,San Diego,3187,432,2755,13.56
+SEA,Seattle,SFO,San Francisco,6801,1594,5207,23.44
+SEA,Seattle,SJC,San Jose,4022,562,3460,13.97
+SEA,Seattle,SLC,Salt Lake City,3456,462,2994,13.37
+SEA,Seattle,SMF,Sacramento,3433,555,2878,16.17
+SEA,Seattle,SNA,Santa Ana,2751,182,2569,6.62
+SFO,San Francisco,ACV,Arcata/Eureka,1271,280,991,22.03
+SFO,San Francisco,ATL,Atlanta,3120,430,2690,13.78
+SFO,San Francisco,AUS,Austin,2021,446,1575,22.07
+SFO,San Francisco,BFL,Bakersfield,645,106,539,16.43
+SFO,San Francisco,BOI,Boise,1377,317,1060,23.02
+SFO,San Francisco,BOS,Boston,3835,873,2962,22.76
+SFO,San Francisco,BUR,Burbank,1544,288,1256,18.65
+SFO,San Francisco,CLT,Charlotte,1813,162,1651,8.94
+SFO,San Francisco,DAL,Dallas,1317,242,1075,18.38
+SFO,San Francisco,DCA,Arlington,659,123,536,18.66
+SFO,San Francisco,DEN,Denver,5029,1155,3874,22.97
+SFO,San Francisco,DFW,Dallas-Fort Worth,4476,843,3633,18.83
+SFO,San Francisco,DTW,Detroit,1308,122,1186,9.33
+SFO,San Francisco,EUG,Eugene,1818,372,1446,20.46
+SFO,San Francisco,EWR,Newark,4952,1088,3864,21.97
+SFO,San Francisco,FAT,Fresno,850,197,653,23.18
+SFO,San Francisco,FLL,Ft. Lauderdale,1240,322,918,25.97
+SFO,San Francisco,HNL,Honolulu,2046,530,1516,25.9
+SFO,San Francisco,IAD,Chantilly,3449,710,2739,20.59
+SFO,San Francisco,IAH,Houston,3394,769,2625,22.66
+SFO,San Francisco,JFK,New York,8324,1572,6752,18.89
+SFO,San Francisco,KOA,Kailua/Kona,690,132,558,19.13
+SFO,San Francisco,LAS,Las Vegas,7953,1710,6243,21.5
+SFO,San Francisco,LAX,Los Angeles,13406,3008,10398,22.44
+SFO,San Francisco,LGB,Long Beach,988,191,797,19.33
+SFO,San Francisco,MCI,Kansas City,571,152,419,26.62
+SFO,San Francisco,MCO,Orlando,792,192,600,24.24
+SFO,San Francisco,MDW,Chicago,762,139,623,18.24
+SFO,San Francisco,MFR,Medford,1265,258,1007,20.4
+SFO,San Francisco,MIA,Miami,1019,178,841,17.47
+SFO,San Francisco,MRY,Monterey,753,135,618,17.93
+SFO,San Francisco,MSP,Minneapolis,2441,351,2090,14.38
+SFO,San Francisco,OGG,Kahului,1415,264,1151,18.66
+SFO,San Francisco,ONT,Ontario,2122,379,1743,17.86
+SFO,San Francisco,ORD,Chicago,7272,1505,5767,20.7
+SFO,San Francisco,PDX,Portland,4170,739,3431,17.72
+SFO,San Francisco,PHL,Philadelphia,2070,358,1712,17.29
+SFO,San Francisco,PHX,Phoenix,4821,881,3940,18.27
+SFO,San Francisco,PSP,Palm Springs,2123,432,1691,20.35
+SFO,San Francisco,RDD,Redding,707,148,559,20.93
+SFO,San Francisco,RDM,Redmond,813,156,657,19.19
+SFO,San Francisco,RDU,Raleigh,515,121,394,23.5
+SFO,San Francisco,RNO,Reno,1570,320,1250,20.38
+SFO,San Francisco,SAN,San Diego,6762,1324,5438,19.58
+SFO,San Francisco,SBA,Santa Barbara,2038,381,1657,18.69
+SFO,San Francisco,SBP,San Luis Obispo,1021,166,855,16.26
+SFO,San Francisco,SEA,Seattle,6881,1311,5570,19.05
+SFO,San Francisco,SLC,Salt Lake City,3232,669,2563,20.7
+SFO,San Francisco,SMF,Sacramento,1543,317,1226,20.54
+SFO,San Francisco,SNA,Santa Ana,4214,770,3444,18.27
+SFO,San Francisco,STL,St Louis,880,262,618,29.77
+SFO,San Francisco,TUS,Tucson,646,165,481,25.54
+SGF,Springfield,ATL,Atlanta,1286,212,1074,16.49
+SGF,Springfield,DEN,Denver,562,88,474,15.66
+SGF,Springfield,DFW,Dallas-Fort Worth,2146,315,1831,14.68
+SGF,Springfield,ORD,Chicago,1954,400,1554,20.47
+SGU,St George,DEN,Denver,581,85,496,14.63
+SGU,St George,SLC,Salt Lake City,1190,86,1104,7.23
+SHV,Shreveport,ATL,Atlanta,2006,290,1716,14.46
+SHV,Shreveport,DFW,Dallas-Fort Worth,2190,469,1721,21.42
+SHV,Shreveport,IAH,Houston,1444,220,1224,15.24
+SIT,Sitka,JNU,Juneau,659,77,582,11.68
+SJC,San Jose,AUS,Austin,611,117,494,19.15
+SJC,San Jose,BUR,Burbank,2066,335,1731,16.21
+SJC,San Jose,DEN,Denver,2080,334,1746,16.06
+SJC,San Jose,DFW,Dallas-Fort Worth,1483,146,1337,9.84
+SJC,San Jose,HNL,Honolulu,553,50,503,9.04
+SJC,San Jose,LAS,Las Vegas,2786,551,2235,19.78
+SJC,San Jose,LAX,Los Angeles,6198,1307,4891,21.09
+SJC,San Jose,OGG,Kahului,667,48,619,7.2
+SJC,San Jose,ONT,Ontario,1293,294,999,22.74
+SJC,San Jose,ORD,Chicago,651,70,581,10.75
+SJC,San Jose,PDX,Portland,2247,314,1933,13.97
+SJC,San Jose,PHX,Phoenix,3094,521,2573,16.84
+SJC,San Jose,SAN,San Diego,2979,607,2372,20.38
+SJC,San Jose,SEA,Seattle,4015,474,3541,11.81
+SJC,San Jose,SLC,Salt Lake City,1670,157,1513,9.4
+SJC,San Jose,SNA,Santa Ana,2679,406,2273,15.15
+SJT,San Angelo,DFW,Dallas-Fort Worth,1551,250,1301,16.12
+SJU,San Juan,ATL,Atlanta,1417,157,1260,11.08
+SJU,San Juan,BOS,Boston,1076,261,815,24.26
+SJU,San Juan,BWI,Baltimore,621,69,552,11.11
+SJU,San Juan,CLT,Charlotte,711,111,600,15.61
+SJU,San Juan,DFW,Dallas-Fort Worth,586,44,542,7.51
+SJU,San Juan,EWR,Newark,1178,415,763,35.23
+SJU,San Juan,FLL,Ft. Lauderdale,2771,545,2226,19.67
+SJU,San Juan,IAH,Houston,519,144,375,27.75
+SJU,San Juan,JFK,New York,4395,815,3580,18.54
+SJU,San Juan,MCO,Orlando,3541,636,2905,17.96
+SJU,San Juan,MIA,Miami,2429,353,2076,14.53
+SJU,San Juan,ORD,Chicago,1021,252,769,24.68
+SJU,San Juan,PHL,Philadelphia,1018,207,811,20.33
+SJU,San Juan,STT,Charlotte Amalie,663,84,579,12.67
+SJU,San Juan,TPA,Tampa,1086,198,888,18.23
+SLC,Salt Lake City,ABQ,Albuquerque,949,109,840,11.49
+SLC,Salt Lake City,ATL,Atlanta,2544,245,2299,9.63
+SLC,Salt Lake City,AUS,Austin,585,68,517,11.62
+SLC,Salt Lake City,BIL,Billings,1060,97,963,9.15
+SLC,Salt Lake City,BOI,Boise,1578,168,1410,10.65
+SLC,Salt Lake City,BOS,Boston,569,56,513,9.84
+SLC,Salt Lake City,BTM,Butte,649,21,628,3.24
+SLC,Salt Lake City,BUR,Burbank,827,56,771,6.77
+SLC,Salt Lake City,BWI,Baltimore,990,115,875,11.62
+SLC,Salt Lake City,BZN,Bozeman,1061,102,959,9.61
+SLC,Salt Lake City,CDC,Cedar City,572,33,539,5.77
+SLC,Salt Lake City,CLT,Charlotte,614,71,543,11.56
+SLC,Salt Lake City,COS,Colorado Springs,593,48,545,8.09
+SLC,Salt Lake City,CPR,Casper,816,39,777,4.78
+SLC,Salt Lake City,CVG,Covington,522,54,468,10.34
+SLC,Salt Lake City,DCA,Arlington,628,95,533,15.13
+SLC,Salt Lake City,DEN,Denver,6146,1065,5081,17.33
+SLC,Salt Lake City,DFW,Dallas-Fort Worth,2950,396,2554,13.42
+SLC,Salt Lake City,DTW,Detroit,1388,137,1251,9.87
+SLC,Salt Lake City,EKO,Elko,518,32,486,6.18
+SLC,Salt Lake City,EUG,Eugene,623,49,574,7.87
+SLC,Salt Lake City,FAT,Fresno,856,80,776,9.35
+SLC,Salt Lake City,FCA,Kalispell,885,68,817,7.68
+SLC,Salt Lake City,GEG,Spokane,1203,132,1071,10.97
+SLC,Salt Lake City,GJT,Grand Junction,616,25,591,4.06
+SLC,Salt Lake City,GTF,Great Falls,887,47,840,5.3
+SLC,Salt Lake City,HLN,Helena,870,34,836,3.91
+SLC,Salt Lake City,IAH,Houston,1988,339,1649,17.05
+SLC,Salt Lake City,IDA,Idaho Falls,1321,100,1221,7.57
+SLC,Salt Lake City,JAC,Jackson,945,115,830,12.17
+SLC,Salt Lake City,JFK,New York,1824,370,1454,20.29
+SLC,Salt Lake City,LAS,Las Vegas,3724,527,3197,14.15
+SLC,Salt Lake City,LAX,Los Angeles,5529,916,4613,16.57
+SLC,Salt Lake City,LGB,Long Beach,1946,268,1678,13.77
+SLC,Salt Lake City,LWS,Lewiston,587,19,568,3.24
+SLC,Salt Lake City,MCI,Kansas City,610,60,550,9.84
+SLC,Salt Lake City,MCO,Orlando,1238,232,1006,18.74
+SLC,Salt Lake City,MDW,Chicago,772,118,654,15.28
+SLC,Salt Lake City,MFR,Medford,653,40,613,6.13
+SLC,Salt Lake City,MSO,Missoula,1001,69,932,6.89
+SLC,Salt Lake City,MSP,Minneapolis,1854,164,1690,8.85
+SLC,Salt Lake City,OAK,Oakland,2104,344,1760,16.35
+SLC,Salt Lake City,OKC,Oklahoma City,607,96,511,15.82
+SLC,Salt Lake City,ONT,Ontario,940,96,844,10.21
+SLC,Salt Lake City,ORD,Chicago,2607,556,2051,21.33
+SLC,Salt Lake City,PDX,Portland,2336,241,2095,10.32
+SLC,Salt Lake City,PHL,Philadelphia,603,75,528,12.44
+SLC,Salt Lake City,PHX,Phoenix,5455,688,4767,12.61
+SLC,Salt Lake City,PIH,Pocatello,652,25,627,3.83
+SLC,Salt Lake City,PSC,Pasco,932,84,848,9.01
+SLC,Salt Lake City,PSP,Palm Springs,746,49,697,6.57
+SLC,Salt Lake City,RDM,Redmond,596,21,575,3.52
+SLC,Salt Lake City,RNO,Reno,953,92,861,9.65
+SLC,Salt Lake City,SAN,San Diego,2261,233,2028,10.31
+SLC,Salt Lake City,SAT,San Antonio,556,72,484,12.95
+SLC,Salt Lake City,SEA,Seattle,3451,368,3083,10.66
+SLC,Salt Lake City,SFO,San Francisco,2924,688,2236,23.53
+SLC,Salt Lake City,SGU,St George,1192,67,1125,5.62
+SLC,Salt Lake City,SJC,San Jose,1664,151,1513,9.07
+SLC,Salt Lake City,SMF,Sacramento,1479,177,1302,11.97
+SLC,Salt Lake City,SNA,Santa Ana,1565,160,1405,10.22
+SLC,Salt Lake City,SUN,Hailey,670,51,619,7.61
+SLC,Salt Lake City,TUS,Tucson,939,70,869,7.45
+SLC,Salt Lake City,TWF,Twin Falls,807,37,770,4.58
+SMF,Sacramento,ATL,Atlanta,554,98,456,17.69
+SMF,Sacramento,BUR,Burbank,2059,325,1734,15.78
+SMF,Sacramento,DEN,Denver,2370,374,1996,15.78
+SMF,Sacramento,DFW,Dallas-Fort Worth,1300,199,1101,15.31
+SMF,Sacramento,IAH,Houston,640,91,549,14.22
+SMF,Sacramento,LAS,Las Vegas,2498,440,2058,17.61
+SMF,Sacramento,LAX,Los Angeles,5493,1075,4418,19.57
+SMF,Sacramento,LGB,Long Beach,656,94,562,14.33
+SMF,Sacramento,MSP,Minneapolis,541,58,483,10.72
+SMF,Sacramento,ONT,Ontario,2032,419,1613,20.62
+SMF,Sacramento,ORD,Chicago,525,69,456,13.14
+SMF,Sacramento,PDX,Portland,1576,299,1277,18.97
+SMF,Sacramento,PHX,Phoenix,3149,440,2709,13.97
+SMF,Sacramento,SAN,San Diego,2774,503,2271,18.13
+SMF,Sacramento,SEA,Seattle,3419,451,2968,13.19
+SMF,Sacramento,SFO,San Francisco,1536,402,1134,26.17
+SMF,Sacramento,SLC,Salt Lake City,1475,162,1313,10.98
+SMF,Sacramento,SNA,Santa Ana,2110,300,1810,14.22
+SNA,Santa Ana,ATL,Atlanta,965,93,872,9.64
+SNA,Santa Ana,DAL,Dallas,529,87,442,16.45
+SNA,Santa Ana,DEN,Denver,3311,578,2733,17.46
+SNA,Santa Ana,DFW,Dallas-Fort Worth,2818,346,2472,12.28
+SNA,Santa Ana,EWR,Newark,763,100,663,13.11
+SNA,Santa Ana,IAH,Houston,1451,232,1219,15.99
+SNA,Santa Ana,LAS,Las Vegas,2395,404,1991,16.87
+SNA,Santa Ana,MSP,Minneapolis,915,46,869,5.03
+SNA,Santa Ana,OAK,Oakland,2470,389,2081,15.75
+SNA,Santa Ana,ORD,Chicago,2132,278,1854,13.04
+SNA,Santa Ana,PDX,Portland,1140,112,1028,9.82
+SNA,Santa Ana,PHX,Phoenix,3811,472,3339,12.39
+SNA,Santa Ana,SEA,Seattle,2749,234,2515,8.51
+SNA,Santa Ana,SFO,San Francisco,4216,1060,3156,25.14
+SNA,Santa Ana,SJC,San Jose,2673,428,2245,16.01
+SNA,Santa Ana,SLC,Salt Lake City,1565,128,1437,8.18
+SNA,Santa Ana,SMF,Sacramento,2120,385,1735,18.16
+SPI,Springfield,DFW,Dallas-Fort Worth,566,68,498,12.01
+SPI,Springfield,ORD,Chicago,956,152,804,15.9
+SPS,Wichita Falls,DFW,Dallas-Fort Worth,1173,186,987,15.86
+SRQ,Sarasota,ATL,Atlanta,1928,196,1732,10.17
+STL,St Louis,ATL,Atlanta,3507,446,3061,12.72
+STL,St Louis,BNA,Nashville,620,109,511,17.58
+STL,St Louis,BOS,Boston,671,162,509,24.14
+STL,St Louis,BWI,Baltimore,1169,250,919,21.39
+STL,St Louis,CLT,Charlotte,932,128,804,13.73
+STL,St Louis,CMH,Columbus,590,156,434,26.44
+STL,St Louis,DAL,Dallas,2093,510,1583,24.37
+STL,St Louis,DCA,Arlington,951,220,731,23.13
+STL,St Louis,DEN,Denver,1856,362,1494,19.5
+STL,St Louis,DFW,Dallas-Fort Worth,2478,349,2129,14.08
+STL,St Louis,DTW,Detroit,1313,224,1089,17.06
+STL,St Louis,EWR,Newark,1787,400,1387,22.38
+STL,St Louis,HOU,Houston,1210,297,913,24.55
+STL,St Louis,IAH,Houston,582,104,478,17.87
+STL,St Louis,LAS,Las Vegas,1425,229,1196,16.07
+STL,St Louis,LAX,Los Angeles,1453,231,1222,15.9
+STL,St Louis,LGA,New York,1518,393,1125,25.89
+STL,St Louis,MCI,Kansas City,1191,253,938,21.24
+STL,St Louis,MCO,Orlando,1522,252,1270,16.56
+STL,St Louis,MDW,Chicago,2077,368,1709,17.72
+STL,St Louis,MIA,Miami,599,89,510,14.86
+STL,St Louis,MKE,Milwaukee,592,105,487,17.74
+STL,St Louis,MSP,Minneapolis,2243,397,1846,17.7
+STL,St Louis,MSY,New Orleans,567,128,439,22.57
+STL,St Louis,OMA,Omaha,918,176,742,19.17
+STL,St Louis,ORD,Chicago,2714,491,2223,18.09
+STL,St Louis,PHL,Philadelphia,618,178,440,28.8
+STL,St Louis,PHX,Phoenix,2116,322,1794,15.22
+STL,St Louis,RSW,Ft. Myers,543,106,437,19.52
+STL,St Louis,SAT,San Antonio,618,151,467,24.43
+STL,St Louis,SFO,San Francisco,876,217,659,24.77
+STL,St Louis,TPA,Tampa,727,156,571,21.46
+STT,Charlotte Amalie,ATL,Atlanta,629,69,560,10.97
+STT,Charlotte Amalie,JFK,New York,540,110,430,20.37
+STT,Charlotte Amalie,MIA,Miami,932,176,756,18.88
+STT,Charlotte Amalie,SJU,San Juan,723,97,626,13.42
+STX,Christiansted,MIA,Miami,536,81,455,15.11
+SUN,Hailey,SLC,Salt Lake City,607,38,569,6.26
+SUX,Sioux City,ORD,Chicago,591,96,495,16.24
+SYR,Syracuse,ATL,Atlanta,961,117,844,12.17
+SYR,Syracuse,CLT,Charlotte,589,52,537,8.83
+SYR,Syracuse,JFK,New York,979,162,817,16.55
+SYR,Syracuse,ORD,Chicago,1552,270,1282,17.4
+TLH,Tallahassee,ATL,Atlanta,2091,280,1811,13.39
+TLH,Tallahassee,DFW,Dallas-Fort Worth,637,101,536,15.86
+TOL,Toledo,ORD,Chicago,897,109,788,12.15
+TPA,Tampa,ATL,Atlanta,7040,961,6079,13.65
+TPA,Tampa,BDL,Windsor Locks,942,203,739,21.55
+TPA,Tampa,BHM,Birmingham,627,125,502,19.94
+TPA,Tampa,BNA,Nashville,1200,203,997,16.92
+TPA,Tampa,BOS,Boston,1084,289,795,26.66
+TPA,Tampa,BUF,Buffalo,557,117,440,21.01
+TPA,Tampa,BWI,Baltimore,2156,369,1787,17.12
+TPA,Tampa,CLE,Cleveland,534,105,429,19.66
+TPA,Tampa,CLT,Charlotte,2871,324,2547,11.29
+TPA,Tampa,CMH,Columbus,677,135,542,19.94
+TPA,Tampa,DAL,Dallas,671,139,532,20.72
+TPA,Tampa,DCA,Arlington,2656,362,2294,13.63
+TPA,Tampa,DEN,Denver,1576,254,1322,16.12
+TPA,Tampa,DFW,Dallas-Fort Worth,2462,402,2060,16.33
+TPA,Tampa,DTW,Detroit,2127,286,1841,13.45
+TPA,Tampa,EWR,Newark,2071,481,1590,23.23
+TPA,Tampa,FLL,Ft. Lauderdale,1887,341,1546,18.07
+TPA,Tampa,HOU,Houston,958,195,763,20.35
+TPA,Tampa,IAD,Chantilly,982,188,794,19.14
+TPA,Tampa,IAH,Houston,1752,334,1418,19.06
+TPA,Tampa,IND,Indianapolis,903,205,698,22.7
+TPA,Tampa,JFK,New York,2495,649,1846,26.01
+TPA,Tampa,LAS,Las Vegas,573,88,485,15.36
+TPA,Tampa,LAX,Los Angeles,603,67,536,11.11
+TPA,Tampa,LGA,New York,1913,463,1450,24.2
+TPA,Tampa,MDW,Chicago,1441,288,1153,19.99
+TPA,Tampa,MIA,Miami,1987,283,1704,14.24
+TPA,Tampa,MKE,Milwaukee,618,118,500,19.09
+TPA,Tampa,MSP,Minneapolis,1067,140,927,13.12
+TPA,Tampa,MSY,New Orleans,969,159,810,16.41
+TPA,Tampa,ORD,Chicago,2396,455,1941,18.99
+TPA,Tampa,PHL,Philadelphia,2350,462,1888,19.66
+TPA,Tampa,PHX,Phoenix,992,156,836,15.73
+TPA,Tampa,PIT,Pittsburgh,840,174,666,20.71
+TPA,Tampa,PVD,Providence,670,111,559,16.57
+TPA,Tampa,RDU,Raleigh,858,139,719,16.2
+TPA,Tampa,SJU,San Juan,1087,228,859,20.98
+TPA,Tampa,STL,St Louis,726,141,585,19.42
+TRI,Bristol,ATL,Atlanta,1907,250,1657,13.11
+TUL,Tulsa,ATL,Atlanta,1513,192,1321,12.69
+TUL,Tulsa,DAL,Dallas,922,175,747,18.98
+TUL,Tulsa,DEN,Denver,1438,266,1172,18.5
+TUL,Tulsa,DFW,Dallas-Fort Worth,2565,349,2216,13.61
+TUL,Tulsa,HOU,Houston,920,199,721,21.63
+TUL,Tulsa,IAH,Houston,1763,199,1564,11.29
+TUL,Tulsa,ORD,Chicago,2038,394,1644,19.33
+TUL,Tulsa,PHX,Phoenix,587,86,501,14.65
+TUS,Tucson,ATL,Atlanta,614,49,565,7.98
+TUS,Tucson,DEN,Denver,1860,328,1532,17.63
+TUS,Tucson,DFW,Dallas-Fort Worth,2142,229,1913,10.69
+TUS,Tucson,IAH,Houston,1138,161,977,14.15
+TUS,Tucson,LAS,Las Vegas,1102,151,951,13.7
+TUS,Tucson,LAX,Los Angeles,2616,466,2150,17.81
+TUS,Tucson,ORD,Chicago,598,81,517,13.55
+TUS,Tucson,PHX,Phoenix,1144,117,1027,10.23
+TUS,Tucson,SAN,San Diego,915,161,754,17.6
+TUS,Tucson,SFO,San Francisco,628,175,453,27.87
+TUS,Tucson,SLC,Salt Lake City,938,68,870,7.25
+TVC,Traverse City,DTW,Detroit,753,63,690,8.37
+TVC,Traverse City,ORD,Chicago,1698,234,1464,13.78
+TWF,Twin Falls,SLC,Salt Lake City,806,47,759,5.83
+TXK,Texarkana,DFW,Dallas-Fort Worth,918,123,795,13.4
+TYR,Tyler,DFW,Dallas-Fort Worth,1533,274,1259,17.87
+TYR,Tyler,IAH,Houston,667,72,595,10.79
+TYS,Knoxville,ATL,Atlanta,1699,241,1458,14.18
+TYS,Knoxville,DFW,Dallas-Fort Worth,1574,405,1169,25.73
+TYS,Knoxville,IAH,Houston,765,128,637,16.73
+TYS,Knoxville,ORD,Chicago,2023,358,1665,17.7
+VLD,Valdosta,ATL,Atlanta,927,119,808,12.84
+VPS,Valparaiso,ATL,Atlanta,2194,245,1949,11.17
+VPS,Valparaiso,DFW,Dallas-Fort Worth,1693,391,1302,23.1
+VPS,Valparaiso,IAH,Houston,882,111,771,12.59
+XNA,Fayetteville/Springdale/Rogers,ATL,Atlanta,1560,183,1377,11.73
+XNA,Fayetteville/Springdale/Rogers,DFW,Dallas-Fort Worth,2145,474,1671,22.1
+XNA,Fayetteville/Springdale/Rogers,IAH,Houston,1054,141,913,13.38
+XNA,Fayetteville/Springdale/Rogers,ORD,Chicago,2475,507,1968,20.48
+YUM,Yuma,PHX,Phoenix,1854,151,1703,8.14
