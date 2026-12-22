@@ -47,14 +47,14 @@ comparison = data["comparison"]
 # HEADER
 # =====================================================
 
-st.title("✈️ Airline Flight Delay Analytics")
+st.markdown("""<style>
+.stApp{background:#f3f6fb}
+[data-testid="stSidebar"]{background:#fff;border-right:1px solid #dde4ef}
+[data-testid="stMetric"],[class*="st-key-card"]{background:#fff;border:1px solid #dde4ef;border-radius:14px;padding:18px}
+</style>""", unsafe_allow_html=True)
 
-st.caption(
-    "Hive-powered analytics | Historical flight data | "
-    "Machine Learning prediction"
-)
-
-st.divider()
+st.title("✈️ FlightIQ")
+st.caption("US domestic flights, 2015 · Hive-powered analytics · Machine Learning prediction")
 
 # =====================================================
 # SIDEBAR NAVIGATION
@@ -95,57 +95,43 @@ if page == "Overview":
     c3.metric("On-Time / Early", f"{on_time_flights:,}")
     c4.metric("Delay Rate", f"{delay_rate:.2f}%")
 
-    st.divider()
+    def show(key, title, fig, height=300):
+        fig.update_layout(height=height, margin=dict(l=0, r=0, t=10, b=0),
+                          paper_bgcolor="#fff", plot_bgcolor="#fff",
+                          font_color="#16213a", xaxis_title=None, yaxis_title=None)
+        with st.container(key=f"card_{key}"):
+            st.subheader(title)
+            st.plotly_chart(fig, width="stretch", theme=None)
+
+    def rate_bars(df, x):
+        peak = df["delay_percentage"].max()
+        fig = px.bar(df, x=x, y="delay_percentage", text_auto=".0f")
+        fig.update_traces(marker_color=["#b45309" if v == peak else "#0369a1"
+                                        for v in df["delay_percentage"]])
+        return fig
+
+    left, right = st.columns([2, 1])
+    with left:
+        show("month", "Delay rate by month (%)", rate_bars(monthly, "month_name"))
+    with right:
+        status = comparison.assign(
+            label="Dep: " + comparison["departure_status"].str.split().str[0]
+            + " / Arr: " + comparison["arrival_status"].str.split().str[0])
+        fig = px.pie(status, names="label", values="flight_count", hole=0.6,
+                     color_discrete_sequence=["#b45309", "#b91c1c", "#0369a1", "#047857"])
+        fig.update_layout(legend=dict(orientation="h"))
+        show("status", "Departure vs arrival", fig)
 
     left, right = st.columns(2)
-
     with left:
-
-        st.subheader("Monthly Delay Percentage")
-
-        fig = px.bar(
-            monthly,
-            x="month_name",
-            y="delay_percentage",
-            labels={
-                "month_name": "Month",
-                "delay_percentage": "Delay (%)"
-            },
-            color="delay_percentage"
-        )
-
-        st.plotly_chart(fig, width="stretch")
-
+        show("hour", "Delay rate by departure hour (%)", rate_bars(departure, "time_label"), 420)
     with right:
+        ranked = airline.sort_values("delay_percentage")
+        fig = px.bar(ranked, x="delay_percentage", y="airline", orientation="h", text_auto=".1f")
+        fig.update_traces(marker_color="#0369a1")
+        show("airline", "Airlines by delay rate (%)", fig, 420)
 
-        st.subheader("Weekly Delay Percentage")
-
-        fig = px.bar(
-            weekly,
-            x="day_name",
-            y="delay_percentage",
-            labels={
-                "day_name": "Day",
-                "delay_percentage": "Delay (%)"
-            },
-            color="delay_percentage"
-        )
-
-        st.plotly_chart(fig, width="stretch")
-
-    st.subheader("Departure vs Arrival Status")
-
-    fig = px.bar(
-        comparison,
-        x="departure_status",
-        y="flight_count",
-        color="arrival_status",
-        barmode="group"
-    )
-
-    st.plotly_chart(fig, width="stretch")
-
-    st.caption("Analytics based on historical 2015 airline data.")
+    show("week", "Delay rate by weekday (%)", rate_bars(weekly, "day_name"), 260)
 
 # =====================================================
 # AIRLINE ANALYTICS
